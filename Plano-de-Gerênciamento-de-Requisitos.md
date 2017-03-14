@@ -17,6 +17,8 @@
 
 ## 1 - Introdução
 
+Este documento tem como objetivo registrar todo gerênciamento dos requisitos do projeto, desde a coleta até a implementação do mesmo.
+
 ## 2 - Requisitos
 
 ## 3 - Atributo dos Requisitos
