@@ -4,6 +4,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |09/03/2017|1.0|Introdução, Descrição do Projeto e Propósito e Justificativa do projeto| Matheus Miranda
+|13/03/2017|   |Justificativa do projeto e objetivo do projeto | Matheus Miranda 
 
 ### 1 - Introdução
 
