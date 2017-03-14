@@ -1,4 +1,3 @@
-
 ## Histórico de modificações
 
 | Data | Versão | Descrição | Autor |
@@ -6,6 +5,7 @@
 |12/03/2017|1.0|Criação da estrutura base|Eduardo Nunes|
 |13/03/2017|1.1|Adicionando estrutura dos treinamentos|Matheus Miranda|
 |13/03/2017|1.2|Adicionados treinamentos de Orientação a Objetos em python; Django/python|Marcelo Ferreira|
+|14/03/2017|1.3|Adicionados treinamentos de Vim e Bash|Matheus Miranda|
 
 ## Sumário
 
@@ -103,6 +103,33 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo estimado**|01h00m|
 |**Tempo realizado**|00h00m|
 |**Responsável pelo treinamento**|Marcelo Ferreira|
+
+**Tema**: Vim - Introdução ao uso da ferramenta
+
+| | |
+|-|-|
+|**Será feito no dia**|21/03/2017|
+|**A necessidade desse treinamento é**|Ensinar aos integrantes da equipe os conceitos básicos e avançados da utilização da ferramenta de modo a explorar suas principais vantagens|
+|**Na parte teórica**|Explicação das principais linhas de comandos utilizadas para execução de ações no Vim|
+|**Na parte prática**|Execução de diversos comandos, de forma expositiva, de modo que os integrantes do grupo possam facilmente vizualizar os pontos positivos e negativos da utilização da ferramenta|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento devem ser capazes de utilizar o Vim, realizando tarefas básicas e avançadas que lhes tragam consequente aumento de produtividade|
+|**Tempo estimado**|00h40m|
+|**Tempo realizado**|00h00m|
+|**Responsável pelo treinamento**|Artur Bersan|
+
+**Tema**: Bash - Introdução ao uso de comandos Shell no Linux
+
+| | |
+|-|-|
+|**Será feito no dia**|21/03/2017|
+|**A necessidade desse treinamento é**|Ensinar aos integrantes da equipe uma visão didática de Bash Linux, de modo que, estes sejam capazes de ter um entendimento satisfatório a respeito da utilização de comando no Terminal Linux|
+|**Na parte teórica**|Fundamentação e explicação da utilização do Bash. Com foco no alinhamento entre utilização de comandos, scripts e funções no Terminal|
+|**Na parte prática**|Execução de diversos comandos shell, além de criação de scripts shell básicos, juntamente com a configuração de aliases e comandos personalizados|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento devem ser capazes de entender o funcionamento do Bash Linux, desenvolver scripts de comandos shell, bem como configurar e personalizar o Bash|
+|**Tempo estimado**|00h40m|
+|**Tempo realizado**|00h00m|
+|**Responsável pelo treinamento**|Artur Temporim e Matheus Miranda|
+
 
 ### 7.2 - Treino de Heroi
 
