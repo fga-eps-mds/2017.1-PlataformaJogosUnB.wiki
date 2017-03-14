@@ -8,12 +8,12 @@
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---introdução)
-2. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---Requisitos)
-3. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---Atributo-dos-Requisitos)
-4. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---Rastreabilidade)
-5. [Gerência de Mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---Gerência-de-Mudança)
-6. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#1---Técnicas-de-Elicitação)
-7. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#8---refer%C3%AAncias)
+2. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#2---requisitos)
+3. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#3---atributo-dos-requisitos)
+4. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#4---rastreabilidade)
+5. [gerência de mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#5---gerência-de-mudança)
+6. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#6---técnicas-de-elicitação)
+7. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#7---referências)
 
 ## 1 - Introdução
 
