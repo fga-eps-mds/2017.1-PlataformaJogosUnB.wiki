@@ -22,3 +22,6 @@ As principais matérias de desenvolvimentos jogos ofertada no campus da FGA são
 Percebeu-se no entanto, que muitos projetos acabavam se perdendo, uma vez que se perdiam o tracking de quem os realizou e como utilizá-los.  Por não haver uma boa especificação, ou por não se encontrarem em uma forma mais acessível de utilização, ou mesmo por não se saber mais como simplesmente instalar alguns dos jogos, acaba-se desperdiçando assim todo o trabalho e qualidade neles empregados. Devido há falta de um meio de facilitação da distribuição, instalação, utilização e evolução dos jogos.
 
 Visto o problema e necessidade acima descritos, torna-se necessário que haja uma Plataforma de Jogos para a UnB, de modo que os jogos possam ser nela encontrados, distribuídos e utilizados de modo muito mais fácil, permitindo que esses trabalhos possam ser cada vez mais valorizados e e melhorados por meio de contribuições.
+
+### Objetivo do projeto
+O principal objetivo do projeto é então oferecer aos usuários uma plataforma divertida e interativa, voltada para livre distribuição e instalação dos jogos desenvolvidos na matéria de Introdução aos Jogos Eletrônicos. Com isso, objetiva-se que os projetos alcancem um público muito maior, possam ser assim mais conhecidos e atraiam a colaboração e o interesse do maior número de usuários possível.
