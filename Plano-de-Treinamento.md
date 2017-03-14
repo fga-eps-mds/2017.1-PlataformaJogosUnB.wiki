@@ -5,20 +5,20 @@
 |:----:|:------:|:---------:|:-----:|
 |12/03/2017|1.0|Criação da estrutura base|Eduardo Nunes|
 |13/03/2017|1.1|Adicionando estrutura dos treinamentos|Matheus Miranda|
-|13/03/2017|1.2|Adicionados treinamentos de Orientação a Objetos em python; Django/python|Matheus Miranda|
+|13/03/2017|1.2|Adicionados treinamentos de Orientação a Objetos em python; Django/python|Marcelo Ferreira|
 
 ## Sumário
 
-1. [Introdução]()
-1. [Objetivos das séries de treinamentos]()
-1. [Primeira série de treinamentos: Heroi-Mirim]()
-1. [Segunda série de treinamentos: Heroi]()
-1. [Estratégia do treinamento]()
-1. [Estrutura dos treinamentos]()
-1. [Treinamentos]()
- 1. [Treino Heroi-Mirim]()
- 1. [Treino Heroi]()
-1. [Referências]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#1---introdu%C3%A7%C3%A3o)
+1. [Objetivos das séries de treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#2---objetivos-das-s%C3%A9ries-de-treinamentos)
+1. [Primeira série de treinamentos: Heroi-Mirim](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#3---primeira-s%C3%A9rie-de-treinamentos---treino-her%C3%B3i-mirim)
+1. [Segunda série de treinamentos: Heroi](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#4---segunda-s%C3%A9rie-de-treinamentos---treino-de-her%C3%B3i)
+1. [Estratégia do treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#5---estrat%C3%A9gia-do-treinamento)
+1. [Estrutura dos treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#6---estrutura-dos-treinamentos)
+1. [Treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#7---treinamentos)
+     1. [Treino Heroi-Mirim](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#71---treino-heroi-mirim)
+     1. [Treino Heroi](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#72---treino-de-heroi)
+1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#8---refer%C3%AAncias)
 
 ## 1 - Introdução
 
@@ -65,9 +65,10 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 
 ### 7.1 - Treino Heroi-Mirim
 
-|||
-|-------|--|
-|**Tema**|Introdução ao Git - comandos básicos e avançados|
+**Tema**: Introdução ao Git - comandos básicos e avançados
+
+| | |
+|-|-|
 |**Será feito no dia**|13/03/2017|
 |**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
 |**Na parte teórica**|Foi desenvolvido uma lista de comandos a serem abordados durante o treinamento, esta foi dividida em duas partes principais: Comandos básicos e Comandos avançados|
@@ -77,9 +78,10 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h45m|
 |**Responsável pelo treinamento**|Arthur Temporim e Matheus Miranda|
 
-|||
+**Tema**: Introdução às Metodologias de Software e a importância dos artefatos de documentação
+
+| | |
 |-|-|
-|**Tema**|Introdução às Metodologias de Software e a importância dos artefatos de documentação|
 |**Será feito no dia**|13/03/2017|
 |**A necessidade desse treinamento é**|Explicar aos membros uma visão inicial das principais metodologias de desenvolvimento de software, e dentro do contexto do RUP, explicar a importância dos artefatos iniciais a serem desenvolvidos|
 |**Na parte teórica**|Foi desenvolvido uma série de slides interativos com citações teóricas importantes a respeito das metodologias|
@@ -89,9 +91,10 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h45m|
 |**Responsável pelo treinamento**|Eduardo Nunes|
 
-|||
+**Tema**: Orientação a objetos - uma implementação python
+
+| | |
 |-|-|
-|**Tema**|Orientação a objetos - uma implementação python|
 |**Será feito no dia**|18/03/2017|
 |**A necessidade desse treinamento é**|Nivelar o conhecimento da equipe de desenvolvimento os conhecimentos sobre a linguagem de programação a ser utilizada|
 |**Na parte teórica**|Explicação simples sobre conceitos de orientação a objetos e diagramas de classe, explicação sobre regras de sintax e comandos da linguagem python|
@@ -103,9 +106,10 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 
 ### 7.2 - Treino de Heroi
 
-|||
+**Tema**: Python e Django
+
+| | |
 |-------|--|
-|**Tema**|Python e Django|
 |**Será feito no dia**|13/03/2017|
 |**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
 |**Na parte teórica**|Foi utilizado o conteúdo das páginas de treinamento|
