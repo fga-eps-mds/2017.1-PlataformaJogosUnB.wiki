@@ -1,5 +1,5 @@
 
-### Histórico de Revisões
+## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
@@ -8,16 +8,29 @@
 |13/03/2017|1.2|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |13/03/2017|1.3|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |14/03/2017|1.4|Melhoria em riscos de alto nível, cronograma de marcos, premissas e restrições | Marcelo Ferreira |
+## Sumário
+1.  [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#1---introdu%C3%A7%C3%A3o)
+1.  [Descrição do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#2---descri%C3%A7%C3%A3o-do-projeto)
+1. [Propótico e justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#3---prop%C3%B3sito-e-justificativa-do-projeto)
+1. [Objetivo do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#4---objetivo-do-projeto)
+1. [Requisitos de alto nível](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#5---requisitos-de-alto-n%C3%ADvel)
+1. [Partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#6---lista-das-partes-interessadas)
+1. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#7---riscos-de-alto-n%C3%ADvel)
+1. [Resumo do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#8---resumo-do-cronograma-de-marcos)
+1. [Resumo do orçamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#9---resumo-do-or%C3%A7amento)
+1. [Premissas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#10---premissas)
+1. [Restrições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#11---restri%C3%A7%C3%B5es)
 
-### 1 - Introdução
+
+## 1 - Introdução
 
 Este documento tem por objetivo introduzir e apresentar as características do projeto de Plataforma de Jogos - UnB gama. Portanto, por meio deste serão apresentadas informações importantes à respeito dos stakeholders, principais objetivos do projeto, riscos que o envolvem, bem como suas características e restrições, e etc.
 
-### 2 - Descrição do Projeto
+## 2 - Descrição do Projeto
 
 A Plataforma de Jogos - UnB gama trata-se de um projeto de desenvolvimento de uma aplicação com infraestrutura para armazenamento, instalação e distribuição de projetos de jogos de código aberto, desenvolvidos pelos alunos das matérias de desenvolvimento de jogos da Universidade de Brasília - Campus Gama.
 
-### 3 - Propósito e justificativa do projeto
+## 3 - Propósito e justificativa do projeto
 
 Com a oferta das matérias de desenvolvimento de jogos na UnB, diversos projetos de jogos passaram a ser desenvolvidos pelos alunos, com o auxílio dos professores.
 
@@ -27,23 +40,23 @@ Percebeu-se no entanto, que muitos projetos acabavam se perdendo, uma vez que se
 
 Visto o problema e necessidade acima descritos, torna-se necessário que haja uma Plataforma de Jogos para a UnB, de modo que os jogos possam ser nela encontrados, distribuídos e utilizados de modo muito mais fácil, permitindo que esses trabalhos possam ser cada vez mais valorizados e e melhorados por meio de contribuições.
 
-### 4 - Objetivo do projeto
+## 4 - Objetivo do projeto
 
 O principal objetivo do projeto é então oferecer aos usuários uma plataforma divertida e interativa, voltada para livre distribuição e instalação dos jogos desenvolvidos na matéria de Introdução aos Jogos Eletrônicos. Com isso, objetiva-se que os projetos alcancem um público muito maior, possam ser assim mais conhecidos e atraiam a colaboração e o interesse do maior número de usuários possível.
 
-### 5 - Requisitos de alto nível
+## 5 - Requisitos de alto nível
 
 Plataforma de Jogos - UnB gama é uma plataforma de disponibilização de jogos eletrônicos, não havendo necessidade de pagamento para sua utilização.
 Estará disponível como uma aplicação web no qual os alunos e envolvidos nas disciplinas de Física para Jogos e Introdução aos Jogos Eletrônicos, possam distribuir seus produtos.
 
-### 6 - Lista das partes interessadas
+## 6 - Lista das partes interessadas
 
-#### Clientes
+### Clientes
 Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília e os alunos que cursam ou cursaram a disciplina.
 Edson
 Mateus Farias
 
-#### Desenvolvimento e projeto do software
+### Desenvolvimento e projeto do software
 Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são as de projetar, arquitetar tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar todo o que for necessário para a entrega do produto final.
 
 |Matrícula|Nome|Github|
@@ -55,7 +68,7 @@ Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disc
 |16/0147191|Victor Leite|victorsfleite|
 |15/0151331|Vinicius Ferreira Bernardo de Lima|ViniciusBernardo|
 
-#### Gerência de projeto
+### Gerência de projeto
 Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Gestão de Portfólios e Projetos de Software. Possuem a responsabilidade planejar a execução o projeto, assim como garantir a qualidade do produto. Também devem auxiliar na construção, documentação, tomada de decisões referentes ao software e suas características.
 
 |Matrícula|Nome|Github|
@@ -66,7 +79,7 @@ Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disc
 |14/0056688|Marcelo Ferreira|marcelohpf|
 |14/0056793|Matheus Miranda|MatheusMiranda|
 
-#### Coach
+### Coach
 Auxiliam e orientam as equipes de desenvolvimento e gerência do projeto, facilitando a resolução de problemas e tomadas de decisões.
 
 |Disciplina|Nome|
@@ -74,14 +87,14 @@ Auxiliam e orientam as equipes de desenvolvimento e gerência do projeto, facili
 |Gestão de portfólios e projetos de software|Attany Nathaly|
 |Método de desenvolvimento de software|Vitor Barbosa|
 
-#### Docente
+### Docente
 Parte que avaliará a entrega final do produto, o planejamento e sua execução, anotando os pontos positivos e negativos durante a execução deste projeto.
 
 |Disciplina|Nome|
 |----------|----|
 |Gestão de portfólios e projetos de software e Método de desenvolvimento de software|Carla Rocha|
 
-### 7 - Riscos de alto nível
+## 7 - Riscos de alto nível
 Os principais riscos identificados para o planejamento deste projeto foram.
 
 |Risco|Nome|Descrição|
@@ -92,18 +105,18 @@ Os principais riscos identificados para o planejamento deste projeto foram.
 |alto|Prazo de entrega não negociável|Este projeto se limita ao tempo da disciplina, portanto atrasos no cronograma reduzem o escopo de entrega ao final do projeto|
 |alto|Infraestrutura limitada|Os requisitos mínimos de hardware exigido pelo produto pode ser superior aos que serão disponibilizados pela faculdade para instalação do produto|
 
-### 8 - Resumo do cronograma de marcos
+## 8 - Resumo do cronograma de marcos
 Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
 
 * (22/04/2017) Release 1: será entregue uma versão já funcional do produto e toda documentação necessária para sua produção.
 
 * (26/06) Release 2 será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
 
-### 9 - Resumo do orçamento
+## 9 - Resumo do orçamento
 
 O custo estimado do projeto é de X mil reais
 
-### 10 - Premissas
+## 10 - Premissas
 
 Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
 
@@ -112,7 +125,7 @@ Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
 * Alunos das disciplinas de Introdução a jogos eletrônicos e Física para jogos submeterão seus jogos nesta plataforma ao fim das disciplinas.
 * Devem haver disciplinas ou projeto dentro da faculdade com o mesmo propósito que produzam jogos e os empacotam em um dos formatos aceitos pela plataforma.
 
-### 11 - Restrições
+## 11 - Restrições
 
 A lista a seguir apresenta as restrições impostas ao projeto e que afetam diretamente em seu planejamento e execução.
 

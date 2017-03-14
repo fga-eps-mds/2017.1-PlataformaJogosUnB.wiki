@@ -1,0 +1,121 @@
+
+## Histórico de modificações
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|12/03/2017|1.0|Criação da estrutura base|Eduardo Nunes|
+|13/03/2017|1.1|Adicionando estrutura dos treinamentos|Matheus Miranda|
+|13/03/2017|1.2|Adicionados treinamentos de Orientação a Objetos em python; Django/python|Matheus Miranda|
+
+## Sumário
+
+1. [Introdução]()
+1. [Objetivos das séries de treinamentos]()
+1. [Primeira série de treinamentos: Heroi-Mirim]()
+1. [Segunda série de treinamentos: Heroi]()
+1. [Estratégia do treinamento]()
+1. [Estrutura dos treinamentos]()
+1. [Treinamentos]()
+ 1. [Treino Heroi-Mirim]()
+ 1. [Treino Heroi]()
+1. [Referências]()
+
+## 1 - Introdução
+
+Este documento tem como objetivo de registrar o planejamento dos treinamentos que serão realizados para propiciar que conhecimentos técnicos e boas práticas possam possibilitar uma maior produtividade dos membros na execução do projeto.
+
+## 2 - Objetivos das séries de treinamentos
+
+Será realizado duas séries de treinamentos, para capacitação dos membros da equipe. Por parte da gestão, utilizaremos estes treinamentos para identificar dificuldades e facilidades dos membros de MDS. Com esta medida pretendemos diminuir a curva de aprendizado dos membros, em relação aos temas apresentados nos treinamentos, introduzi-los às tecnologias com mais rapidez e facilitar a identificação de dificuldades da equipe.
+
+## 3 - Primeira série de treinamentos - Treino Herói-Mirim
+A primeira série de treinamentos tem como objetivo introduzir os membros de MDS ao desenvolvimento de software. Tratando em seus treinamentos temas como Metodologias de desenvolvimento de software, documentação de software. Juntamente, com essa ideia pretendemos nivelar o conhecimento de certas ferramentas que serão úteis ao longo do desenvolvimento do projeto.
+
+Determinaremos a série de treinamentos Treino Herói-Mirim obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+
+Temas relacionados a primeira série de treinamentos:
+
+* Introdução às metodologias de software e documentação de software
+* Orientação à objetos
+* Git básico e avançado
+* Bash / Linux
+
+
+## 4 - Segunda série de treinamentos - Treino de Herói
+
+A segunda série de treinamentos tem como objetivo capacitar, tecnicamente, os membros das equipes de MDS e GPP, à utilizarem as ferramentas necessárias para o desenvolvimento do projeto. Tratando em seus treinamentos, temas relacionados às tecnologias que serão utilizadas na produção da solução de software.
+
+Determinaremos a série de treinamentos Treino Herói obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+
+Temas relacionados a segunda série de treinamentos:
+* Python
+* Django, Html e CSS
+
+A segunda série de treinamentos terá tempo total de 8h
+
+## 5 - Estratégia do treinamento
+
+Os treinamentos serão divididos em duas principais vertentes, parte teórica e prática. A parte teórica é caracterizado por introduzir, por meio de palestra, teorias e informações a respeito do conteúdo proposto que será ministrado. A parte prática, para sua execução, será necessário a elaboração de exercícios para fixação do conteúdo, apresentado na parte teórica. Sendo que, para a resolução dos exercícios, serão realizadas dinâmicas, com base na proposta do responsável pelo treinamento, poderá ser individual ou coletiva.  
+
+## 6 - Estrutura dos treinamentos
+
+Para a identificação do escopo e a viabilidade dos treinamentos optamos por estruturar um template para a descrição dos treinamentos, utilizando como base a NBR ISO 10015:2001.
+
+## 7 - Treinamentos
+
+### 7.1 - Treino Heroi-Mirim
+
+|||
+|-------|--|
+|**Tema**|Introdução ao Git - comandos básicos e avançados|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
+|**Na parte teórica**|Foi desenvolvido uma lista de comandos a serem abordados durante o treinamento, esta foi dividida em duas partes principais: Comandos básicos e Comandos avançados|
+|**Na parte prática**|Será feito um treinamento expositivo e conjunto, em que serão mostrados na prática exemplos da utilização dos comandos|
+|**Para testar se o treinamento obteve o sucesso**|O treinamento obterá êxito se ao final de sua realização todos os membros forem capazes de criar, configurar e utilizar um repositório git, bem como utilizar-se de gerenciamento de branches, remotos e modificações|
+|**Tempo estimado**|00h30m|
+|**Tempo realizado**|00h45m|
+|**Responsável pelo treinamento**|Arthur Temporim e Matheus Miranda|
+
+|||
+|-|-|
+|**Tema**|Introdução às Metodologias de Software e a importância dos artefatos de documentação|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Explicar aos membros uma visão inicial das principais metodologias de desenvolvimento de software, e dentro do contexto do RUP, explicar a importância dos artefatos iniciais a serem desenvolvidos|
+|**Na parte teórica**|Foi desenvolvido uma série de slides interativos com citações teóricas importantes a respeito das metodologias|
+|**Na parte prática**|Um treinamento expositivo e conjunto, em que serão explicados os aspectos básicos principais das metodologias|
+|**Para testar se o treinamento obteve o sucesso**|Os membros do grupo deverão ser capazes de perceber as principais distinções entre as metodologias, bem como a importância de suas utilizações e dos/ artefatos nelas desenvolvidos|
+|**Tempo estimado**|00h30m|
+|**Tempo realizado**|00h45m|
+|**Responsável pelo treinamento**|Eduardo Nunes|
+
+|||
+|-|-|
+|**Tema**|Orientação a objetos - uma implementação python|
+|**Será feito no dia**|18/03/2017|
+|**A necessidade desse treinamento é**|Nivelar o conhecimento da equipe de desenvolvimento os conhecimentos sobre a linguagem de programação a ser utilizada|
+|**Na parte teórica**|Explicação simples sobre conceitos de orientação a objetos e diagramas de classe, explicação sobre regras de sintax e comandos da linguagem python|
+|**Na parte prática**|Execução de um script simples e explicativo com classes e métodos no contexto do projeto|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento deverão elaborar um novo conjunto de classes do contexto do projeto, de forma que os conceitos abordados sejam utilizados|
+|**Tempo estimado**|01h00m|
+|**Tempo realizado**|00h00m|
+|**Responsável pelo treinamento**|Marcelo Ferreira|
+
+### 7.2 - Treino de Heroi
+
+|||
+|-------|--|
+|**Tema**|Python e Django|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
+|**Na parte teórica**|Foi utilizado o conteúdo das páginas de treinamento|
+|**Na parte prática**|Foram definidas questões para serem resolvidas em python e a implementação de uma aplicação simples em django com a submissão de formulário.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever código na sintax do python e entender o funcionamento da organização dos pacotes em uma aplicação feita em django|
+|**Tempo estimado**|5 dias|
+|**Tempo realizado**|5 dias|
+|**Responsável pelo treinamento**|Marcelo Ferreira|
+
+## 8 - Referências
+
+[NBR ISO 10015:2001 - Gestão da qualidade - Diretrizes para
+treinamento. Rio de Janeiro, 2001](http://licenciadorambiental.com.br/wp-content/uploads/2015/01/NBR-ISO-10.015-Gest%C3%A3o-da-qualidade-diretrizes-para-treinamento.pdf ).
