@@ -3,8 +3,11 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|09/03/2017|1.0|Introdução, Descrição do Projeto e Propósito e Justificativa do projeto| Matheus Miranda
-|13/03/2017|   |Justificativa do projeto e objetivo do projeto | Matheus Miranda 
+|09/03/2017|1.0|Introdução, Descrição do Projeto e Propósito e Justificativa do projeto| Matheus Miranda |
+|10/03/2017|1.1|Adição de tópicos necessários| Marcelo Ferreira |
+|13/03/2017|1.2|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
+|13/03/2017|1.3|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
+|14/03/2017|1.4|Melhoria em riscos de alto nível, cronograma de marcos, premissas e restrições | Marcelo Ferreira |
 
 ### 1 - Introdução
 
@@ -24,5 +27,95 @@ Percebeu-se no entanto, que muitos projetos acabavam se perdendo, uma vez que se
 
 Visto o problema e necessidade acima descritos, torna-se necessário que haja uma Plataforma de Jogos para a UnB, de modo que os jogos possam ser nela encontrados, distribuídos e utilizados de modo muito mais fácil, permitindo que esses trabalhos possam ser cada vez mais valorizados e e melhorados por meio de contribuições.
 
-### Objetivo do projeto
+### 4 - Objetivo do projeto
+
 O principal objetivo do projeto é então oferecer aos usuários uma plataforma divertida e interativa, voltada para livre distribuição e instalação dos jogos desenvolvidos na matéria de Introdução aos Jogos Eletrônicos. Com isso, objetiva-se que os projetos alcancem um público muito maior, possam ser assim mais conhecidos e atraiam a colaboração e o interesse do maior número de usuários possível.
+
+### 5 - Requisitos de alto nível
+
+Plataforma de Jogos - UnB gama é uma plataforma de disponibilização de jogos eletrônicos, não havendo necessidade de pagamento para sua utilização.
+Estará disponível como uma aplicação web no qual os alunos e envolvidos nas disciplinas de Física para Jogos e Introdução aos Jogos Eletrônicos, possam distribuir seus produtos.
+
+### 6 - Lista das partes interessadas
+
+#### Clientes
+Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília e os alunos que cursam ou cursaram a disciplina.
+Edson
+Mateus Farias
+
+#### Desenvolvimento e projeto do software
+Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são as de projetar, arquitetar tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar todo o que for necessário para a entrega do produto final.
+
+|Matrícula|Nome|Github|
+|----------|---|------|
+|15/0129815|Ícaro Pires de Souza Aragão|icaropires|
+|15/0154003|João Robson|joaorobson|
+|15/0015160|Letícia de Souza|leticiadesouza|
+|10/0120181|Rafael Bragança|rafaelbrg|
+|16/0147191|Victor Leite|victorsfleite|
+|15/0151331|Vinicius Ferreira Bernardo de Lima|ViniciusBernardo|
+
+#### Gerência de projeto
+Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Gestão de Portfólios e Projetos de Software. Possuem a responsabilidade planejar a execução o projeto, assim como garantir a qualidade do produto. Também devem auxiliar na construção, documentação, tomada de decisões referentes ao software e suas características.
+
+|Matrícula|Nome|Github|
+|----------|---|------|
+|14/0016759|Arthur Temporim|arthurTemporim|
+|14/0016813|Artur Bersan|arturbersan|
+|14/0056149|Eduardo Nunes|eduardonunes2525|
+|14/0056688|Marcelo Ferreira|marcelohpf|
+|14/0056793|Matheus Miranda|MatheusMiranda|
+
+#### Coach
+Auxiliam e orientam as equipes de desenvolvimento e gerência do projeto, facilitando a resolução de problemas e tomadas de decisões.
+
+|Disciplina|Nome|
+|----------|----|
+|Gestão de portfólios e projetos de software|Attany Nathaly|
+|Método de desenvolvimento de software|Vitor Barbosa|
+
+#### Docente
+Parte que avaliará a entrega final do produto, o planejamento e sua execução, anotando os pontos positivos e negativos durante a execução deste projeto.
+
+|Disciplina|Nome|
+|----------|----|
+|Gestão de portfólios e projetos de software e Método de desenvolvimento de software|Carla Rocha|
+
+### 7 - Riscos de alto nível
+Os principais riscos identificados para o planejamento deste projeto foram.
+
+|Risco|Nome|Descrição|
+|----|----|---------|
+|alto|Desistência de aluno|Algum aluno que compõem as equipes desistir da disciplina que está cursando e consequentemente do projeto|
+|alto|Desinteresse|Equipe pouco motivada a trabalhar e executar o projeto|
+|alto|Problemas com equipamentos|O equipamento de algum membro falhar durante a execução do projeto, pois não há como o projeto prover a manutenção ou aquisição de um novo|
+|alto|Prazo de entrega não negociável|Este projeto se limita ao tempo da disciplina, portanto atrasos no cronograma reduzem o escopo de entrega ao final do projeto|
+|alto|Infraestrutura limitada|Os requisitos mínimos de hardware exigido pelo produto pode ser superior aos que serão disponibilizados pela faculdade para instalação do produto|
+
+### 8 - Resumo do cronograma de marcos
+Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
+
+* (22/04/2017) Release 1: será entregue uma versão já funcional do produto e toda documentação necessária para sua produção.
+
+* (26/06) Release 2 será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
+
+### 9 - Resumo do orçamento
+
+O custo estimado do projeto é de X mil reais
+
+### 10 - Premissas
+
+Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
+
+* Serão disponibilizados os pacotes dos jogos e aplicativos em formato .deb, .rpm, .exe.
+* Os códigos binários submetidos à distribuição na Plataforma de Jogos UnB não possuem conteúdo malicioso que possa danificar a máquina dos usuários.
+* Alunos das disciplinas de Introdução a jogos eletrônicos e Física para jogos submeterão seus jogos nesta plataforma ao fim das disciplinas.
+* Devem haver disciplinas ou projeto dentro da faculdade com o mesmo propósito que produzam jogos e os empacotam em um dos formatos aceitos pela plataforma.
+
+### 11 - Restrições
+
+A lista a seguir apresenta as restrições impostas ao projeto e que afetam diretamente em seu planejamento e execução.
+
+* Este produto deverá ser uma aplicação web.
+* A execução deste projeto se limita a um prazo máximo de 104 dias, que se refere ao tempo de abertura e fechamento das disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
+* A equipe do projeto não deve mudar do início das disciplinas até o seu encerramento. Caso haja desistência, não é possível chamar outro integrante para compor as equipes.
