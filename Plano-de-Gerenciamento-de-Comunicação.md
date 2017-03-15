@@ -37,8 +37,10 @@ O uso do canal de comunicação principal garante que todos os membros recebam a
 
 A comunicação externa se dará de duas maneiras principais. A primeira sendo a comunicação com a professora Carla, que agirá na disciplina atuando conjuntamente com os grupos para controlar a qualidade dos projetos desenvolvidos. Esta comunicação será feita através das aulas, através do acompanhamento da wiki da disciplina, e também dos Coachs que ajudam a intermediar a comunicação entre o grupo e a professora.
 
+A segunda forma de comunicação externa se dará entre o grupo e os clientes, de modo que através de e-mails dá-se a principal forma de comunicação com estes. Uma vez marcados encontros quando necessários, os clientes e o grupo se reúnem presencialmente e a comunicação se dá por meio de conversas realizadas com um objetivo específico.
+
 | Envolvidos | Meio de comunicação |
 |:--------:| :-------------------: |
 |Professora Carla | Aulas, Coachs e wiki |
 | Edson Alves e Thiago| Emails e reuniões presenciais |
-A segunda forma de comunicação externa se dará entre o grupo e os clientes, de modo que através de e-mails dá-se a principal forma de comunicação com estes. Uma vez marcados encontros quando necessários, os clientes e o grupo se reúnem presencialmente e a comunicação se dá por meio de conversas realizadas com um objetivo específico.
+
