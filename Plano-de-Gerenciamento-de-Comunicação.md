@@ -15,7 +15,7 @@ Este documento possui como principal objetivo definir explicitamente os recursos
 
 | Ferramenta | Nome | Descrição | Utilidade |
 | :--------: | :--: | :--------:|:---------:|
-|            | Telegram     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores com seu foco em segurança e velocidade. | meio de comunicação rápida entre a equipe de gerência, desenvolvimento |
+|           | Telegram     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores com seu foco em segurança e velocidade. | meio de comunicação rápida entre a equipe de gerência, desenvolvimento |
 |           | gmail | É um serviço de email multi-plataforma desenvolvido pela Google | permite comunicação formal entre os envolvidos e os clientes. |
 |           | talkgoogle | É um chat web exclusivo para comunicação durante a confecção colaborativa de documentos no google drive. | Rápida comunicação durante a elaboração de documentos, sem necessidade de sair da página do documento. |
 |           | hangouts   | É um serviço de comunicação de chat e videochamadas em grupo, com possibilidade de compartilhamento de tela. | possibilitar a reunião não presencial com no máximo 10 membros da equipe para discussões e tomadas de decisões. |
