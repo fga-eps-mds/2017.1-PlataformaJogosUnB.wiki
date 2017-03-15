@@ -4,6 +4,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |14/03/2017|1.0|Criação da estrutura base|Arthur Temporim|
+|15/03/2017|2.0|Conteúdo do documento adicionado|Arthur Temporim|
 
 ## Sumário
 
@@ -11,30 +12,89 @@
 2. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#2---requisitos)
 3. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#3---atributo-dos-requisitos)
 4. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#4---rastreabilidade)
-5. [gerência de mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#5---gerência-de-mudança)
-6. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#6---técnicas-de-elicitação)
-7. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#7---referências)
+5. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#6---técnicas-de-elicitação)
+6. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerênciamento-de-Requisitos#7---referências)
 
 ## 1 - Introdução
 
-Este documento tem como objetivo registrar todo gerênciamento dos requisitos do projeto, desde a coleta até a implementação do mesmo.
+Este documento tem como objetivo descrever todo gerênciamento dos requisitos do projeto, desde a coleta até a implementação do mesmo.
+Para que este objetivo seja alcançado é necessário, estabelecer rastreabilidade, escolher atributos de requisitos e por fim a elaboração do plano.
 
 ## 2 - Requisitos
 
+Os requisitos do projeto vão além do que apenas Casos de Uso (UC), eles serão classificados em **Problema**, **Necessidades**, **Características**, **Requisitos** e por fim **Caso de Uso**.
+
+Ao chegar no nivel dos casos de uso é possível notar que cada UC define uma sequência de ações realizadas por um sistema que produz um resultado de valor observável para determinado ator.
+
 ## 3 - Atributo dos Requisitos
+
+Para controlar as informações associadas a um item de rastreabilidade são usados os atributos de requisitos. Os atributos que srão usados no projeto são:
+
+* Risco
+
+* Benefício
+
+* Esforço
+
+* Estabilidade
+
+* Impacto na Arquitetura
+
+### 3.1 - Caso de Uso
+
+Para garantir a compreensão de todos os envolvidos, os casos de uso são documentados da seguinte forma:
+
+* Descição
+
+
+* Ator Principal
+
+
+* Condições
+  * Pré-Condições
+  * Pós-Condições
+
+
+* Fluxo de Eventos
+  * Fluxo Básico
+  * Fluxo Alternativo
+  * Fluxo de Exceção
+
+
 
 ## 4 - Rastreabilidade
 
-## 5 - Gerência de Mudança
+A rastreabilidade serve para rastrear um elemento do projeto com outros elementos correlatos. Para compreender a origem dos requisitos, cada requisito terá uma chave de identificação de acordo com:
 
-## 6 - Técnicas de Elicitação
+1. Problema
+
+* Necessidade
+
+* Característica
+
+* requisito
+
+* Caso de uso
+
+Dessa forma é possível montar uma matriz de rastreabilidade sabendo a quais níveis superiores cada UC pertence. Por exemplo, o primeiro caso de uso do projeto terá como o valor: 1.1.1.1.1
+
+## 5 - Coleta de Dados
+
+Para conseguir extrair os requisitos do cliente as seguintes técnicas de elicitação de requisitos serão utilizadas:
 
 | | |
 |-|-|
-|**Brainstorming**||
-|**Prototipação**||
+|**Brainstorming**|Todos os envolvidos devem expressar tudo o que acham importante para o projeto por um curto período de tempo, cerca de 15 minutos. Após todos os participantes exporem suas ideias, um facilitador conduz o grupo para priorização dos resultados.|
+|**Entrevista**|Com a aplicação de entrevistas é possível ter certeza da informação que se deseja alcançar, logo as perguntas devem ser elaboradas com o objetivo de extrair informações do entrevistado.|
 
-## 7 - Referências
+## 6 - Referências
 
-[NBR ISO 10015:2001 - Gestão da qualidade - Diretrizes para
-treinamento. Rio de Janeiro, 2001](http://licenciadorambiental.com.br/wp-content/uploads/2015/01/NBR-ISO-10.015-Gest%C3%A3o-da-qualidade-diretrizes-para-treinamento.pdf ).
+[Atividade:  Desenvolver Plano de Gerenciamento de Requisitos. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/activity/ac_devra.htm).
+
+[Artefato: Caso de Uso. RUP,2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
+
+[Conceitos: Rastreabilidade. RUP,2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
+
+[Detalhamento do Fluxo de Trabalho:  Analisar o Problema. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/workflow/requirem/wfs_anpr.htm).
+
+[Orientações de Trabalho: Brainstorming e Filtro de Idéias. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/workguid/wg_brnst.htm).
