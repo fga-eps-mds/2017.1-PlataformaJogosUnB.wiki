@@ -68,13 +68,13 @@ A rastreabilidade serve para rastrear um elemento do projeto com outros elemento
 
 1. Problema
 
-* Necessidade
+2. Necessidade
 
-* Característica
+3. Característica
 
-* requisito
+4. requisito
 
-* Caso de uso
+5. Caso de uso
 
 Dessa forma é possível montar uma matriz de rastreabilidade sabendo a quais níveis superiores cada UC pertence. Por exemplo, o primeiro caso de uso do projeto terá como o valor: 1.1.1.1.1
 
