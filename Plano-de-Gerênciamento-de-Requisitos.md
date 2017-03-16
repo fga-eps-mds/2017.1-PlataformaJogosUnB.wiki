@@ -172,9 +172,9 @@ Para conseguir extrair os requisitos do cliente as seguintes técnicas de elicit
 
 [Atividade:  Desenvolver Plano de Gerenciamento de Requisitos. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/activity/ac_devra.htm).
 
-[Artefato: Caso de Uso. RUP,2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
+[Artefato: Caso de Uso. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
 
-[Conceitos: Rastreabilidade. RUP,2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
+[Conceitos: Rastreabilidade. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_uc.htm).
 
 [Detalhamento do Fluxo de Trabalho:  Analisar o Problema. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/workflow/requirem/wfs_anpr.htm).
 
