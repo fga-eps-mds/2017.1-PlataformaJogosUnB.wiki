@@ -52,9 +52,12 @@ Estará disponível como uma aplicação web no qual os alunos e envolvidos nas 
 ## 6 - Lista das partes interessadas
 
 ### Clientes
-Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília e os alunos que cursam ou cursaram a disciplina.
+Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília.
+
 Edson
 Mateus Farias
+Fábio Mendes
+
 
 ### Desenvolvimento e projeto do software
 Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são as de projetar, arquitetar tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar todo o que for necessário para a entrega do produto final.
@@ -120,7 +123,7 @@ O custo estimado do projeto é de X mil reais
 
 Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
 
-* Serão disponibilizados os pacotes dos jogos e aplicativos em formato .deb, .rpm, .exe.
+* Serão disponibilizados os pacotes dos jogos e aplicativos em formato .deb, .exe e .app
 * Os códigos binários submetidos à distribuição na Plataforma de Jogos UnB não possuem conteúdo malicioso que possa danificar a máquina dos usuários.
 * Alunos das disciplinas de Introdução a jogos eletrônicos e Física para jogos submeterão seus jogos nesta plataforma ao fim das disciplinas.
 * Devem haver disciplinas ou projeto dentro da faculdade com o mesmo propósito que produzam jogos e os empacotam em um dos formatos aceitos pela plataforma.

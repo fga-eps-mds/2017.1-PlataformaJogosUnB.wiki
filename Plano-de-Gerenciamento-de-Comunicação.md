@@ -3,7 +3,9 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |10/03/2017|1.0|Adicionando Introdução, Ferramentas e Estratégia de Comunicação|Marcelo Ferreira|
-|13/03/2017|1.1|Atualizando Introdução - Adicionando Objetivo, imagens e Comunicação externa | Matheus Miranda
+|13/03/2017|1.1|Atualizando Introdução - Adicionando Objetivo, imagens e Comunicação externa | Matheus Miranda|
+|16/03/2017|1.2|Troca de ferramenta e adição do modelo de atas de reunião | Marcelo Ferreira|
+
 
 ## Introdução
 Este documento define o conjunto de ferramentas e estratégias de comunicação internas e externas a serem utilizadas para a comunicação entre os envolvidos na Plataforma de Jogos UnB Gama.
@@ -15,11 +17,11 @@ Este documento possui como principal objetivo definir explicitamente os recursos
 
 | Ferramenta | Nome | Descrição | Utilidade |
 | :--------: | :--: | :--------:|:---------:|
-|           | Telegram     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores com seu foco em segurança e velocidade. | meio de comunicação rápida entre a equipe de gerência, desenvolvimento |
-|           | gmail | É um serviço de email multi-plataforma desenvolvido pela Google | permite comunicação formal entre os envolvidos e os clientes. |
-|           | talkgoogle | É um chat web exclusivo para comunicação durante a confecção colaborativa de documentos no google drive. | Rápida comunicação durante a elaboração de documentos, sem necessidade de sair da página do documento. |
-|           | hangouts   | É um serviço de comunicação de chat e videochamadas em grupo, com possibilidade de compartilhamento de tela. | possibilitar a reunião não presencial com no máximo 10 membros da equipe para discussões e tomadas de decisões. |
-|           | github     | É um sourceforge para projetos que usam versionamento git. | garante a comunicação em issues que ficarão documentadas no repositório do projeto, bem como futuramente possibilitará a comunicação entre pessoas interessadas em contribuir com o projeto e os mantenedores deste. |
+|![Slack](imagem/slack.png)| Slack     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores que possibilita criação de grupos e integração com outras ferramentas. | meio de comunicação rápida entre os *stakeholders* com criação de grupos para desenvolvedores, gestores, desenvolvedores e gestores e um para comunicar com os clientes. |
+|![Gmail](imagem/gmail.png)| Gmail | É um serviço de email multi-plataforma desenvolvido pela Google | permite comunicação formal entre os envolvidos e os clientes. |
+|![googletalk](imagem/google_talk.png)| Google talk | É um chat web exclusivo para comunicação durante a confecção colaborativa de documentos no google drive. | Rápida comunicação durante a elaboração de documentos, sem necessidade de sair da página do documento. |
+|![hangouts](imagem/hangouts.png)| Hangouts   | É um serviço de comunicação de chat e videochamadas em grupo, com possibilidade de compartilhamento de tela. | possibilitar a reunião não presencial com no máximo 10 membros da equipe para discussões e tomadas de decisões. |
+|![github](imagem/github.png)| Github     | É um sourceforge para projetos que usam versionamento git. | garante a comunicação por meio de issues e páginas da wiki que ficarão documentadas no repositório do projeto, bem como futuramente possibilitará a comunicação entre pessoas interessadas em contribuir com o projeto e os mantenedores deste. |
 
 ## Estratégia de comunicação
 
@@ -37,10 +39,22 @@ O uso do canal de comunicação principal garante que todos os membros recebam a
 
 A comunicação externa se dará de duas maneiras principais. A primeira sendo a comunicação com a professora Carla, que agirá na disciplina atuando conjuntamente com os grupos para controlar a qualidade dos projetos desenvolvidos. Esta comunicação será feita através das aulas, através do acompanhamento da wiki da disciplina, e também dos Coachs que ajudam a intermediar a comunicação entre o grupo e a professora.
 
-A segunda forma de comunicação externa se dará entre o grupo e os clientes, de modo que através de e-mails dá-se a principal forma de comunicação com estes. Uma vez marcados encontros quando necessários, os clientes e o grupo se reúnem presencialmente e a comunicação se dá por meio de conversas realizadas com um objetivo específico.
+A segunda forma de comunicação externa se dará entre o grupo e os clientes, de modo que através de grupos no slack dá-se a principal forma de comunicação com estes. Uma vez marcados encontros quando necessários, os clientes e o grupo se reúnem presencialmente e a comunicação se dá por meio de conversas realizadas com um objetivo específico.
 
 | Envolvidos | Meio de comunicação |
 |:--------:| :-------------------: |
 |Professora Carla | Aulas, Coachs e wiki |
-| Edson Alves e Thiago| Emails e reuniões presenciais |
+| Edson Alves e Thiago| Slack, Emails e reuniões presenciais |
 
+## Reuniões
+
+Todas as reuniões marcadas deverão ser dumentadas na forma de atas.
+As atas de reuniões deverão conter os seguintes atributos:
+
+| | |
+|-|-|
+|Data|em que ocorreu a reunião DD/MM/AAAA|
+|Local|lugar em que a reunião aconteceu oficialmente|
+|Duração|descreve horário de início e termino da reunião HH:MM ~ HH:MM|
+|Participantes|indicar o nome e papel das pessoas presentes|
+|Registros|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|

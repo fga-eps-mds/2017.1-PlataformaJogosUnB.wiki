@@ -3,6 +3,10 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |12/03/2017|1.0|Criação dos entregáveis|Marcelo Ferreira|
+|12/03/2017|1.0|Distribuição dos entregáveis junto ao cronograma|Marcelo Ferreira|
+
+## Estrutura Analítica do Projeto V1.0
+![EAPV1.0](imagem/EAPV1.0.png)
 
 ## Estrutura Analítica do Projeto V0.1
-![EAP](imagem/EAPV0.1.png)
+![EAPV0.1](imagem/EAPV0.1.png)
