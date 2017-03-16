@@ -5,6 +5,7 @@
 |:----:|:------:|:---------:|:-----:|
 |14/03/2017|1.0|Criação da estrutura base|Arthur Temporim|
 |15/03/2017|2.0|Conteúdo do documento adicionado|Arthur Temporim|
+|16/03/2017|2.0|Descrição dos requisitos atualizada|Arthur Temporim|
 
 ## Sumário
 
@@ -40,9 +41,89 @@ Para controlar as informações associadas a um item de rastreabilidade são usa
 
 * Impacto na Arquitetura
 
-### 3.1 - Caso de Uso
+Além disso, cada cama de requisito possui atributos que são usados para descrição dos requisito. Segue abaixo a definição de cada um deles:
 
-Para garantir a compreensão de todos os envolvidos, os casos de uso são documentados da seguinte forma:
+### 3.1 - Problema
+
+O problema é a camada mais externa dos requisitos, sua documentação deve conter os seguintes campos:
+
+* Identificador
+
+Deve-se usar a sigla **PB** + **número** do requisito de acordo com a matriz de rastreabilidade.
+
+> PB *n*
+
+* Nome
+
+Nome do requisito;
+
+* Descrição
+
+Descrição do requisito;
+
+### 3.2 - Necessidades
+
+A Necessidade é o requisito que descreve partes do problema a ser atacado, sua documentação deve conter os seguintes campos:
+
+* Identificador
+
+Deve-se usar a sigla **NE** + **número** do requisito de acordo com a matriz de rastreabilidade.
+
+> NE *n*
+
+* Nome
+
+Nome do requisito;
+
+* Descrição
+
+Descrição do requisito;
+
+### 3.3 - Características
+
+A Característica é o requisito que descreve partes da necessidade a ser atacada, sua documentação deve conter os seguintes campos:
+
+* Identificador
+
+Deve-se usar a sigla **CA** + **número** do requisito de acordo com a matriz de rastreabilidade.
+
+> CA *n*
+
+* Nome
+
+Nome do requisito;
+
+* Descrição
+
+Descrição do requisito;
+
+### 3.4 - Requisitos
+
+O Requisito descreve partes da característica a ser atacada, sua documentação deve conter os seguintes campos:
+
+* Identificador
+
+Deve-se usar a sigla **RE** + **número** do requisito de acordo com a matriz de rastreabilidade.
+
+> RE *n*
+
+* Nome
+
+Nome do requisito;
+
+* Descrição
+
+Descrição do requisito;
+
+### 3.5 - Caso de Uso
+
+O caso de uso é o nível mais baixo dos requisitos, a Documentação dos UC devem ser feitas da seguinte forma:
+
+* Identificador
+
+Deve-se usar a sigla **UC** + **número** do requisito de acordo com a matriz de rastreabilidade.
+
+> UC *n*
 
 * Descição
 
