@@ -5,7 +5,7 @@
 |:----:|:------:|:---------:|:-----:|
 |14/03/2017|1.0|Criação da estrutura base|Arthur Temporim|
 |15/03/2017|2.0|Conteúdo do documento adicionado|Arthur Temporim|
-|16/03/2017|2.0|Descrição dos requisitos atualizada|Arthur Temporim|
+|16/03/2017|3.0|Descrição dos requisitos atualizada|Arthur Temporim|
 
 ## Sumário
 
