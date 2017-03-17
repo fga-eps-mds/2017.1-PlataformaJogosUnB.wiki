@@ -51,6 +51,6 @@ Reuniões necessárias com clientes de acordo com o [plano de comunicações](ht
 |MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|
 |MDS-Thiago Pereira|:x:|:white_check_mark:|
 |MDS-Varley|:x:|:x:|
-|MDS-Victor Leite|:x:|:white_check_mark:|
+|MDS-Victor Leite|:x:|:x:|
 |MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|
 |MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|
