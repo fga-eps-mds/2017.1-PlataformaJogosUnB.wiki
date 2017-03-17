@@ -10,19 +10,19 @@
 |----|--------|-----------------|
 |Cliente|Edson Júnior|:white_check_mark:|
 |Cliente|Fábio Mendes|:white_check_mark:|
-|GPP|Marcelo Ferreira|:white_check_mark:|
-|GPP|Artur Bersan|:white_check_mark:|
-|GPP|Matheus Miranda|:x:|
-|GPP|Eduardo Nunes|:white_check_mark:|
 |GPP|Arthur Temporim|:white_check_mark:|
-|MDS|Ícaro Aragão|:white_check_mark:|
+|GPP|Artur Bersan|:white_check_mark:|
+|GPP|Eduardo Nunes|:white_check_mark:|
+|GPP|Marcelo Ferreira|:white_check_mark:|
+|GPP|Matheus Miranda|:x:|
 |MDS|João Robson|:x:|
 |MDS|Letícia de Souza|:x:|
 |MDS|Rafael Bragança|:white_check_mark:|
+|MDS|Thiago Pereira|:x:|
+|MDS|Varley|:x:|
 |MDS|Victor Leite|:x:|
 |MDS|Vinicius de Lima|:white_check_mark:|
-|MDS|Varley|:x:|
-|MDS|Thiago Pereira|:x:|
+|MDS|Ícaro Aragão|:white_check_mark:|
 
 # Pauta
 
