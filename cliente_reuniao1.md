@@ -42,12 +42,15 @@
 # Registros
 
 * Elicitação de requisitos
-    * Identificação dos problemas
-    * Identificação das necessidades
+    * Foi relatado os problemas que o cliente enfrenta.
+    * Foi identificada as necessidades do cliente
 * Definição dos tipos de pacotes aceitos
     * .deb, .exe, .app
 * Ideias de funcionalidades futuras
     * Disponibilizar arte dos jogos
     * Recomendações
 * Escolha de tecnologia usada no produto
-* Definição de canal de comunicação
+    * Framework django;
+    * Banco de dados a escolha do projeto
+    * Servidor nginx
+* Definição de canal de comunicação: Slack
