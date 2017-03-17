@@ -3,6 +3,8 @@ Histórico de Revisão
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 16/03/2017 | 0.1    | Estruturando o documento     | Artur Bersan  |
+| 16/03/2017 | 0.2    | Escrevendo o primeiro tópico     | Artur Bersan  |
+| 17/03/2017 | 0.3    | Escrevendo o seegundo tópico     | Artur Bersan  |
 
 ## Sumário
 
