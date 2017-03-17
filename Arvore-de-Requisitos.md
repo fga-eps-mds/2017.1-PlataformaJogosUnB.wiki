@@ -21,3 +21,10 @@ Histórico de Revisão
 | P01 | A pouca visibilidade dos jogos produzidos pelos alunos da Universidade de Brasília em disciplinas disponibilizadas pela universidade.  | Os desenvolvedores dos jogos, seus possíveis clientes ou jogadores e futuros contribuintes para os softwares em questão. | O não reconhecimento pelos trabalhos realizados nessas disciplinas, a não utilização e conhecimento dos jogos produzidos e o difícil acesso para futuros contribuidores para a continuidade dos softwares. | Uma plataforma de disponibilização dos jogos |
 
 
+##2 Necessidades
+
+| ID  | Necessidade                                                            | Solução atual                                                                    | Solução proposta                                                   |
+|-----|------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| N01 | Disponibilizar os jogos desenvolvidos pelos alunos da UnB para uso do público geral.| O possível cliente deve procurar pelo repositório do jogo, fazer o download e compilar o código, e caso haja dependências, ele deve resolvê-las. | Empacotar os jogos para as mais diversas plataformas (windows, .rpm, .deb e etc) e disponibilizar esses jogos em uma plataforma. |
+| N02 | Recuperar os jogos desenvolvidos pelos alunos da UnB e fornecé-los como base de estudos ou projetos para contribuição. | O possível aluno/contribuidor raramente sabe da existência desses projetos. | Disponibilizar os jogos com um fácil acesso ao repositório e contato com o desenvolvedor. |
+| N03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
