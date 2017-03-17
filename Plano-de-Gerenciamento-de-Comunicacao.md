@@ -65,4 +65,5 @@ As atas de reuniões deverão conter os seguintes atributos:
 |Local|lugar em que a reunião aconteceu oficialmente|
 |Duração|descreve horário de início e termino da reunião HH:MM ~ HH:MM|
 |Participantes|indicar o nome e papel das pessoas presentes|
+|Objetivos|explicita a pauta da reunião|
 |Registros|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|

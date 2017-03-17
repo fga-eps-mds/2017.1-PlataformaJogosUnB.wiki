@@ -7,5 +7,5 @@ Neste documento estará contido todas as atas de reuniões internas e externas d
 
 ## Com cliente
 
-* [Reunião 1 15/03/2017]()
-* [Reunião 2 16/03/2017]()
+* [Reunião 1 15/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao1)
+* [Reunião 2 16/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao2)

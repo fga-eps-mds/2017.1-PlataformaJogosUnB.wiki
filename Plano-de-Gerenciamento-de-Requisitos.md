@@ -159,7 +159,7 @@ A rastreabilidade serve para rastrear um elemento do projeto com outros elemento
 
 Dessa forma é possível montar uma matriz de rastreabilidade sabendo a quais níveis superiores cada UC pertence. Por exemplo, o primeiro caso de uso do projeto terá como o valor: 1.1.1.1.1
 
-## 5 - Coleta de Dados
+## 5 - Técnicas de Elicitação
 
 Para conseguir extrair os requisitos do cliente as seguintes técnicas de elicitação de requisitos serão utilizadas:
 

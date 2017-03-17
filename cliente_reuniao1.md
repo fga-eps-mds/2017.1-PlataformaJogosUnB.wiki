@@ -1,0 +1,53 @@
+# Informações
+
+* **Data**: 15/03/2017
+* **Início**: 14:40
+* **Fim**: 15:10
+* **Local**: Laboratório Lappis, Faculdade Gama - UnB
+# Participantes
+
+|Parte Interessada|Nome|Presença|
+|----|--------|-----------------|
+|Cliente|Edson Júnior|:white_check_mark:|
+|Cliente|Fábio Mendes|:white_check_mark:|
+|GPP|Marcelo Ferreira|:white_check_mark:|
+|GPP|Artur Bersan|:white_check_mark:|
+|GPP|Matheus Miranda|:x:|
+|GPP|Eduardo Nunes|:white_check_mark:|
+|GPP|Arthur Temporim|:white_check_mark:|
+|MDS|Ícaro Aragão|:white_check_mark:|
+|MDS|João Robson|:x:|
+|MDS|Letícia de Souza|:x:|
+|MDS|Rafael Bragança|:white_check_mark:|
+|MDS|Victor Leite|:x:|
+|MDS|Vinicius de Lima|:white_check_mark:|
+|MDS|Varley|:x:|
+|MDS|Thiago Pereira|:x:|
+
+# Pauta
+
+* Entender qual o problema a ser resolvido
+* Escopo
+	* Visão do cliente do sistema
+	* Principais funcionalidade
+		* Login e Perfil de usuario
+		* Jogos favoritos
+		* Comentários
+		* Avaliações		
+	* Pagamento entra no contexto do projeto?
+	* Atributos dos jogos
+* Cronograma de atividades
+* Definir meio de comunicação
+
+# Registros
+
+* Elicitação de requisitos
+    * Identificação dos problemas
+    * Identificação das necessidades
+* Definição dos tipos de pacotes aceitos
+    * .deb, .exe, .app
+* Ideias de funcionalidades futuras
+    * Disponibilizar arte dos jogos
+    * Recomendações
+* Escolha de tecnologia usada no produto
+* Definição de canal de comunicação
