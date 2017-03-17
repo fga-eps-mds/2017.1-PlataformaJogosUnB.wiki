@@ -11,8 +11,8 @@
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#2---objetivo)
 1. [Ferramentas de Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#3---ferramentas-de-comunicação)
 1. [Estratégia de comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#4---estratégia-de-comunicação)
-    1. [Comunicação interna](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#4.1---comunicação-interna)
-    1. [Comunicação externa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#4.2---comunicação-enxterna)
+    1. [Comunicação interna](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#41---comunicação-interna)
+    1. [Comunicação externa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#42---comunicação-enxterna)
 1. [Reuniões](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao#5---reuniões)
 
 ## 1 - Introdução
