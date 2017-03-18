@@ -32,5 +32,20 @@ Histórico de Revisão
 | NE 03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
 | NE 04 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
 
+## 3. Características 
+
+| ID  | Característica                                                                                                                     |
+|-----|------------------------------------------------------------------------------------------------------------------------------------|
+| C01 | O sistema deve disponibilizar os jogos empacotados para as mais diversas plataformas com um padrão de empacotamento entre todos os jogos da plataforma  |
+| C02 | O sistema deve disponibilizar os jogos em um portfólio |
+| C03 | O sistema deve disponibilizar uma página por jogo |
+| C04 | O sistema deve disponibilizar uma série de screen shots do jogo |
+| C05 | O sistema deve disponibilizar uma breve descrição do jogo com link pro repositório e contato com os desenvolvedores |
+| C06 | O sistema deve disponibilizar um vídeo de exposição do jogo |
+| C07 | O sistema deve disponibilizar estatística dos jogos |
+| C08 | O sistema deve disponibilizar uma área para gerenciamento do site
+| C09 | O sistema deve disponibilizar uma área de post e blog
+| C10 | O sistema deve ser responsivo 
+
 ## Imagem da Matriz de Requisitos
 ![EAPV1.0](imagem/matriz_de_requisitos.png)
