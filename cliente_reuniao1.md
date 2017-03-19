@@ -54,3 +54,10 @@
     * Banco de dados a escolha do projeto
     * Servidor nginx
 * Definição de canal de comunicação: Slack
+
+# Pendências
+
+* Criação de grupo do Slack para comunicação com os clientes.
+* Estabelecimento de contato com o professor Thiago, com o objetivo de tratar a respeito das diagramações desenvolvidas.
+* Definição conclusiva em relação às tecnologias a serem utilizadas.
+* Definição das funcionalidades principais para limitação do escopo.

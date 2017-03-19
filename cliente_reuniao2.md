@@ -44,3 +44,8 @@
 * Há a preferência por interfaces dinâmicas assíncronas, mas não há restrições
 * É exigido o uso de interface responsiva
 * Delimitação do escopo:
+
+# Pendências
+
+* Analizar possíveis funcionalidades, e limitar escopo do projeto.
+* Definir framework Javascript a ser utilizado.

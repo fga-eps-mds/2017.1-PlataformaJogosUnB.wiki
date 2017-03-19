@@ -6,39 +6,39 @@ Neste documento estará contido todas as atas de reuniões internas e externas d
 
 Trata das reuniões estabelecidas no [plano de comunicações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao) na seção de reunições internas.
 
-### Reuniões
+#### Reuniões da equipe realizadas
 
-* [Reunião 1 18/03/2017]()
+* [Reunião 1 18/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao1)
 
-### Quadro de presença
+#### Quadro de presença
 
 |Nome|18/03/2017|
 |-----|----------|
-|GPP-Arthur Temporim|:arrows_clockwise:|
-|GPP-Artur Bersan|:arrows_clockwise:|
-|GPP-Eduardo Nunes|:arrows_clockwise:|
-|GPP-Marcelo Ferreira|:arrows_clockwise:|
-|GPP-Matheus Miranda|:arrows_clockwise:|
-|MDS-João Robson|:arrows_clockwise:|
-|MDS-Letícia de Souza|:arrows_clockwise:|
-|MDS-Rafael Bragança|:arrows_clockwise:|
-|MDS-Thiago Pereira|:arrows_clockwise:|
-|MDS-Varley|:arrows_clockwise:|
-|MDS-Victor Leite|:arrows_clockwise:|
-|MDS-Vinicius de Lima|:arrows_clockwise:|
-|MDS-Ícaro Aragão|:arrows_clockwise:|
+|GPP-Arthur Temporim|:white_check_mark:|
+|GPP-Artur Bersan|:white_check_mark:|
+|GPP-Eduardo Nunes|:white_check_mark:|
+|GPP-Marcelo Ferreira|:white_check_mark:|
+|GPP-Matheus Miranda|:white_check_mark:|
+|MDS-João Robson|:white_check_mark:|
+|MDS-Letícia de Souza|:white_check_mark:|
+|MDS-Rafael Bragança|:white_check_mark:|
+|MDS-Thiago Pereira|:white_check_mark:|
+|MDS-Varley|:white_check_mark:|
+|MDS-Victor Leite|:white_check_mark:|
+|MDS-Vinicius de Lima|:white_check_mark:|
+|MDS-Ícaro Aragão|:white_check_mark:|
 
 
 ## Com cliente
 
 Reuniões necessárias com clientes de acordo com o [plano de comunicações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao).
 
-### Reuniões
+#### Reuniões com o cliente realizadas
 
 * [Reunião 1 15/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao1)
 * [Reunião 2 16/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao2)
 
-### Quadro de presença
+#### Quadro de presença
 |Nome|15/03/2017|16/03/2017|
 |-----|----------|----------|
 |GPP-Arthur Temporim|:white_check_mark:|:white_check_mark:|
