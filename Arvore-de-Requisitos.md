@@ -34,20 +34,40 @@ Histórico de Revisão
 | NE 03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
 | NE 04 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
 
-## 3. Características 
+## 3. Características
 
 | ID  | Característica                                                                                                                     |
 |-----|------------------------------------------------------------------------------------------------------------------------------------|
-| C01 | O sistema deve disponibilizar os jogos empacotados para as mais diversas plataformas com um padrão de empacotamento entre todos os jogos da plataforma  |
-| C02 | O sistema deve disponibilizar os jogos em um portfólio |
-| C03 | O sistema deve disponibilizar uma página por jogo |
+| C01 | O sistema deve disponibilizar instaladores dos jogos para todas as principais distribuições |
+| C02 | O sistema deve disponibilizar os jogos em um portifólio virtual |
 | C04 | O sistema deve disponibilizar uma série de screen shots do jogo |
-| C05 | O sistema deve disponibilizar uma breve descrição do jogo com link pro repositório e contato com os desenvolvedores |
+| C05 | O sistema deve disponibilizar uma breve descrição do jogo, com link pros repositórios e contato com os desenvolvedores |
 | C06 | O sistema deve disponibilizar um vídeo de exposição do jogo |
-| C07 | O sistema deve disponibilizar estatística dos jogos |
-| C08 | O sistema deve disponibilizar uma área para gerenciamento do site
-| C09 | O sistema deve disponibilizar uma área de post e blog
-| C10 | O sistema deve ser responsivo 
+| C07 | O sistema deve disponibilizar estatísticas dos jogos |
+| C08 | O sistema deve disponibilizar uma área para gerenciamento do portifólio virtual de jogos |
+| C09 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
+| C10 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
+| C11 | O sistema deve disponibilar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
+| C12 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
+
+## 4. Requisitos
+
+## 4.1. Requisitos Funcionais
+
+| RF01 | Os usuários devem conseguir visualizar diversas informações dos jogos |
+| RF02 | Os usuários devem conseguir facilmente baixar e instalar jogos, através de seus instaladores |
+| RF03 | Os usuários devem conseguir avaliar os jogos por eles baixados |
+| RF04 | Os usuários devem conseguir deixar comentários a respeito dos jogos |
+| RF05 | O administrador deve conseguir adicionar jogos no portifólio de jogos disponíveis na aplicação |
+| RF06 | Os usuários devem conseguir buscar por jogos na plataforma |
+| RF07 | Os usuários devem conseguir reportar bugs e falhas encontrados nos jogos |
+| RF08 | O administrador deve conseguir adicionar notícias |
+| RF09 | Os usuários devem conseguir compartilhar informações a respeito dos jogos em suas redes sociais |
+
+## 4.2. Requisitos Não-Funcionais
+
+| RNF1 | O sistema deve ser responsivo |
+| RNF2 | Os instaladores dos jogos baixados devem ser seguros e não conter vírus ou outras ameaças |
 
 ## Imagem da Matriz de Requisitos
 ![EAPV1.0](imagem/matriz_de_requisitos.png)
