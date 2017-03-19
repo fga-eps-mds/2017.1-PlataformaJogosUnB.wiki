@@ -6,6 +6,7 @@
 |14/03/2017|1.0|Criação da estrutura base|Arthur Temporim|
 |15/03/2017|2.0|Conteúdo do documento adicionado|Arthur Temporim|
 |16/03/2017|3.0|Descrição dos requisitos atualizada|Arthur Temporim|
+|19/03/2017|4.0|Alteração nos níveis de rastreabilidade dos requisitos e modificação das descrições|Matheus Miranda|
 
 ## Sumário
 
@@ -23,9 +24,9 @@ Para que este objetivo seja alcançado é necessário, estabelecer rastreabilida
 
 ## 2 - Requisitos
 
-Os requisitos do projeto vão além do que apenas Casos de Uso (UC), eles serão classificados em **Problema**, **Necessidades**, **Características**, **Requisitos** e por fim **Caso de Uso**.
+Dentro do contexto do projeto os requisitos serão classificados em 5 níveis de rastreabilidade, sendo eles: **Problema**, **Necessidades**, **Características**, **Requisitos Funcionais e Não-Funcionais** e por fim **Casos de Uso**.
 
-Ao chegar no nivel dos casos de uso é possível notar que cada UC define uma sequência de ações realizadas por um sistema que produz um resultado de valor observável para determinado ator.
+Ao chegar no nivel dos casos de uso é possível notar que cada UC define uma sequência de ações realizadas pelo sistema e que produzem um resultado de valor observável para determinado ator.
 
 ## 3 - Atributo dos Requisitos
 
@@ -45,7 +46,7 @@ Além disso, cada cama de requisito possui atributos que são usados para descri
 
 ### 3.1 - Problema
 
-O problema é a camada mais externa dos requisitos, sua documentação deve conter os seguintes campos:
+Dentro do contexto do projeto, os Problemas são o nível mais alto de requisito. Os Problemas geralmente descrevem um contexto indesejado que levou à demanda de uma solução de software. Sua documentação deve conter os seguintes campos:
 
 * Identificador
 
@@ -63,7 +64,7 @@ Descrição do requisito;
 
 ### 3.2 - Necessidades
 
-A Necessidade é o requisito que descreve partes do problema a ser atacado, sua documentação deve conter os seguintes campos:
+As Necessidades são requisitos potenciais, que visam com a sua completude sanar um determinado problema. Sua documentação deve conter os seguintes campos:
 
 * Identificador
 
@@ -81,7 +82,7 @@ Descrição do requisito;
 
 ### 3.3 - Características
 
-A Característica é o requisito que descreve partes da necessidade a ser atacada, sua documentação deve conter os seguintes campos:
+A Característica é o requisito onde podem ser definidos os elementos e atributos que compõem uma solução de software, baseado nas necessidades a serem atendidas. Sua documentação deve conter os seguintes campos:
 
 * Identificador
 
@@ -97,13 +98,14 @@ Nome do requisito;
 
 Descrição do requisito;
 
-### 3.4 - Requisitos
+### 3.4 - Requisitos Funcionais e Não-Funcionais
 
-O Requisito descreve partes da característica a ser atacada, sua documentação deve conter os seguintes campos:
+Os Requisitos Funcionais mapeiam as características do sistema em funcionalidades requeridas que derivarão ações a serem executadas, ou em atributos não funcionais que caracterizam o sistema. Sua documentação deve conter os seguintes campos:
 
 * Identificador
 
-Deve-se usar a sigla **RE** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Para identificação de Requisitos Funcionais deve-se usar a sigla **RF** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Para identificação de Requisitos Não-Funcionais deve-se usar a sigla **RNF** + **número** do requisito de acordo com a matriz de rastreabilidade.
 
 > RE *n*
 
@@ -117,7 +119,7 @@ Descrição do requisito;
 
 ### 3.5 - Caso de Uso
 
-O caso de uso é o nível mais baixo dos requisitos, a Documentação dos UC devem ser feitas da seguinte forma:
+O Caso de Uso é o nível mais baixo dentro da rastrabilidade de requisitos desenvolvida no projeto, estes requisitos podem ser caracterizados dentro do sistema como ações a serem realizadas por um determinato Ator. A Documentação dos UC devem ser feitas da seguinte forma:
 
 * Identificador
 
@@ -125,7 +127,7 @@ Deve-se usar a sigla **UC** + **número** do requisito de acordo com a matriz de
 
 > UC *n*
 
-* Descição
+* Descrição
 
 
 * Ator Principal

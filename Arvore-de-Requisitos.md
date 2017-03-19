@@ -6,7 +6,7 @@ Histórico de Revisão
 | 16/03/2017 | 0.2    | Problema | Artur Bersan  |
 | 17/03/2017 | 0.3    | Necessidade     | Artur Bersan  |
 | 18/03/2017 | 0.4    | Característica     | Artur Bersan  |
-
+| 19/03/2017 | 0.5    | Adicionando Características, Requisitos Funcionais e Requisitos Não-Funcionais  | Matheus Miranda  |
 
 ## Sumário
 
