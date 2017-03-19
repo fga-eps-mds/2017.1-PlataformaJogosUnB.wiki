@@ -54,6 +54,8 @@ Histórico de Revisão
 
 ## 4.1. Requisitos Funcionais
 
+| ID   | Requisito Funcional |
+|------|-----------------------------------------------------------------------|
 | RF01 | Os usuários devem conseguir visualizar diversas informações dos jogos |
 | RF02 | Os usuários devem conseguir facilmente baixar e instalar jogos, através de seus instaladores |
 | RF03 | Os usuários devem conseguir avaliar os jogos por eles baixados |
@@ -65,7 +67,8 @@ Histórico de Revisão
 | RF09 | Os usuários devem conseguir compartilhar informações a respeito dos jogos em suas redes sociais |
 
 ## 4.2. Requisitos Não-Funcionais
-
+| ID   | Requisito Não-Funcional |
+|------|-------------------------------|
 | RNF1 | O sistema deve ser responsivo |
 | RNF2 | Os instaladores dos jogos baixados devem ser seguros e não conter vírus ou outras ameaças |
 
