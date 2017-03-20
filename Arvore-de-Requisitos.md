@@ -5,9 +5,11 @@ Histórico de Revisão
 | 16/03/2017 | 0.1    | Estruturando o documento     | Artur Bersan  |
 | 16/03/2017 | 0.2    | Problema | Artur Bersan  |
 | 17/03/2017 | 0.3    | Necessidade     | Artur Bersan  |
-| 18/03/2017 | 0.4    | Característica     | Artur Bersan  |
-| 19/03/2017 | 0.5    | Adicionando Características, Requisitos Funcionais e Requisitos Não-Funcionais  | Matheus Miranda  |
-| 20/03/2017 | 0.6    | Reestruturando o documento e adicionando características e necessidades     | Artur Bersan  |
+| 17/03/2017 | 0.4    | Imagem da matriz de Requisitos adicionada | Arthur Temporim |
+| 18/03/2017 | 0.5    | Característica     | Artur Bersan  |
+| 19/03/2017 | 0.6    | Adicionando Características, Requisitos Funcionais e Requisitos Não-Funcionais  | Matheus Miranda  |
+| 20/03/2017 | 0.7    | Reestruturando o documento e adicionando características e necessidades     | Artur Bersan  |
+| 20/03/2017 | 1.0    | Versão inicial dos requisitos finalizada | Arthur Temporim |
 
 ## Sumário
 
@@ -31,28 +33,27 @@ Histórico de Revisão
 
 | ID  | Necessidade                                                            | Solução atual                                                                    | Solução proposta                                                   |
 |-----|------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| NE 01 | Disponibilizar os jogos desenvolvidos pelos alunos da UnB para uso do público geral.| O possível cliente deve procurar pelo repositório do jogo, fazer o download e compilar o código, e caso haja dependências, ele deve resolvê-las. | Empacotar os jogos para as mais diversas plataformas (windows, .rpm, .deb e etc) e disponibilizar esses jogos em uma plataforma. |
-| NE 02 | Recuperar os jogos desenvolvidos pelos alunos da UnB e fornecé-los como base de estudos ou projetos para contribuição. | O possível aluno/contribuidor raramente sabe da existência desses projetos. | Disponibilizar os jogos com um fácil acesso ao repositório e contato com o desenvolvedor. |
-| NE 03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
-| NE 04 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
-| NE 05 | Disponibilizar dados sobre a plataforma e permitir um gerenciamento de conteúdos pelo administrador do sistema.  | Não há disponibilização desses dados.  | O sistema disponibilizará uma API e permitirá que o sistema seja gerenciado pelo administrador do sistema.
+| NE 1.1 | Disponibilizar os jogos desenvolvidos pelos alunos da UnB para uso do público geral.| O possível cliente deve procurar pelo repositório do jogo, fazer o download e compilar o código, e caso haja dependências, ele deve resolvê-las. | Empacotar os jogos para as mais diversas plataformas (windows, .rpm, .deb e etc) e disponibilizar esses jogos em uma plataforma. |
+| NE 1.2 | Recuperar os jogos desenvolvidos pelos alunos da UnB e fornecé-los como base de estudos ou projetos para contribuição. | O possível aluno/contribuidor raramente sabe da existência desses projetos. | Disponibilizar os jogos com um fácil acesso ao repositório e contato com o desenvolvedor. |
+| NE 1.3 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
+| NE 1.4 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
+| NE 1.5 | Disponibilizar dados sobre a plataforma e permitir um gerenciamento de conteúdos pelo administrador do sistema.  | Não há disponibilização desses dados.  | O sistema disponibilizará uma API e permitirá que o sistema seja gerenciado pelo administrador do sistema.
+| NE 1.6 | Ter confiabilidade nos arquipos fornecidos para download, garantido que não existem virus, malwares ou qualquer software malicioso que  possa danificar o computador dos usuários.
+| NE 1.7 | Permitir acesso de usuários avançados diretamente aos dados (por meio de uma API).
 
 ## 3. Características
 
 | ID  | Característica                                                                                                                     |
 |-----|------------------------------------------------------------------------------------------------------------------------------------|
-| C01 | O sistema deve disponibilizar instaladores dos jogos para todas as principais distribuições |
-| C02 | O sistema deve disponibilizar os jogos em um portfólio virtual |
-| C03 | O sistema deve disponibilizar uma série de screen shots do jogo |
-| C04 | O sistema deve disponibilizar uma breve descrição do jogo, com link pros repositórios e contato com os desenvolvedores |
-| C05 | O sistema deve disponibilizar um vídeo de exposição do jogo |
-| C06 | O sistema deve disponibilizar estatísticas dos jogos |
-| C07 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
-| C08 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
-| C99 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
-| C10 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
-| C11 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
-| C12 | O sistema deve disponibilizar uma API|
+| CA 1.1.1 | O sistema deve disponibilizar instaladores dos jogos para todas as principais distribuições |
+| CA 1.2.1 | O sistema deve disponibilizar arquivos de mídia que deem visibilidade para o jogo |
+| CA 1.3.1 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
+| CA 1.3.2 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
+| CA 1.4.1 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
+| CA 1.5.1 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
+| CA 1.5.2 | O sistema deve disponibilizar estatísticas dos jogos |
+| CA 1.6.1 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
+| CA 1.7.1 | O sistema deve disponibilizar uma API|
 
 ## 4. Requisitos do sistema
 
@@ -60,15 +61,15 @@ Histórico de Revisão
 
 | ID   | Requisito Funcional |
 |------|-----------------------------------------------------------------------|
-| RF01 | Os usuários devem conseguir visualizar diversas informações dos jogos |
-| RF02 | Os usuários devem conseguir facilmente baixar e instalar jogos, através de seus instaladores |
-| RF03 | Os usuários devem conseguir avaliar os jogos |
-| RF04 | Os usuários devem conseguir deixar comentários a respeito dos jogos |
-| RF05 | O administrador deve conseguir adicionar jogos no portifólio de jogos disponíveis na aplicação |
-| RF06 | Os usuários devem conseguir buscar por jogos na plataforma |
-| RF07 | Os usuários devem conseguir reportar bugs e falhas encontrados nos jogos |
-| RF08 | O administrador deve conseguir adicionar notícias |
-| RF09 | Os usuários devem conseguir compartilhar informações a respeito dos jogos em suas redes sociais |
+| RF 01 | Os usuários devem conseguir visualizar diversas informações dos jogos |
+| RF 02 | Os usuários devem conseguir facilmente baixar e instalar jogos, através de seus instaladores |
+| RF 03 | Os usuários devem conseguir avaliar os jogos |
+| RF 04 | Os usuários devem conseguir deixar comentários a respeito dos jogos |
+| RF 05 | O administrador deve conseguir adicionar jogos no portifólio de jogos disponíveis na aplicação |
+| RF 06 | Os usuários devem conseguir buscar por jogos na plataforma |
+| RF 07 | Os usuários devem conseguir reportar bugs e falhas encontrados nos jogos |
+| RF 08 | O administrador deve conseguir adicionar notícias |
+| RF 09 | Os usuários devem conseguir compartilhar informações a respeito dos jogos em suas redes sociais |
 
 ## 4.2. Requisitos Não-Funcionais
 | ID   | Requisito Não-Funcional |
