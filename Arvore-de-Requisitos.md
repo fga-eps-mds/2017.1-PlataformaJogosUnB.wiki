@@ -43,16 +43,16 @@ Histórico de Revisão
 |-----|------------------------------------------------------------------------------------------------------------------------------------|
 | C01 | O sistema deve disponibilizar instaladores dos jogos para todas as principais distribuições |
 | C02 | O sistema deve disponibilizar os jogos em um portfólio virtual |
-| C04 | O sistema deve disponibilizar uma série de screen shots do jogo |
-| C05 | O sistema deve disponibilizar uma breve descrição do jogo, com link pros repositórios e contato com os desenvolvedores |
-| C06 | O sistema deve disponibilizar um vídeo de exposição do jogo |
-| C07 | O sistema deve disponibilizar estatísticas dos jogos |
-| C08 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
-| C09 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
-| C10 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
-| C11 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
-| C12 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
-| C13 | O sistema deve disponibilizar uma API|
+| C03 | O sistema deve disponibilizar uma série de screen shots do jogo |
+| C04 | O sistema deve disponibilizar uma breve descrição do jogo, com link pros repositórios e contato com os desenvolvedores |
+| C05 | O sistema deve disponibilizar um vídeo de exposição do jogo |
+| C06 | O sistema deve disponibilizar estatísticas dos jogos |
+| C07 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
+| C08 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
+| C99 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
+| C10 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
+| C11 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
+| C12 | O sistema deve disponibilizar uma API|
 
 ## 4. Requisitos do sistema
 
@@ -62,7 +62,7 @@ Histórico de Revisão
 |------|-----------------------------------------------------------------------|
 | RF01 | Os usuários devem conseguir visualizar diversas informações dos jogos |
 | RF02 | Os usuários devem conseguir facilmente baixar e instalar jogos, através de seus instaladores |
-| RF03 | Os usuários devem conseguir avaliar os jogos por eles baixados |
+| RF03 | Os usuários devem conseguir avaliar os jogos |
 | RF04 | Os usuários devem conseguir deixar comentários a respeito dos jogos |
 | RF05 | O administrador deve conseguir adicionar jogos no portifólio de jogos disponíveis na aplicação |
 | RF06 | Os usuários devem conseguir buscar por jogos na plataforma |
