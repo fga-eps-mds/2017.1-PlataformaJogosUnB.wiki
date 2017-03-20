@@ -14,9 +14,10 @@ Histórico de Revisão
 2. [Necessidade]
 3. [Característica]
 4. [Caso de Uso]
-5. [Matriz de rastreabilidade (Necessidades X Características)]
-6. [Matriz de rastreabilidade (Característica X Casos de uso)]
-7. [Diagrama de Rastreabilidade]
+5. [Requisitos do sistema]
+6. [Matriz de rastreabilidade (Necessidades X Características)]
+7. [Matriz de rastreabilidade (Característica X Casos de uso)]
+8. [Diagrama de Rastreabilidade]
 
 ## 1. Problema
 
@@ -33,24 +34,26 @@ Histórico de Revisão
 | NE 02 | Recuperar os jogos desenvolvidos pelos alunos da UnB e fornecé-los como base de estudos ou projetos para contribuição. | O possível aluno/contribuidor raramente sabe da existência desses projetos. | Disponibilizar os jogos com um fácil acesso ao repositório e contato com o desenvolvedor. |
 | NE 03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
 | NE 04 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
+| NE 05 | Disponibilizar dados sobre a plataforma e permitir um gerenciamento de conteúdos pelo administrador do sistema.  | Não há disponibilização desses dados.  | O sistema disponibilizará uma API e permitirá que o sistema seja gerenciado pelo administrador do sistema.
 
 ## 3. Características
 
 | ID  | Característica                                                                                                                     |
 |-----|------------------------------------------------------------------------------------------------------------------------------------|
 | C01 | O sistema deve disponibilizar instaladores dos jogos para todas as principais distribuições |
-| C02 | O sistema deve disponibilizar os jogos em um portifólio virtual |
+| C02 | O sistema deve disponibilizar os jogos em um portfólio virtual |
 | C04 | O sistema deve disponibilizar uma série de screen shots do jogo |
 | C05 | O sistema deve disponibilizar uma breve descrição do jogo, com link pros repositórios e contato com os desenvolvedores |
 | C06 | O sistema deve disponibilizar um vídeo de exposição do jogo |
 | C07 | O sistema deve disponibilizar estatísticas dos jogos |
-| C08 | O sistema deve disponibilizar uma área para gerenciamento do portifólio virtual de jogos |
+| C08 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
 | C09 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
 | C10 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
-| C11 | O sistema deve disponibilar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
+| C11 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
 | C12 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
+| C13 | O sistema deve disponibilizar uma API|
 
-## 4. Requisitos
+## 4. Requisitos do sistema
 
 ## 4.1. Requisitos Funcionais
 
