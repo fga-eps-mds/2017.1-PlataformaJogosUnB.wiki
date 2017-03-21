@@ -28,7 +28,7 @@
     * :white_check_mark: [Estrutura analítica do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
 * :ballot_box_with_check: [Plano de gerenciamento de iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
 * :ballot_box_with_check: [Plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
-* :ballot_box_with_check: [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
+* :white_check_mark: [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
 * :ballot_box_with_check: [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * :ballot_box_with_check: [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * :white_check_mark: [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
