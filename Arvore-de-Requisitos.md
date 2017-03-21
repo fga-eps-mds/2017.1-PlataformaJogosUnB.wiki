@@ -14,11 +14,11 @@ Histórico de Revisão
 ## Sumário
 
 1. [Problema](#1-problema)
-2. [Necessidade]
-3. [Característica]
-4. [Caso de Uso]
-5. [Requisitos do sistema]
-6. [Matriz de rastreabilidade]
+2. [Necessidades](#2-necessidades)
+3. [Características](#3-características)
+4. [Requisitos do sistema](#4-requisitos-do-sistema)
+5. [Matriz de rastreabilidade](#5-matriz-de-rastreabilidade)
+6. [Caso de Uso]()
 
 ## 1. Problema
 
@@ -75,5 +75,5 @@ Histórico de Revisão
 | RNF 1 | O sistema deve ser responsivo |
 | RNF 2 | Os instaladores dos jogos baixados devem ser seguros e não conter vírus ou outras ameaças |
 
-## Imagem da Matriz de Requisitos
+## 5. Matriz de Rastreabilidade
 ![EAPV1.0](imagem/matriz_de_requisitos.png)
