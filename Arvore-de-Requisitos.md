@@ -18,9 +18,7 @@ Histórico de Revisão
 3. [Característica]
 4. [Caso de Uso]
 5. [Requisitos do sistema]
-6. [Matriz de rastreabilidade (Necessidades X Características)]
-7. [Matriz de rastreabilidade (Característica X Casos de uso)]
-8. [Diagrama de Rastreabilidade]
+6. [Matriz de rastreabilidade]
 
 ## 1. Problema
 
