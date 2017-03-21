@@ -1,9 +1,9 @@
-Histórico de revisões
+## Histórico de Revisões
+
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 09/03/2017 | 0.5 | Elaboração do documento | Eduardo Nunes |
-| 19/03/2017 | 0.9 | Detalhamento do ciclo de vida do projeto e melhoria do plano de mudanças | Marcelo Ferreira |
-
+|09/03/2017|0.5|Elaboração do documento| Eduardo Nunes |
+|19/03/2017|0.9|Detalhamento do ciclo de vida do projeto e melhoria do plano de mudanças | Marcelo Ferreira |
 
 ## 1 - Introdução 
 ### Objetivo
@@ -51,14 +51,14 @@ O projeto está sujeito às mudanças em qualquer momento de sua elaboração e 
 Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos). 
 A execução destas atividades deve ter como resultado a elaboração de um relatório técnico de mudança adaptado de Brasil (2013):
 
-|** Requerente da mudança**|pessoa ou fator que provocou a mudança.|
-|** Responsável pela análise**|nome dos responsáveis pelo relatório.|
-|** Motivo**|explicitar os motivos que levaram a origem da necessidade da mudança.|
-|** Impactos nos requisitos**|deverá ser explicitado quais são os impactos na mudança, indicando quais requisitos serão afetados por ela.|
-|** Ações necessárias para mudança**|determina um procedimento ou conjunto de procedimentos necessários para efetuar a mudança desejada.|
-|** Tempo estimado**|tempo estimado para execução da mudança|
-|** Custo estimado**|custo estimado para realizar a mudança|
-|** Prioridade**|determina a urgência da mudança, podendo ser: baixa, média, alta, urgente|
+* **Requerente da mudança :** pessoa ou fator que provocou a mudança.
+* **Responsável pela análise :** nome dos responsáveis pelo relatório.
+* **Motivo: ** explicitar os motivos que levaram a origem da necessidade da mudança.
+* **Impactos nos requisitos :**deverá ser explicitado quais são os impactos na mudança, indicando quais requisitos serão afetados por ela.
+* ** Ações necessárias para mudança: ** determina um procedimento ou conjunto de procedimentos necessários para efetuar a mudança desejada.
+* **Tempo estimado: ** tempo estimado para execução da mudança
+* **Custo estimado: ** custo estimado para realizar a mudança
+* **Prioridade: ** determina a urgência da mudança, podendo ser: baixa, média, alta, urgente
 
 
 Na segunda fase do projeto, como será seguida a metodologia ágil, toda semana haverá reuniões com o time, no qual será discutido quais serão as funcionalidades a serem implementadas na semana seguinte. Portanto, a responsabilidade por analisar a mudança é distribuída a toda a equipe do projeto. Não será necessário gerar relatório técnico da mudança, sendo documentada apenas como forma de Histórias de usuário e técnica que viabilizem sua implementação.
