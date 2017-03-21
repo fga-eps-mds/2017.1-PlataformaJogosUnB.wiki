@@ -1,18 +1,18 @@
 Histórico de revisões
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|09/03/2017|0.5|Elaboração do documento|Eduardo Nunes|
-|19/03/2017|0.9|Detalhamento do ciclo de vida do projeto e melhoria do plano de mudanças| Marcelo Ferreira|
+| 09/03/2017 | 0.5 | Elaboração do documento | Eduardo Nunes |
+| 19/03/2017 | 0.9 | Detalhamento do ciclo de vida do projeto e melhoria do plano de mudanças | Marcelo Ferreira |
 
 
-##1 - Introdução 
+## 1 - Introdução 
 ### Objetivo
 Este documento, tem como objetivo integrar informações a respeito do gerenciamento do projeto. Definindo neste, os planejamentos para a realização do projeto da Plataforma de Jogos da Universidade de Brasília.
 
 ### Justificativa
 Para o planejamento inicial do projeto, é preciso ter uma visão geral do que será feito, dos recursos alocados, de como lidar com mudanças, stakeholders, riscos e é necessário determinar como será a forma de trabalho ao longo da execução do projeto. Portanto este documento sumariza todos os planejamentos necessários para a realização do projeto.
 
-##2 - Ciclo de vida do projeto    
+## 2 - Ciclo de vida do projeto    
 O projeto da Plataforma de Jogos da Universidade de Brasília, terá duas metodologias de desenvolvimento distintas em períodos diferentes, nomeadas de: processo unificado e ágil. Será utilizada uma metodologia por vez para execução do projeto, na primeira metade do ciclo de vida do projeto serão seguidos os princípios do processo unificado, portanto na segunda metade serão seguidos os princípios das metodologias ágeis.
     
 ### Primeira fase
@@ -45,7 +45,7 @@ Para se adequar ao princípios ágeis, será utilizado o framework adaptativo Sc
 
 O projeto será encerrado seguindo as metodologia ágil, com pequenas entregas constantes ao cliente. Caracteriza-se a entrega final ao cliente a entrega do ultimo dia do projeto definido no (cronograma)[https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cronograma].
 
-##3 - Plano de gerenciamento de mudanças
+## 3 - Plano de gerenciamento de mudanças
 O projeto está sujeito às mudanças em qualquer momento de sua elaboração e execução. Como o ciclo de vida do projeto está separado em duas principais metodologias. Em cada uma delas haverá uma forma diferenciada lidar com as mudanças de escopo e recursos, visto que não é possível haver mudanças de tempo.
 
 Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos). 
@@ -66,7 +66,7 @@ Na segunda fase do projeto, como será seguida a metodologia ágil, toda semana 
 ## 4 - Plano de gerenciamento de configuração 
 [incluir link para o documento citado].
 
-##5 - Manutenção da Integridade das Linhas de Base
+## 5 - Manutenção da Integridade das Linhas de Base
 
 Para a manutenção da integridade das principais linhas de base do projeto. Decidimos abordar da seguinte forma em relação ao:
 
@@ -76,19 +76,19 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 
 * O custo, será gerenciado com medições feitas através de planilhas que registram o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
-##6 - Comunicação entre as partes interessadas 
+## 6 - Comunicação entre as partes interessadas 
 [incluir link para o documento citado].
 
-##7 - Linha de base do escopo
+## 7 - Linha de base do escopo
 1. Declaração de escopo do projeto
 [incluir link para o documento citado].
 2. EAP
 [incluir link para o documento citado].
 
-##8 - Linha de base do cronograma
+## 8 - Linha de base do cronograma
 [incluir link para o documento citado].
 
-##9 - Linha de base de custos
+## 9 - Linha de base de custos
 [incluir link para o documento citado].
 
 ## Referências
