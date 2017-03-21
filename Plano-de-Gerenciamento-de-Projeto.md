@@ -43,7 +43,7 @@ Apesar de considerarem mais importante o que está no início dos períodos, ele
 
 Para se adequar ao princípios ágeis, será utilizado o framework adaptativo Scrum. Os papéis definidos no RUP serão deixados de lado existindo apenas a figura do dono do produto, que possui os requisitos e o scrum chefe que é responsável por auxiliar a equipe no desenvolvimento. Portanto, todas as equipes serão responsáveis por desenvolver a aplicação e testá-la (SCHWABER e SUTHERLAND, 2013).
 
-O projeto será encerrado seguindo as metodologia ágil, com pequenas entregas constantes ao cliente. Caracteriza-se a entrega final ao cliente a entrega do ultimo dia do projeto definido no [cronograma][https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cronograma].
+O projeto será encerrado seguindo as metodologia ágil, com pequenas entregas constantes ao cliente. Caracteriza-se a entrega final ao cliente a entrega do ultimo dia do projeto definido no [cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Cronograma).
 
 ## 3 - Plano de gerenciamento de mudanças
 O projeto está sujeito às mudanças em qualquer momento de sua elaboração e execução. Como o ciclo de vida do projeto está separado em duas principais metodologias. Em cada uma delas haverá uma forma diferenciada lidar com as mudanças de escopo e recursos, visto que não é possível haver mudanças de tempo.
