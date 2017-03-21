@@ -10,6 +10,7 @@ Histórico de Revisão
 | 19/03/2017 | 0.6    | Adicionando Características, Requisitos Funcionais e Requisitos Não-Funcionais  | Matheus Miranda  |
 | 20/03/2017 | 0.7    | Reestruturando o documento e adicionando características e necessidades     | Artur Bersan  |
 | 20/03/2017 | 1.0    | Versão inicial dos requisitos finalizada | Arthur Temporim |
+| 21/03/2017 | 1.1    | Lincando os tópicos | Artur Bersan |
 
 ## Sumário
 
