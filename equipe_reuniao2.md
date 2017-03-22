@@ -5,7 +5,7 @@
 * **Fim**: 00:30
 * **Local**: Remoto
 
-# Pauta da reúnião
+# Pauta
 
 * Revisar pontos do documento de visão
 * Definir tecnologia do front-end a ser utilizada

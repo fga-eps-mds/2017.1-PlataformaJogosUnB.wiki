@@ -7,34 +7,20 @@
 |22/03/2017|1.0|Atualização dos links|Marcelo Ferreira|
 
 ## Sumário
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#1---Introdução)
-    1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#11---Objetivo)
-    1. [Justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#12---Justificativa)
-1. [Ciclo de vida do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#2---Ciclo-de-vida-do-projeto)
-    1. [Primeira fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#21---Primeira-fase)
-    1. [Segunda fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#22---Segunda-fase)
-1. [Plano de gerenciamento de mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---Plano-de-gerenciamento-de-mudanças)
-1. [Manutenção da Integridade das Linhas de Base](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#4---Manutenção-da-integridade-das-linhas-de-base)
-1. [Linha de base do escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#5---Linha-de-base-do-escopo)
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#1---introdu%C3%A7%C3%A3o)
+    1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#objetivo)
+    1. [Justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#justificativa)
+1. [Ciclo de vida do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#2---ciclo-de-vida-do-projeto)
+    1. [Primeira fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#primeira-fase)
+    1. [Segunda fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#segunda-fase)
+1. [Plano de gerenciamento de mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as)
+1. [Manutenção da Integridade das Linhas de Base](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#4---manuten%C3%A7%C3%A3o-da-integridade-das-linhas-de-base)
+1. [Linha de base do escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#5---linha-de-base-do-escopo)
     1. [EAP](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
-1. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#6---Linha-de-base-do-cronograma)
-1. [Linha de base de custos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#7---Linha-de-base-de-custos)
-1. [Planos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#8--Planos)
-    1. [Plano de treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento)
-    1. [Plano de gerenciamento de aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Aquisicoes)
-    1. [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
-    1. [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configuracao-de-Software)
-    1. [Plano de gerenciamento de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma)
-    1. [Plano de gerenciamento de custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
-    1. [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
-    1. [Plano de gerenciamento de iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
-    1. [Plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
-    1. [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
-    1. [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
-    1. [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
-    1. [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
-    1. [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos)
-1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#9---Referências)
+1. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#6---linha-de-base-do-cronograma)
+1. [Linha de base de custos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#7---linha-de-base-de-custos)
+1. [Planos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#8---planos)
+1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#9--refer%C3%AAncias)
 
 
 
@@ -102,9 +88,9 @@ Na segunda fase do projeto, como será seguida a metodologia ágil, toda semana 
 
 Para a manutenção da integridade das principais linhas de base do projeto. Decidimos abordar da seguinte forma em relação ao:
 
-* Escopo, para que tenha se controle, que o desenvolvimento do projeto não esteja fugindo do escopo acordado com o cliente, haverá verificações e validações dos artefatos desenvolvidos com o mesmo. E para garantir que não haja esforços que fujam do escopo do projeto será avaliado a partir da rastreabilidade dos requisitos a necessidade de certa ação. Caso o cliente deseje fazer fazer alguma mudança no escopo do projeto, será acionado o {plano de gerenciamento de mudança}, sendo avaliado o impacto de tal mudança no projeto, caso o cliente queira assumir os riscos será implementado a mudança. Caso contrário, nada será feito.
+* Escopo, para que tenha se controle, que o desenvolvimento do projeto não esteja fugindo do escopo acordado com o cliente, haverá verificações e validações dos artefatos desenvolvidos com o mesmo. E para garantir que não haja esforços que fujam do escopo do projeto será avaliado a partir da rastreabilidade dos requisitos a necessidade de certa ação. Caso o cliente deseje fazer fazer alguma mudança no escopo do projeto, será acionado o [plano de gerenciamento de mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as), sendo avaliado o impacto de tal mudança no projeto, caso o cliente queira assumir os riscos será implementado a mudança. Caso contrário, nada será feito.
 
-* O cronograma, será avaliado se as atividades planejadas estão sendo executadas dentro do tempo determinado, referentes ao {plano de cronograma}.
+* O cronograma, será avaliado se as atividades planejadas estão sendo executadas dentro do tempo determinado, referentes ao [plano de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma).
 
 * O custo, será gerenciado com medições feitas através de planilhas que registram o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
