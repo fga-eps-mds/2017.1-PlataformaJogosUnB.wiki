@@ -50,7 +50,7 @@ Dentro do contexto do projeto, os Problemas são o nível mais alto de requisito
 
 * Identificador
 
-Deve-se usar a sigla **PB** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Deve-se usar a sigla **PB** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > PB *n*
 
@@ -68,7 +68,7 @@ As Necessidades são requisitos potenciais, que visam com a sua completude sanar
 
 * Identificador
 
-Deve-se usar a sigla **NE** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Deve-se usar a sigla **NE** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > NE *n*
 
@@ -86,7 +86,7 @@ A Característica é o requisito onde podem ser definidos os elementos e atribut
 
 * Identificador
 
-Deve-se usar a sigla **CA** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Deve-se usar a sigla **CA** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > CA *n*
 
@@ -104,8 +104,8 @@ Os Requisitos Funcionais mapeiam as características do sistema em funcionalidad
 
 * Identificador
 
-Para identificação de Requisitos Funcionais deve-se usar a sigla **RF** + **número** do requisito de acordo com a matriz de rastreabilidade.
-Para identificação de Requisitos Não-Funcionais deve-se usar a sigla **RNF** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Para identificação de Requisitos Funcionais deve-se usar a sigla **RF** + **número** do requisito de acordo com a sequência crescente dos identificadores.
+Para identificação de Requisitos Não-Funcionais deve-se usar a sigla **RNF** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > RE *n*
 
@@ -123,7 +123,7 @@ O Caso de Uso é o nível mais baixo dentro da rastrabilidade de requisitos dese
 
 * Identificador
 
-Deve-se usar a sigla **UC** + **número** do requisito de acordo com a matriz de rastreabilidade.
+Deve-se usar a sigla **UC** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > UC *n*
 
