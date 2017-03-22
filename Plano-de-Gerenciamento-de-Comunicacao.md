@@ -40,7 +40,7 @@ O uso do canal de comunicação principal garante que todos os membros recebam a
 
 | Frequência | Horário | Objetivo | Local |
 |:--------:| :--------: | :--: | :-----:|
-|  sábado|  14:00 ~ 18:00 | Alinhamento da equipe, resolução de conflitos não emergenciais, planejamento e tomada de decisões do produto e produção dos entregáveis. | Laboratório de desenvolvimento de software - FGA/UnB |
+| Sábado |  14:00 ~ 18:00 | Alinhamento da equipe, resolução de conflitos não emergenciais, planejamento e tomada de decisões do produto e produção dos entregáveis. | Laboratório de desenvolvimento de software - FGA/UnB |
 | Indeterminado - Definido de acordo com as necessidades de comunicação | Indeterminado - Definido de acordo com as necessidades de comunicação | Alinhamento rápido da equipe, treinamentos, resolução de conflitos e decisões emergenciais, verificações e validações rápidas de artefatos. | indeterminado |
 
 ### 4.2 - Comunicação externa
@@ -67,3 +67,4 @@ As atas de reuniões deverão conter os seguintes atributos:
 |Participantes|indicar o nome e papel das pessoas presentes|
 |Objetivos|explicita a pauta da reunião|
 |Registros|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|
+|Pendências|lista de atividades que surgiram para fazer a partir da reunião, ou de items que ficaram a se decidir|

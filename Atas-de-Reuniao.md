@@ -9,24 +9,25 @@ Trata das reuniões estabelecidas no [plano de comunicações](https://github.co
 #### Reuniões da equipe realizadas
 
 * [Reunião 1 18/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao1)
+* [Reunião 2 22/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao2)
 
 #### Quadro de presença
 
-|Nome|18/03/2017|
-|-----|----------|
-|GPP-Arthur Temporim|:white_check_mark:|
-|GPP-Artur Bersan|:white_check_mark:|
-|GPP-Eduardo Nunes|:white_check_mark:|
-|GPP-Marcelo Ferreira|:white_check_mark:|
-|GPP-Matheus Miranda|:white_check_mark:|
-|MDS-João Robson|:white_check_mark:|
-|MDS-Letícia de Souza|:white_check_mark:|
-|MDS-Rafael Bragança|:white_check_mark:|
-|MDS-Thiago Pereira|:white_check_mark:|
-|MDS-Varley|:white_check_mark:|
-|MDS-Victor Leite|:white_check_mark:|
-|MDS-Vinicius de Lima|:white_check_mark:|
-|MDS-Ícaro Aragão|:white_check_mark:|
+|Nome|18/03/2017|22/03/2017|
+|-----|----------|---------|
+|GPP-Arthur Temporim|:white_check_mark:|:x:|
+|GPP-Artur Bersan|:white_check_mark:|:x:|
+|GPP-Eduardo Nunes|:white_check_mark:|:x:|
+|GPP-Marcelo Ferreira|:white_check_mark:|:white_check_mark:|
+|GPP-Matheus Miranda|:white_check_mark:|:x:|
+|MDS-João Robson|:white_check_mark:|:white_check_mark:|
+|MDS-Letícia de Souza|:white_check_mark:|:white_check_mark:|
+|MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|
+|MDS-Thiago Pereira|:white_check_mark:|:white_check_mark:|
+|MDS-Varley|:white_check_mark:|:white_check_mark:|
+|MDS-Victor Leite|:white_check_mark:|:white_check_mark:|
+|MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|
+|MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|
 
 
 ## Com cliente
