@@ -4,8 +4,41 @@
 |:----:|:------:|:---------:|:-----:|
 |09/03/2017|0.5|Elaboração do documento| Eduardo Nunes |
 |19/03/2017|0.9|Detalhamento do ciclo de vida do projeto e melhoria do plano de mudanças | Marcelo Ferreira |
+|22/03/2017|1.0|Atualização dos links|Marcelo Ferreira|
 
-## 1 - Introdução 
+## Sumário
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#1---Introdução)
+    1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#11---Objetivo)
+    1. [Justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#12---Justificativa)
+1. [Ciclo de vida do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#2---Ciclo-de-vida-do-projeto)
+    1. [Primeira fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#21---Primeira-fase)
+    1. [Segunda fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#22---Segunda-fase)
+1. [Plano de gerenciamento de mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---Plano-de-gerenciamento-de-mudanças)
+1. [Manutenção da Integridade das Linhas de Base](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#4---Manutenção-da-integridade-das-linhas-de-base)
+1. [Linha de base do escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#5---Linha-de-base-do-escopo)
+    1. [EAP](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
+1. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#6---Linha-de-base-do-cronograma)
+1. [Linha de base de custos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#7---Linha-de-base-de-custos)
+1. [Planos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#8--Planos)
+    1. [Plano de treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento)
+    1. [Plano de gerenciamento de aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Aquisicoes)
+    1. [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
+    1. [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configuracao-de-Software)
+    1. [Plano de gerenciamento de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma)
+    1. [Plano de gerenciamento de custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
+    1. [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
+    1. [Plano de gerenciamento de iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
+    1. [Plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
+    1. [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
+    1. [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
+    1. [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+    1. [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
+    1. [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos)
+1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#9---Referências)
+
+
+
+## 1 - Introdução
 ### Objetivo
 Este documento, tem como objetivo integrar informações a respeito do gerenciamento do projeto. Definindo neste, os planejamentos para a realização do projeto da Plataforma de Jogos da Universidade de Brasília.
 
@@ -14,9 +47,9 @@ Para o planejamento inicial do projeto, é preciso ter uma visão geral do que s
 
 ## 2 - Ciclo de vida do projeto    
 O projeto da Plataforma de Jogos da Universidade de Brasília, terá duas metodologias de desenvolvimento distintas em períodos diferentes, nomeadas de: processo unificado e ágil. Será utilizada uma metodologia por vez para execução do projeto, na primeira metade do ciclo de vida do projeto serão seguidos os princípios do processo unificado, portanto na segunda metade serão seguidos os princípios das metodologias ágeis.
-    
+
 ### Primeira fase
-Na primeira etapa, metodologia de processo unificado, na perspectiva do desenvolvimento será utilizado o framework Rational Unified Process (RUP), este fornece processos a serem seguidas pelos membros da equipe de desenvolvimento de software com o objetivo de guiar a produção do software. 
+Na primeira etapa, metodologia de processo unificado, na perspectiva do desenvolvimento será utilizado o framework Rational Unified Process (RUP), este fornece processos a serem seguidas pelos membros da equipe de desenvolvimento de software com o objetivo de guiar a produção do software.
 O RUP está organizado em quatro grandes fases: Iniciação, Elaboração, Construção e Transição (RUP, 2001). Um projeto de software que siga essa metodologia executará essas fases repetidamente, entretanto neste projeto será executada até a primeira iteração da Construção. Ao concluir esta etapa o projeto mudará para as metodologias ágeis.
 As fases da metodologia processo unificado são de acordo com o Rational Software Corporation (2001):
 
@@ -27,7 +60,7 @@ As fases da metodologia processo unificado são de acordo com o Rational Softwar
 
 Todo o planejamento, monitoramento e controle do projeto será feito utilizando o PMBOK® Guide - Fifth Edition. Este é organizado em 5 grupos de processos: Iniciação, Planejamento, Execução, Monitoramento e controle e Encerramento. Que serão seguidas pela equipe de gerenciamento. Os grupos de processos são de acordo com MEDEIROS e PMBOK® Guide:
 
-* Iniciação: atividades para elaboração de novas fases ou novos projetos, caso seja projeto existente é quando há a decisão da continuidade ou não dele. É definido o escopo inicial e os recursos iniciais que serão alocados. 
+* Iniciação: atividades para elaboração de novas fases ou novos projetos, caso seja projeto existente é quando há a decisão da continuidade ou não dele. É definido o escopo inicial e os recursos iniciais que serão alocados.
 * Planejamento: definição do escopo do projeto, definição dos objetivos, elaboração dos planos para alcançar o sucesso no projeto. Define como será monitorado, controlado os recursos do projeto e o escopo.
 * Execução: processos que definem como executar o que foi definido no plano de gerenciamento do projeto. Momento em que os planos são modificados para ajustar aos fatores internos e externos que o projeto.
 Controle e Monitoramento: faz-se o acompanhamento, revisão, regulação e medições do desempenho. Auxilia na identificação das mudanças necessárias no planejamento. Foca-se no monitoramento e acompanhamento individual.
@@ -48,25 +81,24 @@ O projeto será encerrado seguindo as metodologia ágil, com pequenas entregas c
 ## 3 - Plano de gerenciamento de mudanças
 O projeto está sujeito às mudanças em qualquer momento de sua elaboração e execução. Como o ciclo de vida do projeto está separado em duas principais metodologias. Em cada uma delas haverá uma forma diferenciada lidar com as mudanças de escopo e recursos, visto que não é possível haver mudanças de tempo.
 
-Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos). 
+Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos).
 A execução destas atividades deve ter como resultado a elaboração de um relatório técnico de mudança adaptado de Brasil (2013):
 
-* **Requerente da mudança:** pessoa ou fator que provocou a mudança.
-* **Responsável pela análise:** nome dos responsáveis pelo relatório.
-* **Motivo:** explicitar os motivos que levaram a origem da necessidade da mudança.
-* **Impactos nos requisitos:** deverá ser explicitado quais são os impactos na mudança, indicando quais requisitos serão afetados por ela.
-* **Ações necessárias para mudança:** determina um procedimento ou conjunto de procedimentos necessários para efetuar a mudança desejada.
-* **Tempo estimado:** tempo estimado para execução da mudança
-* **Custo estimado:** custo estimado para realizar a mudança
-* **Prioridade:** determina a urgência da mudança, podendo ser: baixa, média, alta, urgente
+| | |
+|--|---|
+|**Requerente da mudança**|pessoa ou fator que provocou a mudança.|
+|**Responsável pela análise**|nome dos responsáveis pelo relatório.|
+|**Motivo**|explicitar os motivos que levaram a origem da necessidade da mudança.|
+|**Impactos nos requisitos**|deverá ser explicitado quais são os impactos na mudança, indicando quais requisitos serão afetados por ela.|
+|**Ações necessárias para mudança**|determina um procedimento ou conjunto de procedimentos necessários para efetuar a mudança desejada.|
+|**Tempo estimado**|tempo estimado para execução da mudança|
+|**Custo estimado**|custo estimado para realizar a mudança|
+|**Prioridade**|determina a urgência da mudança, podendo ser: baixa, média, alta, urgente|
 
 
 Na segunda fase do projeto, como será seguida a metodologia ágil, toda semana haverá reuniões com o time, no qual será discutido quais serão as funcionalidades a serem implementadas na semana seguinte. Portanto, a responsabilidade por analisar a mudança é distribuída a toda a equipe do projeto. Não será necessário gerar relatório técnico da mudança, sendo documentada apenas como forma de Histórias de usuário e técnica que viabilizem sua implementação.
 
-## 4 - Plano de gerenciamento de configuração 
-[incluir link para o documento citado].
-
-## 5 - Manutenção da Integridade das Linhas de Base
+## 4 - Manutenção da Integridade das Linhas de Base
 
 Para a manutenção da integridade das principais linhas de base do projeto. Decidimos abordar da seguinte forma em relação ao:
 
@@ -76,22 +108,38 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 
 * O custo, será gerenciado com medições feitas através de planilhas que registram o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
-## 6 - Comunicação entre as partes interessadas 
+## 5 - Linha de base do escopo
+
+1. Estrutura Analítica do Projeto
+
+![EAP](/imagem/EAPV1.0.png)
+
+## 6 - Linha de base do cronograma
+
+![Cronograma](/imagem/CronogramaV1.0.png)
+
+## 7 - Linha de base de custos
+
 [incluir link para o documento citado].
 
-## 7 - Linha de base do escopo
-1. Declaração de escopo do projeto
-[incluir link para o documento citado].
-2. EAP
-[incluir link para o documento citado].
+## 8 - Planos
 
-## 8 - Linha de base do cronograma
-[incluir link para o documento citado].
+* [Plano de treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento)
+* [Plano de gerenciamento de aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Aquisicoes)
+* [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
+* [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configuracao-de-Software)
+* [Plano de gerenciamento de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma)
+* [Plano de gerenciamento de custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
+* [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
+* [Plano de gerenciamento de iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
+* [Plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
+* [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
+* [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+* [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
+* [Plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-## 9 - Linha de base de custos
-[incluir link para o documento citado].
-
-## Referências
+## 9- Referências
 [RUP, 2001] Rational Software Corporation , Rational Unified Process. 2003. Acessado em 19 de Março de 2017. Disponível em: http://www.funpar.ufpr.br:8080/rup/index.htm
 
 [MEDEIROS, MEDEIROS, Higor. Grupos de Processos segundo o PMBoK. Acessado em 19 de Março de 2017. Disponível em: http://www.devmedia.com.br/grupos-de-processos-segundo-o-pmbok/27106
@@ -101,4 +149,3 @@ BECK, Kent, et. al. Manifesto for Agile Software Development. Acessado em: 19 de
 SCHWABER, Ken e SUTHERLAND, Jeff. Guia do Scrum ™. 2013. Acessado em: 19 de Março de 2017. Disponível em: http://www.scrumguides.org/docs/scrumguide/v1/Scrum-Guide-Portuguese-BR.pdf
 
 Brasil. Tribunal Regional do Trabalho (3. Região). Manual de gerenciamento de projetos. Assessoria de Planejamento Estratégico. – Belo Horizonte, Minas Gerais.  2013. Acessado em: 19 de Março de 2017. Disponível em: https://www.trt3.jus.br/download/gestao_estrategica/manual_gerenciamento_projetos2013.pdf
-
