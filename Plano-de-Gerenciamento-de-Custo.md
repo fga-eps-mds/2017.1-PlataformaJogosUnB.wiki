@@ -11,15 +11,18 @@
 ## 1. Gerenciamento de custos
 
 ### 1.1 Entradas
+Essa seção irá definir todas as entradas que serão analisadas para definir os custos do projeto.
 
 #### 1.1.1 Linha de base do escopo
-Com base no escopo do projeto e nos detalhes da EAP será estimado os custos gerais do projeto.
- 
+Com base no escopo do projeto definido pela [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos) e nos detalhes da EAP será estimado os custos gerais do projeto. Os requisitos analisados serão:
+
+
 #### 1.1.2 Linha de base do cronograma
 Essa seção será pra definir quando cada custo irá ocorrer no projeto.
 
 #### 1.1.3 Fatores ambientais do projeto e da equipe
 Essa seção irá tratar de todos os fatores relacionados a qualidade técnica dos envolvidos e recursos humanos do projeto.
+
 
 #### 1.1.4 Informações gerais
 Essa seção irá definir as demais entradas que serão custosas no projeto.
