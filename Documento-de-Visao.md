@@ -6,11 +6,12 @@
 | 19/03/2017 | 1.2 | Revisão e correções até o tópico 3.5 | Ícaro Pires, Victor Leite |
 | 20/03/2017 | 1.3 | Recursos do Produto | Rafael Bragança | 
 | 20/03/2017 | 1.4 | Alternativas e Concorrência | Rafael Bragança, Victor Leite |
-| 21/03/2017 | 1.5 | 3.3, 3.4.1, 3.4.2, 3.5.2 e 3.5.3 | Vinicius Ferreira, Rafael Bragrança, Victor Leite |  
-| 21/03/2017 | 1.6 | Restrições e Faixas de Qualidade | Rafael Bragança, Vinicius Ferreira, João Robson, Letícia de Souza, Victor Leite |
-| 21/03/2017 | 1.7 | 3.6 Principais Necessidades | Vinicius Ferreira, Rafael Bragança |
+| 21/03/2017 | 1.5 | 3.3, 3.4.1, 3.4.2, 3.5.2 e 3.5.3 | Vinicius Lima, Rafael Bragrança, Victor Leite |  
+| 21/03/2017 | 1.6 | Restrições e Faixas de Qualidade | Rafael Bragança, Vinicius Lima, João Robson, Letícia de Souza, Victor Leite |
+| 21/03/2017 | 1.7 | 3.6 Principais Necessidades | Vinicius Lima, Rafael Bragança |
 | 21/03/2017 | 1.8 | Adição das referências bibliográficas e requisito de desempenho | Varley Silva |
-| 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira |  
+| 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira | 
+| 23/03/2017 | 2.0 | Revisão Final do Documento | Victor Leite, Ícaro Pires |
 
 ----------
 ## Sumário
@@ -20,7 +21,7 @@
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)  
 [5. Recursos do Produto](#5-recursos-do-produto)  
 [6. Restrições](#6-restrições)  
-[7. Requisitos Não Funcionais](#7-requisitos-não-funcionais)  
+[7. Requisitos Não-Funcionais](#7-requisitos-não-funcionais)  
 
 ----------
 
@@ -124,15 +125,18 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
   </tr>
 </table>
 
-# 3. Descrição dos Envolvidos e dos Usuários
-## 3.1 Resumo dos Envolvidos
+### 3. Descrição dos Envolvidos e dos Usuários
+
+#### 3.1 Resumo dos Envolvidos
+
 |Nome| Descrição | Responsabilidade| 
 |----|-----------|-----------------|
 |Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.|Desenvolver, implementar e implantar o software descrito neste documento|
 |Equipe de Gestão do Projeto| Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.| Gerenciar o desenvolvimento do software, identificando possíveis problemas e apontando caminhos e soluções.|
 |Clientes| Professores envolvidos com o desenvolvimento de jogos dentro da Universidade| Requisitar as funcionalidades do projeto, e vislumbrar seu escopo.
 
-## 3.2 Resumo dos usuários
+#### 3.2 Resumo dos Usuários
+
 |Nome  |Descrição|
 |:----:|---------|
 |Administrador da plataforma|Pessoa que fará o upload dos jogos na Plataforma, divulgando-o e disponibilizando-o para download, e verificará a submissão de novos jogos na plataforma.|
@@ -140,11 +144,13 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 |Comunidade|Pessoas que irão realizar o download dos jogos. Poderão contribuir com os jogos caso desejem, já que o repositório (Git) dos jogos estará disponível.|
 |Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pela correção de falhas nos jogos (“bugs”),  pelo melhoramento desses ao longo do tempo e/ou subsequente requisição para upload.
 
-## 3.3 Ambiente de Usuário
+#### 3.3 Ambiente de Usuário
+
 <p align = "justify"> O software será uma plataforma web responsiva que irá se adaptar a tamanhos de tela, ou seja, o usuário poderá acessar a plataforma pela maioria dos computadores, tablet ou smartphones que possuam um navegador compatível e acesso à internet. Embora o acesso não seja restrito a um único tipo de dispositivo, o usuário tirará mais proveito quando o fizer através de um desktop ou notebook que tenha suporte aos sistemas operacionais Windows, Linux ou MacOS, já que os jogos só poderão ser instalados nesses ambientes.
 
-## 3.4 Perfis dos Envolvidos
-### 3.4.1 Equipe de Gestão de Projeto
+#### 3.4 Perfis dos Envolvidos
+
+##### 3.4.1 Equipe de Gestão de Projeto
 
 <table>
 <tr>
@@ -177,7 +183,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-### 3.4.2 Equipe de Desenvolvimento 
+##### 3.4.2 Equipe de Desenvolvimento 
 
 <table>
 <tr>
@@ -210,7 +216,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-### 3.4.3 Gerenciadores da plataforma de jogos da UnB 
+##### 3.4.3 Gerenciadores da Plataforma de Jogos da UnB 
 
 <table>
 <tr>
@@ -243,8 +249,8 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-## 3.5 Perfis dos usuários 
-### 3.5.1 Desenvolvedores de jogos da UnB 
+#### 3.5 Perfis dos Usuários 
+##### 3.5.1 Desenvolvedores de jogos da UnB 
 
 <table>
 <tr>
@@ -277,7 +283,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-### 3.5.2 Comunidade Acadêmica 
+##### 3.5.2 Comunidade Acadêmica 
 <table>
 <tr>
  <th>Representantes</th> 	
@@ -309,7 +315,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-### 3.5.3 Usuários visitantes da plataforma 
+##### 3.5.3 Usuários Visitantes da Plataforma 
 
 <table>
 <tr>
@@ -344,7 +350,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </tr>
 </table>
 
-### 3.5.4 Usuários Desenvolvedores
+##### 3.5.4 Usuários Desenvolvedores
 
 <table>
 <tr>
@@ -378,7 +384,8 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </tr>
 </table>
 
-### 3.6 Usuários Desenvolvedores 
+#### 3.6 Usuários Desenvolvedores 
+
 |Necessidade |Solução atual| Solução proposta|
 |------------|-------------|-----------------|
 |Disponibilizar os jogos desenvolvidos pelos alunos da UnB para uso do público geral.| O possível cliente deve procurar pelo repositório do jogo, fazer o download e compilar o código, e caso haja dependências, ele deve resolvê-las|Empacotar os jogos para as mais diversas plataformas (windows, .rpm, .deb e etc) e disponibilizar esses jogos em uma plataforma.|
@@ -423,5 +430,40 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 | Avaliar jogo | Permite ao usuário avaliar um jogo de forma positiva ou negativa através de um simples clique. |
 | Filtrar jogos | O usuário conseguirá encontrar os jogos desejados de maneira mais fácil e rápida utilizando os filtros de pesquisa. |
 | Reportar bugs | O usuário, ao perceber algum bug no jogo, conseguirá informar aos desenvolvedores para que as devidas correções sejam feitas. |
-=======
+
+### 6. Restrições
+
+#### 6.1 Restrições de Design
+
+<p align="justify">O sistema não apresentará integração online entre a aplicação e os jogos desenvolvidos, quanto a execução desses, devido a complexidade de implementação e necessidade de conexão constante com a internet, embora seja necessário conexão com a internet para uso da plataforma.
+
+#### 6.2 Restrições Externas
+
+<p align="justify">O software terá um limite de capacidade de suporte a uma determinada quantidade de downloads e de jogos armazenados pelo servidor utilizado para manter o website. Deverá também seguir as políticas da rede interna da UnB.
+
+#### 6.3 Restrições de Implementação
+
+<p align="justify">O sistema será desenvolvido em Python 3, auxiliado pelo framework web de código aberto Django, que é baseado no padrão de desenvolvimento “MTV” (Model - Template - View).
+
+### 7. Requisitos Não-Funcionais
+
+#### 7.1 Requisitos do Sistema
+
+<p align="justify">A aplicação deve possibilitar acesso através de navegadores web atuais (Chrome, Firefox, Explorer), sendo necessário a conectividade à internet para acessá-la.
+
+#### 7.2 Requisitos de Design
+
+<p align="justify">É necessário que a aplicação possibilite uma interação do usuário de forma prática e intuitiva. Para isso o sistema contará com uma interface limpa e de fácil compreensão por parte do usuário.
+
+#### 7.3 Requisitos de Portabilidade
+
+<p align="justify">Não será possível definir, inicialmente, a portabilidade do software entre servidores Linux, Windows ou outros. Será possível, no entanto, garantir a portabilidade entre servidores Linux de distribuições diferentes.
+
+#### 7.4 Requisitos de Segurança
+
+<p align="justify">A arquitetura projetada deve garantir o sigilo dos dados dos usuários, bem como prover a verificação de possíveis softwares maliciosos nos jogos hospedados.
+
+#### 7.5 Requisitos de Desempenho
+
+<p align="justify">O sistema deverá retornar uma nova página para o usuário em menos de 5 segundos (caso o usuário tenha acesso constante à internet), de forma a possibilitar uma navegação pelo site de maneira agradável, fazendo com que o usuário tenha curiosidade de explorar o serviço e consequentemente conhecer novos jogos.
 
