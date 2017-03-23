@@ -124,6 +124,271 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
   </tr>
 </table>
 
+# 3. Descrição dos Envolvidos e dos Usuários
+## 3.1 Resumo dos Envolvidos
+|Nome| Descrição | Responsabilidade| 
+|----|-----------|-----------------|
+|Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.|Desenvolver, implementar e implantar o software descrito neste documento|
+|Equipe de Gestão do Projeto| Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.| Gerenciar o desenvolvimento do software, identificando possíveis problemas e apontando caminhos e soluções.|
+|Clientes| Professores envolvidos com o desenvolvimento de jogos dentro da Universidade| Requisitar as funcionalidades do projeto, e vislumbrar seu escopo.
+
+## 3.2 Resumo dos usuários
+|Nome  |Descrição|
+|:----:|---------|
+|Administrador da plataforma|Pessoa que fará o upload dos jogos na Plataforma, divulgando-o e disponibilizando-o para download, e verificará a submissão de novos jogos na plataforma.|
+|Comunidade Acadêmica|Alunos de graduação ou pós-graduação, professores envolvidos nas disciplinas de desenvolvimento de jogos e orientadores de trabalhos acadêmicos, que poderão utilizar a plataforma como ferramenta e/ou as estatísticas geradas por ela.|
+|Comunidade|Pessoas que irão realizar o download dos jogos. Poderão contribuir com os jogos caso desejem, já que o repositório (Git) dos jogos estará disponível.|
+|Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pela correção de falhas nos jogos (“bugs”),  pelo melhoramento desses ao longo do tempo e/ou subsequente requisição para upload.
+
+## 3.3 Ambiente de Usuário
+<p align = "justify"> O software será uma plataforma web responsiva que irá se adaptar a tamanhos de tela, ou seja, o usuário poderá acessar a plataforma pela maioria dos computadores, tablet ou smartphones que possuam um navegador compatível e acesso à internet. Embora o acesso não seja restrito a um único tipo de dispositivo, o usuário tirará mais proveito quando o fizer através de um desktop ou notebook que tenha suporte aos sistemas operacionais Windows, Linux ou MacOS, já que os jogos só poderão ser instalados nesses ambientes.
+
+## 3.4 Perfis dos Envolvidos
+### 3.4.1 Equipe de Gestão de Projeto
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td>Arthur Temporim<br> Artur Bersan<br> Eduardo Nunes<br> Marcelo Ferreira<br>Matheus Miranda<br></td> 
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Gerentes de Projeto </td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólio e Projetos de Software</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Realizar o planejamento, monitorar e controlar o projeto,  resolver conflitos e auxiliar a equipe de desenvolvimento.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Manter a equipe com foco nas atividades a serem desenvolvidas, garantindo o cumprimento do planejamento e das metodologias de software escolhidas a fim de entregar um produto final que atenda as necessidades do cliente e que possua padrões altos de qualidade de software.<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>O desafio em gerenciar um projeto com clientes para que obtenha sucesso na aplicação.<br></td> 
+</tr>
+</table>
+
+### 3.4.2 Equipe de Desenvolvimento 
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td>Ícaro Aragão<br> João Robson Martins<br> Letícia de Souza<br> Rafael Bragança<br>Thiago Pereira<br> Varley Silva<br>Victor Leite<br> Vinicius Lima
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Desenvolvedores</td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>Estudantes da Universidade de Brasília, do campus do Gama matrículas na disciplina de MDS (Métodos de Desenvolvimento de Software).</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Desenvolver, implementar, testar e implantar a aplicação.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Realização de todo o projeto, atendendo as exigências do cliente no prazo estipulado.<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>O desafio de lidar com novas tecnologias para a construção de uma plataforma web, incluindo também as utilizadas para auxiliar na gestão do projeto. Além do desafio de cumprimento dos prazos estabelecidos e padrões de qualidade de código.<br></td> 
+</tr>
+</table>
+
+### 3.4.3 Gerenciadores da plataforma de jogos da UnB 
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Edson Alvez da Costa Junior<br> Matheus Faria
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Professores que trabalham orientando os alunos nas matérias relacionadas a jogos.</td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>Clientes especialistas em programação e mais especificamente em programação para games.</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Designar os principais requisitos e as informações para elaboração do software<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Ao final do processo, ter disponível uma plataforma que possa ser utilizada para hospedar jogos dos alunos e a partir deles, obter estatísticas e disponíveis para download.<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Expectativa de que todas as equipes envolvidas no projeto consigam realizar suas partes<br></td> 
+</tr>
+</table>
+
+## 3.5 Perfis dos usuários 
+### 3.5.1 Desenvolvedores de jogos da UnB 
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Alunos
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Pessoas que desenvolvem jogos na UnB</td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Desenvolver jogos, disponibilizar informações dos jogos para serem adicionados e divulgados na plataforma.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Ter seus jogos disponibilizados na plataforma<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Falta de um destino final adequado aos jogos produzidos e consequentemente ausência de uma devida divulgação  e distribuição.<br></td> 
+</tr>
+</table>
+
+### 3.5.2 Comunidade Acadêmica 
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Professores dos cursos de Engenharia de Software, Ciência da Computação, Engenharia de Computação, de Música e de Desenho Industrial.
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Visitantes da plataforma interessados na coleta de informações e dados para fins acadêmicos; professores do curso de Música que orientam alunos no desenvolvimento de trilhas sonoras disponibilizadas na plataforma; professores do curso de Desenho Industrial que orientam alunos no desenvolvimento da arte exibida nos jogos. </td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>Usuários que desejam utilizar os dados gerados para a produção de artigos ou pesquisas científicas.</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Obter os dados estatísticos do software.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Obtenção dos dados de forma clara e coesa para análise futura.<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Baixo<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Ausência de uma coleta de dados organizada e de fácil acesso para análise estatística.<br></td> 
+</tr>
+</table>
+
+### 3.5.3 Usuários visitantes da plataforma 
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Comunidade de jogadores (gamers)
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Visitantes da plataforma interessados em jogos</td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>
+Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos da comunidade acadêmica da UnB.
+</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Fazer o download de jogos, feedback dos jogos.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Realizar o download e instalação do jogo no seu computador pessoal de maneira rápida e eficaz.<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Baixa diversidade de jogos disponíveis para download.<br></td> 
+</tr>
+</table>
+
+### 3.5.4 Usuários Desenvolvedores
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Comunidade com conhecimentos de programação.
+</tr>
+<tr>
+ <th>Descrição</th> 	
+	<td>Pessoas com conhecimento na área de programação que queiram contribuir com a melhoria de jogos da plataforma</td> 
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td> Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos
+</td> 
+</tr>
+<tr>
+ <th>Respondabilidades</th> 	
+	<td> Reportar falhas (“bugs”) encontradas nos jogos cadastrados na plataforma e realizar requisição para upload da versão melhorada.<br></td> 
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Correção de falhas (“bugs”) de um jogo ser aceita pelo administrador<br></td> 
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Baixo<br></td> 
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Possível dificuldade de compreensão do código escrito<br></td> 
+</tr>
+</table>
+
+### 3.6 Usuários Desenvolvedores 
+|Necessidade |Solução atual| Solução proposta|
+|------------|-------------|-----------------|
+|Disponibilizar os jogos desenvolvidos pelos alunos da UnB para uso do público geral.| O possível cliente deve procurar pelo repositório do jogo, fazer o download e compilar o código, e caso haja dependências, ele deve resolvê-las|Empacotar os jogos para as mais diversas plataformas (windows, .rpm, .deb e etc) e disponibilizar esses jogos em uma plataforma.|
+|Recuperar os jogos desenvolvidos pelos alunos da UnB e fornecê-los como base de estudos ou projetos para contribuição.|O possível aluno/contribuidor raramente sabe da existência desses projetos.| Disponibilizar os jogos com um fácil acesso ao repositório e contato com o desenvolvedor.|
+|Divulgar os jogos desenvolvidos pelos alunos da UnB.|Não existe divulgação.|Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.|
+|Reportar novos bugs encontrados pelos usuários.| O usuário entra em contato com o e-mail do desenvolvedor e reportar o bug encontrado.|O usuário reportaria o bug na plataforma e já seria mapeado como issue.|
+|Disponibilizar dados sobre a plataforma e permitir um gerenciamento de conteúdos pelo administrador do sistema.|Não há disponibilização desses dados.|O sistema irá disponibilizar uma API e permitirá que o sistema seja gerenciado pelo administrador do sistema.|
+|Ter confiabilidade nos arquivos fornecidos para download, garantido que não existem vírus, malwares ou qualquer software malicioso que possa danificar o computador dos usuários.|Não se aplica.|Utilização de Softwares de Terceiros para aplicação de verificação antes de cada pedido de Download.|
+|Permitir acesso de usuários avançados diretamente aos dados (por meio de uma API).|Não se aplica.|Configurar uma API capaz de fornecer acesso há usuários sem a necessidades de acessar o sistema por meio de um browser.|
+
 ### 4. Visão Geral do Produto
 
 #### 4.1 Perspectiva do Produto
@@ -158,3 +423,5 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 | Avaliar jogo | Permite ao usuário avaliar um jogo de forma positiva ou negativa através de um simples clique. |
 | Filtrar jogos | O usuário conseguirá encontrar os jogos desejados de maneira mais fácil e rápida utilizando os filtros de pesquisa. |
 | Reportar bugs | O usuário, ao perceber algum bug no jogo, conseguirá informar aos desenvolvedores para que as devidas correções sejam feitas. |
+=======
+
