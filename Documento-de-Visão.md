@@ -1,13 +1,125 @@
-### Histórico de Revisões
-|    Data    |  Versão  |              Descrição               |          Autores         |
-|:----------:|:--------:|: -----------------------------------:|:------------------------:|
-| 18/03/2017 |   1.0    |     Primeira versão do documento     |       Varley Silva       |
-| 19/03/2017 |   1.2    | Revisão e correções até o tópico 3.5 | Ícaro Pires/Victor Leite |
-| 20/03/2017 |   1.3    |          Recursos do Produto         |      Rafael Bragança     | 
-| 20/03/2017 |   1.4    |      Alternativas e Concorrência     |    Rafael/Victor Leite   |
-| 21/03/2017 |   1.5    |    3.3, 3.4.1, 3.4.2, 3.5.2 e 3.5.3  |  Vinicius/Rafael/Victor  |  
-| 21/03/2017 |   1.6    |    Restrições e Faixas de Qualidade  | Rafael/Vinicius/João/Leticia/Victor |
-| 21/03/2017 |   1.7    |      3.6 Principais Necessidades     |     Vinicius/Rafael      |
-| 21/03/2017 |   1.8    | Adição das referências bibliográficas e requisito de desempenho | Varley Silva |
-| 21/03/2017 |   1.9    | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira |
------
+----------
+## Histórico de Revisões
+| Data | Versão | Descrição | Autores |
+|:----:|:------:|:---------:|:-------:|
+| 18/03/2017 | 1.0 | Primeira versão do documento | Varley Silva |
+| 19/03/2017 | 1.2 | Revisão e correções até o tópico 3.5 | Ícaro Pires, Victor Leite |
+| 20/03/2017 | 1.3 | Recursos do Produto | Rafael Bragança | 
+| 20/03/2017 | 1.4 | Alternativas e Concorrência | Rafael Bragança, Victor Leite |
+| 21/03/2017 | 1.5 | 3.3, 3.4.1, 3.4.2, 3.5.2 e 3.5.3 | Vinicius Ferreira, Rafael Bragrança, Victor Leite |  
+| 21/03/2017 | 1.6 | Restrições e Faixas de Qualidade | Rafael Bragança, Vinicius Ferreira, João Robson, Letícia de Souza, Victor Leite |
+| 21/03/2017 | 1.7 | 3.6 Principais Necessidades | Vinicius Ferreira, Rafael Bragança |
+| 21/03/2017 | 1.8 | Adição das referências bibliográficas e requisito de desempenho | Varley Silva |
+| 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira |  
+
+----------
+## Sumário
+[1. Introdução](#1-introdução)  
+[2. Posicionamento](#2-posicionamento)  
+[3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
+[4. Visão Geral do Produto](#4-visão-geral-do-produto)  
+[5. Recursos do Produto](#5-recursos-do-produto)  
+[6. Restrições](#6-restrições)  
+[7. Requisitos Não Funcionais](#7-requisitos-não-funcionais)  
+
+----------
+
+### 1. Introdução
+#### 1.1 Finalidade
+
+<p align="justify">Este documento tem a finalidade de estabelecer uma visão geral sobre a plataforma de Jogos da UnB, esclarecendo suas características e informando quais necessidades ela propõe-se a suprir.
+
+#### 1.2 Escopo
+
+<p align="justify">Atualmente, a Universidade de Brasília possui duas matérias de desenvolvimento de jogos (as quais lidam totalmente com o processo produtivo do software, desde a concepção até a entrega): Introdução aos Jogos Eletrônicos, no campus Darcy Ribeiro, e Introdução ao Desenvolvimento de Jogos, na Faculdade do Gama.
+
+<p align="justify">Nesse contexto, ao longo dos semestres, vários jogos foram desenvolvidos, tanto nessas disciplinas quanto para competições ou até mesmo por iniciativas dos alunos. Entretanto, durante todo esse período, dois problemas eram recorrentes após a entrega dos jogos: a falta de um destino final único para eles e ausência de estatísticas relacionadas ao seu uso e distribuição.
+
+<p align="justify">Se fossem armazenadas, essas estatísticas poderiam ser usadas para trabalhos acadêmicos e planejamentos para melhorias nos jogos. No caso do destino dos jogos, que diversas vezes eram perdidos após o fim do semestre ou armazenados em dispositivos particulares ou em repositórios web, uma visibilidade maior e um local em comum para download facilitaria a busca por jogadores ou por qualquer interessado, permitindo uma distribuição e um armazenamento contínuo e organizado para os jogos.
+
+<p align="justify">Dessa maneira, utilizando como referência softwares de distribuição digital já conhecidos, como  a <i>Steam</i> e o <i>Gog</i>, a <b>Plataforma de Jogos da UnB</b> tem como foco solucionar os problemas anteriormente citados, por meio de um ambiente virtual gratuito. No website, os desenvolvedores poderão ter seus jogos exibidos e baixados por qualquer pessoa, assim como as estatísticas relativas aos jogos poderão ser acessadas facilmente pela comunidade acadêmica.
+
+#### 1.3 Referências Bibliográficas
+
+GOG.com. _Policies and General Info_. Disponível em:
+https://support.gog.com/hc/en-us/categories/201526109. Acesso em 18 de Março de 2017 às 20:47.
+
+GITHUB.com. _Index_. Disponível em:
+https://github.com. Acesso em 21 de Março de 2017 às 19:42.
+
+STEAM.com. _About_. Disponível em:
+http://store.steampowered.com/about/ . 21 de Março de 2017 às 19:42.
+
+IBM.com. _Vision Document_. Disponível em:
+http://www.ibm.com/support/knowledgecenter/SSYMRC_4.0.5/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html. 21 de Março de 2017 às 19:49.
+
+FUNPAR.UFPR.br. _Visão_. Disponível em: 
+http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision.htm. 21 de Março de 2017 às 19:51.
+
+ORIGIN.com. _Store_. Disponível em:
+https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
+
+#### 1.4 Visão Geral
+
+<p align="justify">Este documento explica as características e objetivos do software que será construído, deixando registradas informações acerca do que se espera do produto final em vários aspectos.
+
+- Introduz o posicionamento do software frente ao problema, usuários e mercado; 
+- Descreve mais detalhadamente a participação dos envolvidos, considerando seus perfis e necessidades; 
+- E, por fim, dá uma visão geral do produto em si, englobando seus recursos, restrições e faixas de qualidade. 
+
+### 2. Posicionamento
+
+#### 2.1 Oportunidade de Negócios
+
+<p align="justify">A produção de jogos na Universidade de Brasília vem aumentando gradativamente nos últimos semestres. Porém, como verificado nos semestres anteriores, não há um destino concreto estabelecido para os softwares produzidos, limitando e dificultando, assim, a divulgação, legado e disponibilização deles. Dessa forma, a Plataforma de Jogos da UnB visa auxiliar os alunos a divulgar os jogos desenvolvidos para conhecimento e download, estimular a comunidade a conhecer e, principalmente, jogar os softwares desenvolvidos.
+
+#### 2.2 Descrição do Problema
+
+<table style="width:100%">
+  <tr>
+    <td align="right"><b>O problema</b></td>
+    <td align="left">a ausência de um local para  armazenar, disponibilizar para download e divulgar os jogos produzidos por algumas disciplinas da Universidade de Brasília.</td>
+  </tr>
+  <tr>
+    <td align="right"><b>que afeta</b></td>
+    <td align="left">os alunos da UnB que desenvolvem jogos, a comunidade acadêmica e os demais interessados em jogos eletrônicos</td>
+  </tr>
+  <tr>
+    <td align="right"><b>cujo impacto é</b></td>
+    <td align="left">a dificuldade em encontrar e reunir os jogos produzidos, a falta de divulgação dos mesmos  e a consequente perda de jogos produzidos pelas disciplinas após o término do semestre</td>
+  </tr>
+  <tr>
+    <td align="right"><b>uma boa solução seria</b></td>
+    <td align="left">um ambiente web para hospedagem, divulgação e download dos jogos desenvolvidos.</td>
+  </tr>
+</table>
+
+#### 2.3 Sentença de Posição do Produto
+
+<table style="width:100">
+  <tr>
+    <td align="right"><b>Para</b></td>
+    <td align="left">os alunos da UnB, comunidade acadêmica e demais interessados em jogos eletrônicos</td>
+  </tr>
+  <tr>
+    <td align="right"><b>que</b></td>
+    <td align="left">necessitam de um local adequado para armazenar, divulgar e buscar os jogos desenvolvidos nas disciplinas</td>
+  </tr>
+  <tr>
+    <td align="right"><b>o</b></td>
+    <td align="left"><b>Plataforma de Jogos da UnB</b> é uma plataforma web</td>
+  </tr>
+  <tr>
+    <td align="right"><b>que</b></td>
+    <td align="left">disponibiliza um ambiente de hospedagem e divulgação para downloads</td>
+  </tr>
+  <tr>
+    <td align="right"><b>Diferente de</b></td>
+    <td align="left">Github, Gitlab e/ou dispositivos pessoais de armazenamento</td>
+  </tr>
+  <tr>
+    <td align="right"><b>Nosso produto</b></td>
+    <td align="left">oferece uma forma prática de hospedar, divulgar e realizar downloads de jogos desenvolvidos na UnB.</td>
+  </tr>
+</table>
+
