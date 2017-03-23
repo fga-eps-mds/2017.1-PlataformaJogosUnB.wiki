@@ -400,7 +400,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ##### 3.7.1 Repositórios do Github
 
-![Github](imagem/github_page.png)
+![Github](imagem/github_page.png.format_image)
 
 <p align="justify">O Github é uma plataforma web, open source, das mais utilizadas para versionamento e desenvolvimento conjunto de software. Com ele, pode-se realizar, de forma gratuita, upload de arquivos, documentos e conteúdos de projetos para um repositório remoto, permitindo um melhor controle e gestão de versões. Atualmente, depois de desenvolvidos, uma parte dos jogos é deixada disponível para a comunidade apenas através de forges como o git.
 
@@ -410,7 +410,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ##### 3.7.2 GOG
 
-![GOG.COM](imagem/gog_page.png)
+![GOG.COM](imagem/gog_page.png.format_image)
 
 <p align="justify">O GOG.com é uma plataforma de distribuicao digital de jogos e filmes. A plataforma disponibiliza um grande acervo que os usuários podem baixar diretamente nos seus computadores.
 
@@ -418,7 +418,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ##### 3.7.3 Steam
 
-![Steam](imagem/steam_page.png)
+![Steam](imagem/steam_page.png.format_image)
 
 <p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador. 
 
