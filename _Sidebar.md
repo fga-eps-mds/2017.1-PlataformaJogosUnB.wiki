@@ -6,7 +6,7 @@
 
 ### MDS
 
-* :ballot_box_with_check: [Documento de visão](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Visao)
+* :ballot_box_with_check: [Documento de visão](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Visão)
 * :ballot_box_with_check: [Documento de arquitetura](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura)
 * :ballot_box_with_check: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificacao-de-Casos-de-Uso)
     * :ballot_box_with_check: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificacao-de-Casos-de-Teste)
