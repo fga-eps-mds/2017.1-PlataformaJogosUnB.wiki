@@ -37,7 +37,7 @@ Histórico de Revisão
 | NE 03 | Divulgar os jogos desenvolvidos pelos alunos da UnB.  | Não existe divulgação.  | Disponibilizar uma breve descrição dos jogos e um vídeo na plataforma.
 | NE 04 | Reportar novos bugs encontrados pelos usuários.  | O usuário entra em contato com o e-mail do desenvolvedor e reporta o bug encontrado.  | O usuário reportaria o bug na plataforma e já seria mapeado como issue.
 | NE 05 | Disponibilizar dados sobre a plataforma e permitir um gerenciamento de conteúdos pelo administrador do sistema.  | Não há disponibilização desses dados.  | O sistema disponibilizará uma API e permitirá que o sistema seja gerenciado pelo administrador do sistema.
-| NE 06 | Ter confiabilidade nos arquipos fornecidos para download, garantido que não existem virus, malwares ou qualquer software malicioso que  possa danificar o computador dos usuários. | Não se aplica. | Utilização de Softwares de Terceiros para aplicação de verificação antes de cada pedido de Download.
+| NE 06 | Ter confiabilidade nos arquivos fornecidos para download, garantido que não existem virus, malwares ou qualquer software malicioso que  possa danificar o computador dos usuários. | Não se aplica. | Utilização de Softwares de Terceiros para aplicação de verificação antes de cada pedido de Download.
 | NE 07 | Permitir acesso de usuários avançados diretamente aos dados (por meio de uma API). | Não se aplica. | Configurar uma API capaz de fornecer acesso há usuários sem a necessidades de acessar o sistema por meio de um browser.
 
 ## 3. Características
