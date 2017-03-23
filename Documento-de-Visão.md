@@ -396,6 +396,30 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 |Ter confiabilidade nos arquivos fornecidos para download, garantido que não existem vírus, malwares ou qualquer software malicioso que possa danificar o computador dos usuários.|Não se aplica.|Utilização de Softwares de Terceiros para aplicação de verificação antes de cada pedido de Download.|
 |Permitir acesso de usuários avançados diretamente aos dados (por meio de uma API).|Não se aplica.|Configurar uma API capaz de fornecer acesso há usuários sem a necessidades de acessar o sistema por meio de um browser.|
 
+#### 3.7 Alternativas e Concorrência
+
+##### 3.7.1 Repositórios do Github
+
+<p align="justify">O Github é uma plataforma web, open source, das mais utilizadas para versionamento e desenvolvimento conjunto de software. Com ele, pode-se realizar, de forma gratuita, upload de arquivos, documentos e conteúdos de projetos para um repositório remoto, permitindo um melhor controle e gestão de versões. Atualmente, depois de desenvolvidos, uma parte dos jogos é deixada disponível para a comunidade apenas através de forges como o git.
+
+<p align="justify">Dessa forma, os jogos não adquirem grande visibilidade porque, no geral, ela é utilizada apenas por desenvolvedores e similares. Outro ponto a se considerar é a falta de praticidade para encontrar, baixar e instalar os jogos desenvolvidos, visto que é necessário muito conhecimento técnico além de que os jogos não ficam centralizados de forma que a navegação entre eles seja uma tarefa simples.
+
+<p align="justify">A <b>Plataforma de Jogos UnB</b> proporcionará um ambiente específico para os jogos, de fácil navegação e utilização, permitindo o download rápido e interativo dos instaladores dos jogos para os mais diversos usuários, tanto desenvolvedores como qualquer usuário interessado em jogos eletrônicos.
+
+##### 3.7.2 GOG
+
+<p align="justify">O GOG.com é uma plataforma de distribuicao digital de jogos e filmes. A plataforma disponibiliza um grande acervo que os usuários podem baixar diretamente nos seus computadores.
+
+<p align="justify">Diferentemente do GOG, a <b>Plataforma de Jogos UnB</b> disponibilizará gratuitamente todos os jogos, além de divulgar os repositórios oficiais dos jogos disponibilizados para exploração dos códigos-fonte.. Embora possua alguns jogos gratuitos, não apresenta uma real concorrência à proposta que a <b>Plataforma de Jogos UnB</b> oferece, visto que essa possui proximidade com a comunidade acadêmica e maior facilidade de inserção de jogos criados, incentivando a produção local (interna ao ambiente acadêmico).
+
+##### 3.7.3 Steam
+
+<p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador. 
+
+<p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário. 
+
+<p align="justify"><b>A Plataforma de Jogos UnB</b> será "limpa", visualmente, e direta, proporcionando ao usuário uma interação fácil e completa. Outra diferença do sistema é a proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
+
 ### 4. Visão Geral do Produto
 
 #### 4.1 Perspectiva do Produto
