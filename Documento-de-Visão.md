@@ -400,6 +400,8 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ##### 3.7.1 Repositórios do Github
 
+![Github](imagem/github_page.png)
+
 <p align="justify">O Github é uma plataforma web, open source, das mais utilizadas para versionamento e desenvolvimento conjunto de software. Com ele, pode-se realizar, de forma gratuita, upload de arquivos, documentos e conteúdos de projetos para um repositório remoto, permitindo um melhor controle e gestão de versões. Atualmente, depois de desenvolvidos, uma parte dos jogos é deixada disponível para a comunidade apenas através de forges como o git.
 
 <p align="justify">Dessa forma, os jogos não adquirem grande visibilidade porque, no geral, ela é utilizada apenas por desenvolvedores e similares. Outro ponto a se considerar é a falta de praticidade para encontrar, baixar e instalar os jogos desenvolvidos, visto que é necessário muito conhecimento técnico além de que os jogos não ficam centralizados de forma que a navegação entre eles seja uma tarefa simples.
@@ -408,11 +410,15 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ##### 3.7.2 GOG
 
+![GOG.COM](imagem/gog_page.png)
+
 <p align="justify">O GOG.com é uma plataforma de distribuicao digital de jogos e filmes. A plataforma disponibiliza um grande acervo que os usuários podem baixar diretamente nos seus computadores.
 
 <p align="justify">Diferentemente do GOG, a <b>Plataforma de Jogos UnB</b> disponibilizará gratuitamente todos os jogos, além de divulgar os repositórios oficiais dos jogos disponibilizados para exploração dos códigos-fonte.. Embora possua alguns jogos gratuitos, não apresenta uma real concorrência à proposta que a <b>Plataforma de Jogos UnB</b> oferece, visto que essa possui proximidade com a comunidade acadêmica e maior facilidade de inserção de jogos criados, incentivando a produção local (interna ao ambiente acadêmico).
 
 ##### 3.7.3 Steam
+
+![Steam](imagem/steam_page.png)
 
 <p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador. 
 
