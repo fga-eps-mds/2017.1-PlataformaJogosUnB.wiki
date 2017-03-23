@@ -25,6 +25,7 @@
 ----------
 
 ### 1. Introdução
+
 #### 1.1 Finalidade
 
 <p align="justify">Este documento tem a finalidade de estabelecer uma visão geral sobre a plataforma de Jogos da UnB, esclarecendo suas características e informando quais necessidades ela propõe-se a suprir.
@@ -78,7 +79,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 <table style="width:100%">
   <tr>
     <td align="right"><b>O problema</b></td>
-    <td align="left">a ausência de um local para  armazenar, disponibilizar para download e divulgar os jogos produzidos por algumas disciplinas da Universidade de Brasília.</td>
+    <td align="left">a ausência de um local para  armazenar, disponibilizar para download e divulgar os jogos produzidos por algumas disciplinas da Universidade de Brasília</td>
   </tr>
   <tr>
     <td align="right"><b>que afeta</b></td>
@@ -123,3 +124,37 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
   </tr>
 </table>
 
+### 4. Visão Geral do Produto
+
+#### 4.1 Perspectiva do Produto
+
+<p align="justify">O sistema irá oferecer uma maneira gratuita para que os alunos da UnB tenham seus jogos disponibilizados na internet. Assim, esperamos oferecer para a comunidade download gratuito de jogos desenvolvidos no ambiente acadêmico da UnB de forma prática e eficiente.
+
+#### 4.2 Resumo dos Recursos
+
+| Benefícios para o Cliente | Recurso de Suporte |
+|---------------------------|--------------------|
+| Local fácil e prático de manter seus jogos | Site online 7 dias da semana, 24 horas por dia. |
+| Divulgação do jogo de forma gratuita na internet | Uma vez hospedado no servidor, o jogo fica disponível para download de forma gratuita e ilimitada. |
+| Os usuários podem identificar e reportar bugs | Os bugs encontrados pelos usuários, nos jogos, podem ser reportados através da página do jogo na aplicação, possibilitando uma correção mais eficiente de erros por parte do desenvolvedor. |
+| Possibilidade aos usuários de avaliar e comentar jogos | Os usuários que baixarem os jogos poderão dar um feedback através de comentários e rating, fazendo com que o desenvolvedor tenha noção da aceitação do público. |
+
+### 5. Recursos do Produto
+
+<p align="justify">O sistema oferece as seguintes funcionalidades ao usuário:
+
+- **Download do jogo**: Essa funcionalidade permite ao usuário realizar o download do jogo desejado.
+- **Comentar jogo**: Essa funcionalidade permite ao usuário comentar na página de um jogo específico, desde que o mesmo faça login em uma conta do Facebook. 
+- **Avaliar jogo**: Essa funcionalidade permite ao usuário avaliar um jogo específico.  
+- **Filtrar jogos**: Essa funcionalidade permite ao usuário filtrar jogos por gênero ou relevância.
+- **Buscar jogos**: Essa funcionalidade permite ao usuário filtrar jogos por gênero ou relevância.
+- **Reportar bugs**: Essa funcionalidade permite ao usuário informar aos desenvolvedores a presença de bugs no jogo.
+
+| Recursos | Benefícios |
+|----------|------------|
+| Login de usuário | Facilita o procedimento de login do usuário através de uma conta do facebook já existente. |
+| Download do jogo | Com um simples clique na opção de sistema operacional, o usuário poderá baixar o jogo desejado. |
+| Comentar jogo | Permite ao usuário deixar seu comentário em relação a um jogo específico. |
+| Avaliar jogo | Permite ao usuário avaliar um jogo de forma positiva ou negativa através de um simples clique. |
+| Filtrar jogos | O usuário conseguirá encontrar os jogos desejados de maneira mais fácil e rápida utilizando os filtros de pesquisa. |
+| Reportar bugs | O usuário, ao perceber algum bug no jogo, conseguirá informar aos desenvolvedores para que as devidas correções sejam feitas. |
