@@ -113,7 +113,7 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 * [Plano de treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento)
 * [Plano de gerenciamento de aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Aquisicoes)
 * [Plano de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
-* [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configuracao-de-Software)
+* [Plano de gerenciamento de configuração de software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de gerenciamento de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma)
 * [Plano de gerenciamento de custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
