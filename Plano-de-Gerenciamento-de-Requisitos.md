@@ -3,19 +3,21 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|14/03/2017|1.0|Criação da estrutura base|Arthur Temporim|
-|15/03/2017|2.0|Conteúdo do documento adicionado|Arthur Temporim|
-|16/03/2017|3.0|Descrição dos requisitos atualizada|Arthur Temporim|
-|19/03/2017|4.0|Alteração nos níveis de rastreabilidade dos requisitos e modificação das descrições|Matheus Miranda|
+|14/03/2017|0.1|Criação da estrutura base|Arthur Temporim|
+|15/03/2017|1.0|Conteúdo do documento adicionado|Arthur Temporim|
+|16/03/2017|1.1|Descrição dos requisitos atualizada|Arthur Temporim|
+|19/03/2017|1.2|Alteração nos níveis de rastreabilidade dos requisitos e modificação das descrições|Matheus Miranda|
+|23/03/2017|1.3|Adicionado gerenciamento de mudança nos requisitos|Marcelo Ferreira|
 
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#1---introdução)
-2. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#2---requisitos)
-3. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#3---atributo-dos-requisitos)
-4. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#4---rastreabilidade)
-5. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---técnicas-de-elicitação)
-6. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#7---referências)
+1. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#2---requisitos)
+1. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#3---atributo-dos-requisitos)
+1. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#4---rastreabilidade)
+1. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---técnicas-de-elicitação)
+1. [Gerenciamento de mudanças nos requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos# 6---gerenciamento-de-mudanças-nos-requisitos)
+1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#7---referências)
 
 ## 1 - Introdução
 
@@ -170,7 +172,21 @@ Para conseguir extrair os requisitos do cliente as seguintes técnicas de elicit
 |**Brainstorming**|Todos os envolvidos devem expressar tudo o que acham importante para o projeto por um curto período de tempo, cerca de 15 minutos. Após todos os participantes exporem suas ideias, um facilitador conduz o grupo para priorização dos resultados.|
 |**Entrevista**|Com a aplicação de entrevistas é possível ter certeza da informação que se deseja alcançar, logo as perguntas devem ser elaboradas com o objetivo de extrair informações do entrevistado.|
 
-## 6 - Referências
+## 6 - Gerenciamento de mudanças nos requisitos
+
+Os requisitos são mantidos de acordo com a hierarquia: Problema>Necessidade>Característica>requisito>Caso de uso. Tanto os clientes quanto as equipes do projeto podem identificar possíveis mudanças nos requisitos do projeto em qualquer nível da hierarquia. De acordo com a tabela abaixo, as mudanças devem ser avaliadas e classificadas.
+
+| Nível | Impacto no projeto |
+|-|-|
+| Problema | Altíssimo |
+| Necessidade | Alto |
+| Característica | Alto |
+| Requisito | Médio |
+| Caso de uso | Baixo |
+
+Quanto mais ao final do prazo do projeto, maior é o impacto da mudança no projeto. Para a mudança ser aplicada, ele deve ser seguida de acordo com o [planejamento de gerencia de mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as).
+
+## 7 - Referências
 
 [Atividade:  Desenvolver Plano de Gerenciamento de Requisitos. RUP, 2001](http://www.funpar.ufpr.br:8080/rup/process/activity/ac_devra.htm).
 
