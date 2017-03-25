@@ -4,14 +4,44 @@
 |:----:|:------:|:---------:|:-----:|
 |21/03/2017|1.0|Adicionando tópicos de Introdução e Ferramentas|Matheus Miranda|
 |23/03/2017|1.1|Melhorando tópicos de Ferramentas, adicionando gerenciamento do controle de versão e do repositório|Matheus Miranda|
+|24/03/2017|1.2|Adicionando itens de configuração, melhorando gerenciamento do controle de versão e do repositório, adicionado gerenciamento de documentos|Marcelo Ferreira|
 
-## Introdução
+## Sumário
+
+1. Introdução
+1. Item de configuração
+1. Ferramentas
+    1. Chef + Chake + Vagrant + Virtual Box
+    1. Travis CI
+    1. Git / GitHub
+1. Gerenciamento de repositórios de código
+    1. Política de Commits
+    1. Política de Branches
+        1. Utilização das Branches
+    1. Política de aprovação
+    1. Uso das issues
+1. Gerenciamento repositórios de documentação
+    1. Política de Commits
+    1. Política de Branches
+1. Versionamento do documento
+1. Monitoramento e controle
+1. Referências
+
+## 1 - Introdução
 
 Neste documento será descritos o planejamento dos principais itens relevantes em relação á Gerência de Configuração do Projeto. Objetiva-se por meio deste definiar as políticas de configuração que serão utilzadas ao longo desenvolvimento e manutenção do projeto.
 
-## Ferramentas
+## 2 - Item de configuração
 
-### Chef + Chake + Vagrant + Virtual Box
+Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração.
+Para o contexto deste projeto, serão considerados dois princpais itens de configuração a serem mantidos:
+
+* **Documentos**: arquivos em texto contendo planejamentos, relatórios de reunião, descrição do produto e projeto e outros semelhantes.
+* **Código**: é um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, mas que o conteúdo seja uma linguagem de programação, HTML e CSS.
+
+## 3 - Ferramentas
+
+### 3.1 - Chef + Chake + Vagrant + Virtual Box
 
 Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant.
 Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e condiguração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas chef instalam o Posgres e preparam a máquina para sua utilização como base de dados principal.
@@ -20,36 +50,34 @@ Uma vez que, para configuração das ferramentas acima citadas é necessário a 
 
 A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
 
-### Travis CI
+### 3.2 - Travis CI
 
-A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do Github, e será configurada na branc <i>devel</i> do repositório <i>fork</i> de desenvolvimento.
+A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do Github, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
 
-### Git / GitHub
+### 3.3 - Git / GitHub
 
-O Git será a ferramenta utilizada para controle de versões e gerenciamento do trabalho colaborativo no projeto.
+O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente código a qual será armazenada na estrutura de uma Wiki.
 Para hospedagem do código fonte, documentações e outros itens do projeto será utilizado um repositório no Github.
 
-#### Política de Commits
+## 4 - Gerenciamento de repositórios de código
+
+Será mantido apenas um repositório, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de portfólio e projetos de software e Método de desenvolvimento de software. 
+
+### 4.1 - Política de Commits
 
 Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
 - Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
 - Ao commitar utilizar-se da linha de comando $git commit -s
 
-#### Política de Branches
+### 4.2 - Política de Branches
 
-###### Gerenciamento de repositórios
+A branch <i>devel</i> será sempre atualizada a partir da branch master deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
 
-Serão mantidos dois repositórios: O Repositório oficial e o Repositório <i>fork</i> criado a partir do oficial.
+A integração contínua será configurada nas <i>branches devel</i> e <i>master</i>, e os Pull Requests só serão integrados à elas uma vez que as <i>builds</i> estejam passando.
 
-A branch <i>devel</i> do repositório <i>fork</i> será sempre atualizada a partir da branch master do repositório <i>fork</i>. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i> do repositório <i>fork</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i> do repositório fork.
+Nos pontos de entrega, será aberto um Pull Request da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
 
-A integração contínua será configurada na branch <i>devel</i> do repositório <i>fork</i>, e os Pull Requests só seram integrados à elas uma vez que as <i>builds</i> estejam passando.
-
-Nos pontos de entrega, será aberto um Pull Request da branch <i>devel</i> para a branch <i>devel</i> do repositório oficial. Após isso, será aberto outro Pull Request da branch <i>devel</i> do repositório oficial para a master do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy da aplicação.
-
-A branch master do repositório <i>fork</i> será atualizada a partir da branch master do repositório oficial.
-
-###### Utilização das Branches
+### 4.3 - Utilização das Branches
 
 Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a branch a partir da master, com o padrão definido abaixo:
 
@@ -63,11 +91,11 @@ Padrão para Histórias de Usuário:
 - Ex: US10_avaliar_jogo
 - Ex: TS3_refatorar_classe_jogo
 
-###### Política de aprovação
+### 4.4 - Política de aprovação
 
 Para que o Pull Request das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a <i>build</i> da Integração Contínua deve estar "passando" para tal funcionalidade.
 
-### Uso das issues
+### 4.5 - Uso das issues
 
 Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com <i>labels</i> que facilitem o seu mapeamento com as Histórias. Haverão <i>labels</i> para cada história desenvolvida, e além destas haverão as seguintes label padrão:
 
@@ -77,3 +105,34 @@ Durante a segunda release, deverão ser utilizadas issues para mapear as demanda
 - Extras;
 
 Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Inserir Jogo**, deve adicionar à ela as tags **bug** e **Inserir Jogo**.
+
+## 5 - Gerenciamento repositórios de documentação
+
+A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de **Plataforma UnB Games/Wiki**.
+
+### 5.1 - Política de Commits
+
+Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
+- Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
+- Ao commitar utilizar-se da linha de comando $git commit -s
+
+### 5.2 - Política de Branches
+
+A <i>branch master</i> será sempre utilizada para manter os documentos. Não há restrições quanto a criação novas <i>branches</i> para propósitos de edição, adição ou exclusão de artefatos. Deve-se saber que contribuidores externos sem permissão de escrita no repositório, devem submeter um <i>merge request</i> a partir de um repositório <i>fork</i>.
+
+### 5.3 - Versionamento do documento
+
+Deve-se manter uma tabela de histórico no topo de cada documento elaborado, esta tabela possibilitará descobrir quais alterações foram feitas no documento e quem foi o autor destas. A tabela de histórico deve ser no seguinte padrão baseado nos templates de RSC (2001):
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|DIA/MÊS/ANO que foi realizada a alteração|Versionamento do documento, seguindo o padrão **0.X**,**1.X**, **2.X**, **...**, **N.X** no qual muda-se de versão quando há alterações substãnciais no artefato desde sua versão N.0|Descreve qual seção foi modificada ou qual alteração foi feita no artefato|Nome do autor/responsável pela alteração|
+
+## 6 - Monitoramento e controle
+
+A equipe de gerenciamento do projeto deverá manter sobre revisão constante todos os artefatos produzidos para verificar se estão de acordo com o que foi estabelecido neste planejamento. Caso alguma política tenha sido violada, ou o não seguimento dos padrões aqui estabelecidos, o responsável será notificado e deverá corrigir imediatamente para manter a padronização nos itens de configuração.
+
+## 7 - Referências
+
+itSMF.  International:    IT  Service  Management,  an  introduction.  London:  Van  Haren Publishing, 2002.
+RSC. Rational Software Corporation. Templates em HTML. 2001. Acessado em: 24 de Março de 2017. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/index.htm.
