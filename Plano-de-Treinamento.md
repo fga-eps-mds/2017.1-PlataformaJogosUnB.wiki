@@ -130,6 +130,18 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h00m|
 |**Responsável pelo treinamento**|Artur Temporim e Matheus Miranda|
 
+**Tema**: Javascript - Fundamentos de utilização do Javascript em browsers
+
+| | |
+|-|-|
+|**Será feito no dia**|23/03/2017|
+|**A necessidade desse treinamento é**|Ensinar aos integrantes da equipe uma visão fundamental do funcionamento e utilização do Javascript em Browsers|
+|**Na parte teórica**|Fundamentação e explicação das utilizações do Javascript, elencando sua principais vantagens e desvantagens|
+|**Na parte prática**|Execução e criação de diversos tipos de dados e funções, de forma a exemplificar a sintaxe e a lógica funcional do Javascript|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento devem ser capazes de utilizar-se de um script Javascript dentro de uma página html, além de alterar elementos na página através da utilização deste|
+|**Tempo estimado**|00h40m|
+|**Tempo realizado**|01h10m|
+|**Responsável pelo treinamento**|Marcelo Ferreira|
 
 ### 7.2 - Treino de Heroi
 
@@ -141,11 +153,37 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
 |**Na parte teórica**|Foi utilizado o conteúdo das páginas de treinamento|
 |**Na parte prática**|Foram definidas questões para serem resolvidas em python e a implementação de uma aplicação simples em django com a submissão de formulário.|
-|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever código na sintax do python e entender o funcionamento da organização dos pacotes em uma aplicação feita em django|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever código na sintaxe do python e entender o funcionamento da organização dos pacotes em uma aplicação feita em django|
 |**Tempo estimado**|5 dias|
 |**Tempo realizado**|5 dias|
-|**Responsável pelo treinamento**|Marcelo Ferreira|
+|**Responsável pelo treinamento**|Membros de MDS|
 
+**Tema**: django-rest
+
+| | |
+|-------|--|
+|**Será feito no dia**|26/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, para que sejam capazes de utilizar corretamente o django-rest para desenvolvimento de um backend fundamentado como uma API.|
+|**Na parte teórica**|Foi utilizada a documentação das páginas definidas para treinamento|
+|**Na parte prática**|Na documentação de treinamento a ser lida estão definidas atividades simples a serem realizadas pelos membros a fim de exercitar a utilização do django-rest.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir utilizar corretamente os recursos de serialização de dados e gerenciamento de URLS do django-rest|
+|**Tempo estimado**|5 dias|
+|**Tempo realizado**| |
+|**Responsável pelo treinamento**|Membros de MDS|
+
+**Tema**: Javascript
+
+| | |
+|-------|--|
+|**Será feito no dia**|31/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver com qualidade o frontend da plataforma com a utilização do framework React|
+|**Na parte teórica**|Foi utilizada a documentação das páginas definidas para treinamento|
+|**Na parte prática**|Na documentação de treinamento a ser lida estão definidas atividades simples a serem realizadas pelos membros a fim de exercitar a utilização do Javascript.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever códigos na sintaxe do Javascript e entender o seu funcionamento|
+|**Tempo estimado**|5 dias|
+|**Tempo realizado**| |
+
+|**Responsável pelo treinamento**|Membros de MDS|
 ## 8 - Referências
 
 [NBR ISO 10015:2001 - Gestão da qualidade - Diretrizes para
