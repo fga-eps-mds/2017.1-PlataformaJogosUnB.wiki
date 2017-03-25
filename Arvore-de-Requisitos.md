@@ -76,5 +76,5 @@ Histórico de Revisão
 | RNF 01 | O sistema deve ser responsivo |
 | RNF 02 | Os instaladores dos jogos baixados devem ser seguros e não conter vírus ou outras ameaças |
 
-## 5. Matriz de Rastreabilidade
+## 5. Árvore de Rastreabilidade
 ![EAPV1.0](imagem/matriz_de_requisitos.png)
