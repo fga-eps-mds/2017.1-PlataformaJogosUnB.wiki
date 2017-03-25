@@ -6,34 +6,54 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 
 # Principais funcionalidades
 
-* Visualizar os jogos disponibilizados
-* Avaliação e comentário em jogos
+:ballot_box_with_check: Manter os jogos na plataforma;
+
+:ballot_box_with_check: Visualizar pagina dos jogos com informações e descrições.
+
+:ballot_box_with_check: Baixar jogos;
+
+:ballot_box_with_check: Buscar jogos;
+
+:ballot_box_with_check: Avaliar jogos;
+
+:ballot_box_with_check: Comentar jogos;
+
+:ballot_box_with_check: Relatar bugs;
+
+:ballot_box_with_check: Ranking de jogos;
 
 # Tecnologias utilizadas
 
-* [Python](https://www.python.org/)
-* [Django](https://www.djangoproject.com/)
-* [PostgreSQL](https://www.postgresql.org/)
-* [Git](https://git-scm.com/)
+A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
 
-# Integrantes
-
-|Matrícula|Nome|Github|
-|----------|---|------|
-|15/0129815|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-|15/0154003|João Robson|[@joaorobson](https://github.com/joaorobson)|
-|15/0015160|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-|10/0120181|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-|16/0147191|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-|15/0151331|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-|14/0016759|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
-|14/0016813|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-|14/0056149|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
-|14/0056688|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-|14/0056793|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
-|15/0047428|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-|14/0164006|Thiago Ribeiro Pereira|@thiagorpereira|
+[![Python](imagem/tecnologia/python.png)](https://www.python.org/)
+[![Django](imagem/tecnologia/django.png)](https://www.djangoproject.com/)
+[![PostgreSQL](imagem/tecnologia/postgresql.png)](https://www.postgresql.org/)
+[![Git](imagem/tecnologia/git.png)](https://git-scm.com/)
+[![React](imagem/tecnologia/react.png)](https://facebook.github.io/react/)
+[![Vagrant](imagem/tecnologia/vagrant.png)](https://www.vagrantup.com/)
+[![Django-Rest](imagem/tecnologia/djangorest.png)](http://www.django-rest-framework.org/)
+[![Cheff](imagem/tecnologia/chef.png)](https://www.chef.io/chef/)
 
 # Contribir
 
 Veja como contribuir:
+
+# Integrantes
+
+|Nome|Github|
+|---|------|
+|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+|João Robson|[@joaorobson](https://github.com/joaorobson)|
+|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
+|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
+|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+
