@@ -49,7 +49,7 @@ Histórico de Revisão
 | CA 03 | O sistema deve disponibilizar uma área de postagem de notícias e avisos |
 | CA 04 | O sistema deve disponibilizar uma área para gerenciamento das notícias |
 | CA 05 | O sistema deve disponibilizar áreas para que os usuários reportem erros e falhas encontrados nos jogos |
-| CA 06 | O sistema deve disponibilizar uma área para gerenciamento do porrifólio virtual de jogos |
+| CA 06 | O sistema deve disponibilizar uma área para gerenciamento do portifólio virtual de jogos |
 | CA 07 | O sistema deve disponibilizar estatísticas dos jogos |
 | CA 08 | O sistema deve garantir que os arquivos sejam verificados por um detector de ameaças, antes de serem baixados |
 | CA 09 | O sistema deve disponibilizar uma API |
