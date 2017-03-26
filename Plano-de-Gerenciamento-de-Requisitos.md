@@ -11,13 +11,14 @@
 
 ## Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#1---introdução)
-1. [Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#2---requisitos)
-1. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#3---atributo-dos-requisitos)
-1. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#4---rastreabilidade)
-1. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---técnicas-de-elicitação)
-1. [Gerenciamento de mudanças nos requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---gerenciamento-de-mudanças-nos-requisitos)
-1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#7---referências)
+1. [Introdução](#1---introdução)
+1. [Requisitos](#2---requisitos)
+1. [Atributo dos Requisitos](#3---atributo-dos-requisitos)
+1. [Rastreabilidade](#4---rastreabilidade)
+    1. [Matriz de rastreabilidade](#41---matriz-de-rastreabilidade)
+1. [Técnicas de Elicitação](#5---t%C3%A9cnicas-de-elicita%C3%A7%C3%A3o)
+1. [Gerenciamento de mudanças nos requisitos](#6---gerenciamento-de-mudan%C3%A7as-nos-requisitos)
+1. [Referências](#7---refer%C3%AAncias)
 
 ## 1 - Introdução
 

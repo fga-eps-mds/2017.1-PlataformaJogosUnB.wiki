@@ -15,12 +15,37 @@ Histórico de Revisão
 
 ## Sumário
 
-1. [Problema](#1-problema)
-2. [Necessidades](#2-necessidades)
-3. [Características](#3-características)
-4. [Requisitos do sistema](#4-requisitos-do-sistema)
-5. [Matriz de rastreabilidade](#5-matriz-de-rastreabilidade)
-6. [Caso de Uso]()
+1. [Problema](#1---problema)
+2. [Necessidades](#2---necessidades)
+3. [Características](#3---características)
+4. [Requisitos do sistema](#4---requisitos-do-sistema)
+5. [Matriz de rastreabilidade](#5---matriz-de-rastreabilidade)
+    1. [Problema X Necessidade](#51---problema-x-necessidade)
+    1. [Necessidade X Característica](#52---necessidade-x-característica)
+    1. [Característica x RF e RNF](#53---Característica-X-RF-e-RNF)
+
+|        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 |
+|--------|------|------|------|------|------|------|------|------|------|
+|**RF01**|   |   |   | X |   |   |   |   |   |
+|**RF02**| X |   |   |   |   |   |   |   |   |
+|**RF03**|   |   |   |   |   |   |   | X |   |
+|**RF04**|   |   |   |   |   |   |   | X |   |
+|**RF05**|   |   |   | X |   |   |   |   |   |
+|**RF06**|   |   |   | X |   |   |   |   |   |
+|**RF07**|   |   | X |   |   |   |   |   |   |
+|**RF08**|   |   |   |   | X |   |   |   |   |
+|**RF09**|   |   |   |   |   |   |   | X |   |
+|**RF10**|   |   |   |   |   |   |   | X |   |
+|**RF11**|   |   |   | X |   |   |   |   |   |
+|**RF12**|   | X |   |   |   |   |   |   |   |
+|**RF13**|   |   |   | X |   |   |   |   |   |
+|**RF14**|   |   |   |   |   |   |   |   | X |
+|**RF15**|   |   |   |   |   | X |   |   |   |
+|**RNF01**|   |   | X | X |   |   |   | X |   |
+|**RNF02**|   |   |   |   |   | X |   |   |   |
+|**RNF03**|   |   |   |   |   |   | X |   |   |
+|**RNF04**|   |   |   |   |   |   | X |   |   |
+
 
 ## 1 - Problema
 
@@ -102,7 +127,7 @@ Histórico de Revisão
 |**NE08**|   | X |
 
 
-### 5.2 Necessidade X Característica
+### 5.2 - Necessidade X Característica
 
 |        | NE01 | NE02 | NE 03 | NE04 | NE05 | NE06 | NE07 | NE08 |
 |--------|------|------|-------|------|------|------|------|------|
@@ -116,7 +141,7 @@ Histórico de Revisão
 |**CA08**|      |       |  X   |      |      |      |      |
 |**CA09**|      |       |      |      |      |      |  X   |
 
-### 5.3 Característica X RF e RNF
+### 5.3 - Característica X RF e RNF
 
 |        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 |
 |--------|------|------|------|------|------|------|------|------|------|

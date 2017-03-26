@@ -9,17 +9,17 @@
 |13/03/2017|1.3|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |14/03/2017|1.4|Melhoria em riscos de alto nível, cronograma de marcos, premissas e restrições | Marcelo Ferreira |
 ## Sumário
-1.  [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#1---introdu%C3%A7%C3%A3o)
-1.  [Descrição do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#2---descri%C3%A7%C3%A3o-do-projeto)
-1. [Propótico e justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#3---prop%C3%B3sito-e-justificativa-do-projeto)
-1. [Objetivo do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#4---objetivo-do-projeto)
-1. [Requisitos de alto nível](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#5---requisitos-de-alto-n%C3%ADvel)
-1. [Partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#6---lista-das-partes-interessadas)
-1. [Riscos de alto nível](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#7---riscos-de-alto-n%C3%ADvel)
-1. [Resumo do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#8---resumo-do-cronograma-de-marcos)
-1. [Resumo do orçamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#9---resumo-do-or%C3%A7amento)
-1. [Premissas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#10---premissas)
-1. [Restrições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Termo-de-Abertura-de-Projeto#11---restri%C3%A7%C3%B5es)
+1.  [Introdução](#1---introdu%C3%A7%C3%A3o)
+1.  [Descrição do projeto](#2---descri%C3%A7%C3%A3o-do-projeto)
+1. [Propótico e justificativa](#3---prop%C3%B3sito-e-justificativa-do-projeto)
+1. [Objetivo do projeto](#4---objetivo-do-projeto)
+1. [Requisitos de alto nível](#5---requisitos-de-alto-n%C3%ADvel)
+1. [Partes interessadas](#6---lista-das-partes-interessadas)
+1. [Riscos de alto nível](#7---riscos-de-alto-n%C3%ADvel)
+1. [Resumo do cronograma](#8---resumo-do-cronograma-de-marcos)
+1. [Resumo do orçamento](#9---resumo-do-or%C3%A7amento)
+1. [Premissas](#10---premissas)
+1. [Restrições](#11---restri%C3%A7%C3%B5es)
 
 
 ## 1 - Introdução

@@ -7,20 +7,20 @@
 |22/03/2017|1.0|Atualização dos links|Marcelo Ferreira|
 
 ## Sumário
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#1---introdu%C3%A7%C3%A3o)
-    1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#objetivo)
-    1. [Justificativa](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#justificativa)
-1. [Ciclo de vida do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#2---ciclo-de-vida-do-projeto)
-    1. [Primeira fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#primeira-fase)
-    1. [Segunda fase](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#segunda-fase)
-1. [Plano de gerenciamento de mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as)
-1. [Manutenção da Integridade das Linhas de Base](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#4---manuten%C3%A7%C3%A3o-da-integridade-das-linhas-de-base)
-1. [Linha de base do escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#5---linha-de-base-do-escopo)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+    1. [Objetivo](#objetivo)
+    1. [Justificativa](#justificativa)
+1. [Ciclo de vida do projeto](#2---ciclo-de-vida-do-projeto)
+    1. [Primeira fase](#primeira-fase)
+    1. [Segunda fase](#segunda-fase)
+1. [Plano de gerenciamento de mudanças](#3---plano-de-gerenciamento-de-mudan%C3%A7as)
+1. [Manutenção da Integridade das Linhas de Base](#4---manuten%C3%A7%C3%A3o-da-integridade-das-linhas-de-base)
+1. [Linha de base do escopo](#5---linha-de-base-do-escopo)
     1. [EAP](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
-1. [Linha de base do cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#6---linha-de-base-do-cronograma)
-1. [Linha de base de custos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#7---linha-de-base-de-custos)
-1. [Planos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#8---planos)
-1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#9--refer%C3%AAncias)
+1. [Linha de base do cronograma](#6---linha-de-base-do-cronograma)
+1. [Linha de base de custos](#7---linha-de-base-de-custos)
+1. [Planos](#8---planos)
+1. [Referências](#9--refer%C3%AAncias)
 
 
 

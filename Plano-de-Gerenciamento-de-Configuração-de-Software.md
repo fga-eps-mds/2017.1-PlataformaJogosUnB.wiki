@@ -8,24 +8,24 @@
 
 ## Sumário
 
-1. Introdução
-1. Item de configuração
-1. Ferramentas
-    1. Chef + Chake + Vagrant + Virtual Box
-    1. Travis CI
-    1. Git / GitHub
-1. Gerenciamento de repositórios de código
-    1. Política de Commits
-    1. Política de Branches
-        1. Utilização das Branches
-    1. Política de aprovação
-    1. Uso das issues
-1. Gerenciamento repositórios de documentação
-    1. Política de Commits
-    1. Política de Branches
-1. Versionamento do documento
-1. Monitoramento e controle
-1. Referências
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+1. [Item de configuração](#2---item-de-configura%C3%A7%C3%A3o)
+1. [Ferramentas](#3---ferramentas)
+    1. [Chef + Chake + Vagrant + Virtual Box](#31---chef--chake--vagrant--virtual-box)
+    1. [Travis CI](#32---travis-ci)
+    1. [Git / GitHub](#33---git--github)
+1. [Gerenciamento de repositórios de código](#4---gerenciamento-de-reposit%C3%B3rios-de-c%C3%B3digo)
+    1. [Política de Commits](#41---pol%C3%ADtica-de-commits)
+    1. [Política de Branches](#42---pol%C3%ADtica-de-branches)
+    1. [Utilização das Branches](#43---utiliza%C3%A7%C3%A3o-das-branches)
+    1. [Política de aprovação](#44---pol%C3%ADtica-de-aprova%C3%A7%C3%A3o)
+    1. [Uso das issues](#45---uso-das-issues)
+1. [Gerenciamento repositórios de documentação](#5---gerenciamento-reposit%C3%B3rios-de-documenta%C3%A7%C3%A3o)
+    1. [Política de Commits](#51---pol%C3%ADtica-de-commits)
+    1. [Política de Branches](#52---pol%C3%ADtica-de-branches)
+    1. [Versionamento do documento](#53---versionamento-do-documento)
+1. [Monitoramento e controle](#6---monitoramento-e-controle)
+1. [Referências](#7---refer%C3%AAncias)
 
 ## 1 - Introdução
 

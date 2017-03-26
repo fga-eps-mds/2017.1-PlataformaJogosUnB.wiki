@@ -9,16 +9,16 @@
 
 ## Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#1---introdu%C3%A7%C3%A3o)
-1. [Objetivos das séries de treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#2---objetivos-das-s%C3%A9ries-de-treinamentos)
-1. [Primeira série de treinamentos: Heroi-Mirim](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#3---primeira-s%C3%A9rie-de-treinamentos---treino-her%C3%B3i-mirim)
-1. [Segunda série de treinamentos: Heroi](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#4---segunda-s%C3%A9rie-de-treinamentos---treino-de-her%C3%B3i)
-1. [Estratégia do treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#5---estrat%C3%A9gia-do-treinamento)
-1. [Estrutura dos treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#6---estrutura-dos-treinamentos)
-1. [Treinamentos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#7---treinamentos)
-     1. [Treino Heroi-Mirim](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#71---treino-heroi-mirim)
-     1. [Treino Heroi](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#72---treino-de-heroi)
-1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento#8---refer%C3%AAncias)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+1. [Objetivos das séries de treinamentos](#2---objetivos-das-s%C3%A9ries-de-treinamentos)
+1. [Primeira série de treinamentos: Heroi-Mirim](#3---primeira-s%C3%A9rie-de-treinamentos---treino-her%C3%B3i-mirim)
+1. [Segunda série de treinamentos: Heroi](#4---segunda-s%C3%A9rie-de-treinamentos---treino-de-her%C3%B3i)
+1. [Estratégia do treinamento](#5---estrat%C3%A9gia-do-treinamento)
+1. [Estrutura dos treinamentos](#6---estrutura-dos-treinamentos)
+1. [Treinamentos](#7---treinamentos)
+     1. [Treino Heroi-Mirim](#71---treino-heroi-mirim)
+     1. [Treino Heroi](#72---treino-de-heroi)
+1. [Referências](#8---refer%C3%AAncias)
 
 ## 1 - Introdução
 
