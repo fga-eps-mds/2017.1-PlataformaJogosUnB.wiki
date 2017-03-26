@@ -16,7 +16,7 @@
 1. [Atributo dos Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#3---atributo-dos-requisitos)
 1. [Rastreabilidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#4---rastreabilidade)
 1. [Técnicas de Elicitação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---técnicas-de-elicitação)
-1. [Gerenciamento de mudanças nos requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos# 6---gerenciamento-de-mudanças-nos-requisitos)
+1. [Gerenciamento de mudanças nos requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#6---gerenciamento-de-mudanças-nos-requisitos)
 1. [Referências](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos#7---referências)
 
 ## 1 - Introdução
@@ -50,37 +50,26 @@ Além disso, cada cama de requisito possui atributos que são usados para descri
 
 Dentro do contexto do projeto, os Problemas são o nível mais alto de requisito. Os Problemas geralmente descrevem um contexto indesejado que levou à demanda de uma solução de software. Sua documentação deve conter os seguintes campos:
 
-* Identificador
+* **Identificador**: deve-se usar a sigla **PB** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
-Deve-se usar a sigla **PB** + **número** do requisito de acordo com a sequência crescente dos identificadores.
+    PB *n*
 
-> PB *n*
-
-* Nome
-
-Nome do requisito;
-
-* Descrição
-
-Descrição do requisito;
+* **Nome**: nome do requisito;
+* **Descrição**: descrição do problema;
+* **Partes afetadas**: 
+* **Impactos**: os impactos identificados no qual o problema causa se não for solucionado.
 
 ### 3.2 - Necessidades
 
 As Necessidades são requisitos potenciais, que visam com a sua completude sanar um determinado problema. Sua documentação deve conter os seguintes campos:
 
-* Identificador
-
-Deve-se usar a sigla **NE** + **número** do requisito de acordo com a sequência crescente dos identificadores.
+* **Identificador**: deve-se usar a sigla **NE** + **número** do requisito de acordo com a sequência crescente dos identificadores.
 
 > NE *n*
 
-* Nome
-
-Nome do requisito;
-
-* Descrição
-
-Descrição do requisito;
+* **Nome**: nome do requisito;
+* **Descrição**: informação resumo da necessidade;
+* **Contexto atual**: soluções atuais da necessidade;
 
 ### 3.3 - Características
 
@@ -157,11 +146,22 @@ A rastreabilidade serve para rastrear um elemento do projeto com outros elemento
 
 3. Característica
 
-4. requisito
+4. Requisito
 
 5. Caso de uso
 
-Dessa forma é possível montar uma matriz de rastreabilidade sabendo a quais níveis superiores cada UC pertence. Por exemplo, o primeiro caso de uso do projeto terá como o valor: 1.1.1.1.1
+Dessa forma é possível montar uma matriz de rastreabilidade sabendo a quais níveis superiores cada UC pertence. Um requisito pode ter relação hierarquica com mais de um requisito, ou seja, um caso de uso pode estar associado a mais de um requisito.
+
+Há também a possibilidade de um requisitor ter relação de dependência com outros requisitos, neste caso os requisitos mais prioritários devem ser implementados primeiro. 
+
+### 4.1 - Matriz de rastreabilidade
+
+Para a elaboração da matriz de rastreabilidade deve-se elaborar uma tabela no qual, a linha será o requisito no nível hierárquico mais baixo e nas colulas os de nível hierárquico mais alto.
+
+| |Problema 1|Problema 2|
+|--|-------|------------|
+|Necessidade 1| X | |
+|Necessidade 2|  | X |
 
 ## 5 - Técnicas de Elicitação
 

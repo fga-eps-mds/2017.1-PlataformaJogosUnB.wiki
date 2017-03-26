@@ -2,19 +2,31 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|23/03/2017|0.1|Criação da estrutura do documento|Marcelo Ferreira|
+|23/03/2017|1.0|Criação da estrutura do documento|Marcelo Ferreira|
 
-## Introdução
+## Sumário
 
-### Objetivo do Plano de Gerenciamento do Escopo
+1. Introdução
+    1. Objetivo do Plano de Gerenciamento do Escopo
+1. Gerenciamento de requisitos
+1. Processos de Escopo
+    1. Premissas e restrições
+1. Método de Gerenciamento de Escopo
+1. Criar a EAP
+1. Validar e Controlar o Escopo
+1. Referências
+
+## 1. Introdução
+
+### 1.1 Objetivo do Plano de Gerenciamento do Escopo
 
 Este documento descreve as definições relacionadas a identificação das necessidades e desejos das partes interessadas no projeto. Quais ferramentas serão utilizadas e o artefato que será gerado. Bem como será monitorado e controlado o escopo do projeto.
 
-## Gerenciamento de requisitos
+## 2. Gerenciamento de requisitos
 
 Os requisitos serão gerênciados de acordo com o definido no [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos). Nele estará definido as técnicas de coleta dos requisitos, os atributos dos requisitos, bem como a dependência entre eles.
 
-## Processos de Escopo
+## 3. Processos de Escopo
 
 Para determinar qual será o escopo do projeto, será determinado com base nos métodos de elicitação de requisitos. Em reunião com cliente, serão utilizadas as técnicas para identificar quais são os interesses do cliente com o projeto e qual é sua visão em relação ao problema.
 
@@ -22,7 +34,7 @@ Uma equipe técnica deverá avaliar a viabilidade das necessidades e objetivos a
 
 Com a execução desta análise, a equipe determinará qual será o escopo do projeto. O escopo do projeto é, de acordo com as necessidades e objetivos do cliente, conseguir executar o trabalho para entregar um produto (PMI, 2013).
 
-### Premissas e restrições
+### 3.1 Premissas e restrições
 
 Como parte da definição do escopo deste projeto, deverão ser negociadas as restrições que serão impostas ao projeto, assim como determinar as premissas para que o projeto ocorra.
 
@@ -30,13 +42,13 @@ Para este projeto, deve-se entender restrições definidos pelo SOTILLE (2013), 
 
 As premissas serão fatores que influenciam no desenvolvimento do projeto, mas que serão aceitas como verdade sem a necessidade de comprovação (SOTILLE, 2013).
 
-## Método de Gerenciamento de Escopo
+## 4. Método de Gerenciamento de Escopo
 
 A gerência de mudança no projeto, ocorrerá sempre que uma das partes interessadas perceber que o projeto não está de acordo com suas reais espectativas. Para que a mudança ocorra, deve-se seguir o preenchimento da tabela definida no [plano de mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as).
 
 Se for atendido ao pedido de mudança, deve-se primerio atualizar a [EAP](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), em segundo lugar deve-se atualizar o cronograma, a partir daí deve-se manter todos os documentos sincronizados com essas atualizações, isto inclui a árvore de requisitos, orçamentos, riscos e todos os outros documentos afetados pela mudança.
 
-## Criar a EAP
+## 5. Criar a EAP
 
 Para a criação da estrutura analítica do projeto, deve-se primeiro obter do cliente quais são os entregáveis do projeto que adicionem valor ao projeto do ponto de vista dele.
 
@@ -44,13 +56,14 @@ Com a lista destes entregáveis, eles serão separados em pacotes de trabalhos d
 
 Com a organização da EAP em pacotes de trabalhos, facilitará a alocação dos recursos financeiros, humanos e materiais para a produção do entregável.
 
-## Validar e Controlar o Escopo
+## 6. Validar e Controlar o Escopo
 
 O controle do escopo será feito a partir da EAP e a árvore de requisitos. Na EAP será controlado o escopo do projeto (PMI, 2013) e pela árvore de requisitos serão controlados os requisitos do produto de software.
 
 O escopo será validado pela equipe de gerenciamento do projeto juntamente com um representante dos clientes. Este deve estar de acordo com os requisitos de forma que ambos definam o mesmo produto. O escopo deve ser validado de forma a remover dupla interpretação, inconsistências ou informações implícitas que devem estar claras.
 
-## Referências
+## 7. Referências
+
 SOTILLE, Mauro. Dúvidas frequêntes sobre gerenciamento do escopo. PMTech: Capacitação em projetos. 2013. Acessado em: 23 de Março de 2017. Disponível em: http://www.pmtech.com.br/PMP/Duvidas_Escopo.pdf
 
 PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
