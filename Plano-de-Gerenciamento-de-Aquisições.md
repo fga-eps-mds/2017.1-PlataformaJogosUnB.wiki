@@ -59,3 +59,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta fase, haverá a verificação das aquisições, na qual será avaliado se os serviços e as entregas dos produtos foram cumpridos em relação ao que foi acordado. Caso seja a aquisição será encerrada. Caso contrário, será aplicado as medidas de contingências estabelecidas no contrato. 
 
 
+## 3. Referências
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
