@@ -6,9 +6,9 @@
 
 ## Sumário
 
-1. [Introdução](#1-introdu%C3%A7%C3%A3o)
-    1. [Objetivo do Plano de Gerenciamento do Escopo](#11-objetivo-do-plano-de-gerenciamento-do-escopo)
+1. [Introdução](#1-Introdu%C3%A7%C3%A3o)
 1. [Gerenciamento de requisitos](#2-gerenciamento-de-requisitos)
+    1. [Objetivo do Plano de Gerenciamento do Escopo](#11-objetivo-do-plano-de-gerenciamento-do-escopo)
 1. [Processos de Escopo](#3-processos-de-escopo)
     1. [Premissas e restrições](#31-premissas-e-restri%C3%A7%C3%B5es)
 
@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem o objetivo de estabelecer o planejamento de como será executado o processo de aquisição de produtos ou serviços para o projeto da Plataforma de jogos da UnB. Neste, será descrito, as fases da aquisição de um produto ou serviço, os critérios que serão utilizados para a aquisição dos mesmos. 
 
 ## 2 - Processo de aquisição
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de aquisição será divido em três etapas assim como estabelecido no PMBOK(link). Sendo esses:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de aquisição será divido em três etapas assim como estabelecido no PMBOK® Guide - Fifth Edition. Sendo esses:
 
 ### 2.1 - Condução das aquisições
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A condução das aquisições, se divide em quatro atividades, sendo essas:
@@ -24,8 +24,8 @@
 #### 2.1.1 - Solicitação da aquisição
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta é a primeira atividade do processo de condução das aquisições. Nessa, qualquer membro da equipe do projeto, que identifique uma ou mais necessidades de aquisição de algum serviço ou produto que seja referente ao desenvolvimento ou manutenção do projeto. Deverá abrir uma solicitação de aquisição obedecendo a estrutura abaixo:
 
-|      |                 |       |            |            |                |             |
-|:----:|:---------------:|:-----:|:----------:|:----------:|:--------------:|:-----------:|
+|      |                 |       |            |            |
+|:----:|:---------------:|:-----:|:----------:|:----------:|
 | **Dado** | Nome do produto ou serviço | Descrição do produto ou serviço | Motivo da aquisição do produto ou serviço | Indicação de fornecedores |
 | **Campo obrigatório ou Facultativo** | Obrigatório | Obrigatório | Obrigatório | Facultativo | 
 
