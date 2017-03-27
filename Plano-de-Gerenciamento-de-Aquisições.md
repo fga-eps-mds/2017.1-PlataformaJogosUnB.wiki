@@ -6,9 +6,9 @@
 
 ## Sumário
 
-1. [Introdução](#1-Introdu%C3%A7%C3%A3o)
-1. [Gerenciamento de requisitos](#2-gerenciamento-de-requisitos)
-    1. [Objetivo do Plano de Gerenciamento do Escopo](#11-objetivo-do-plano-de-gerenciamento-do-escopo)
+1. [Introdução](#1-introdu%C3%A7%C3%A3o)
+1. [Processo de aquisição](#2-processo-de-aquisi%C3%A7%C3%A3o)
+    1. [Condução das aquisições](#21-condu%C3%A7%C3%A3o-das-aquisi%C3%A7%C3%A3es)
 1. [Processos de Escopo](#3-processos-de-escopo)
     1. [Premissas e restrições](#31-premissas-e-restri%C3%A7%C3%B5es)
 
