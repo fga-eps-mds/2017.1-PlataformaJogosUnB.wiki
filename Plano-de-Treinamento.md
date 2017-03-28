@@ -101,7 +101,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Na parte prática**|Execução de um script simples e explicativo com classes e métodos no contexto do projeto|
 |**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento deverão elaborar um novo conjunto de classes do contexto do projeto, de forma que os conceitos abordados sejam utilizados|
 |**Tempo estimado**|01h00m|
-|**Tempo realizado**|00h00m|
+|**Tempo realizado**|02h00m|
 |**Responsável pelo treinamento**|Marcelo Ferreira|
 
 **Tema**: Vim - Introdução ao uso da ferramenta
@@ -162,16 +162,16 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 
 | | |
 |-------|--|
-|**Será feito no dia**|26/03/2017|
+|**Será feito no dia**|25/03/2017|
 |**A necessidade desse treinamento é**|Preparar os membros do grupo, para que sejam capazes de utilizar corretamente o django-rest para desenvolvimento de um backend fundamentado como uma API.|
 |**Na parte teórica**|Foi utilizada a documentação das páginas definidas para treinamento|
 |**Na parte prática**|Na documentação de treinamento a ser lida estão definidas atividades simples a serem realizadas pelos membros a fim de exercitar a utilização do django-rest.|
 |**Para testar se o treinamento obteve o sucesso**|O membro conseguir utilizar corretamente os recursos de serialização de dados e gerenciamento de URLS do django-rest|
-|**Tempo estimado**|5 dias|
-|**Tempo realizado**| |
+|**Tempo estimado**|01h00m|
+|**Tempo realizado**|1h30m|
 |**Responsável pelo treinamento**|Membros de MDS|
 
-**Tema**: Javascript
+**Tema**: React
 
 | | |
 |-------|--|
