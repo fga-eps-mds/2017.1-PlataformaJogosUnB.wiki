@@ -54,10 +54,11 @@ Estará disponível como uma aplicação web no qual os alunos e envolvidos nas 
 ### Clientes
 Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília.
 
-Edson
-Mateus Farias
-Fábio Mendes
-
+|Nome|Descrição|
+|----|---------|
+|Edson Júnior|Professor da Faculdade Gama|
+|Mateus Farias|Professor da Faculdade Gama|
+|Fábio Mendes|Professor da Faculdade Gama|
 
 ### Desenvolvimento e projeto do software
 Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são as de projetar, arquitetar tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar todo o que for necessário para a entrega do produto final.
@@ -70,6 +71,8 @@ Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disc
 |10/0120181|Rafael Bragança|rafaelbrg|
 |16/0147191|Victor Leite|victorsfleite|
 |15/0151331|Vinicius Ferreira Bernardo de Lima|ViniciusBernardo|
+|15/0047428|Varley Santana Silva|varleysilva|
+|14/0164006|Thiago Ribeiro Pereira|thiagorpereira|
 
 ### Gerência de projeto
 Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Gestão de Portfólios e Projetos de Software. Possuem a responsabilidade planejar a execução o projeto, assim como garantir a qualidade do produto. Também devem auxiliar na construção, documentação, tomada de decisões referentes ao software e suas características.
@@ -96,6 +99,13 @@ Parte que avaliará a entrega final do produto, o planejamento e sua execução,
 |Disciplina|Nome|
 |----------|----|
 |Gestão de portfólios e projetos de software e Método de desenvolvimento de software|Carla Rocha|
+
+### Alunos externos
+
+Trata-se de alunos que desejam contribuir para o projeto de alguma forma, logo possuem interesse em ajudar na codificação de alguma funcionalidade ou requisito específico.
+
+|Nome|Descrição da contribuição|
+|Parley Martins|Estudante da Faculdade do Gama - UnB e irá contribuir com funcionalidades relacionadas ao empacotamento automatizado dos jogos|
 
 ## 7 - Riscos de alto nível
 Os principais riscos identificados para o planejamento deste projeto foram.
