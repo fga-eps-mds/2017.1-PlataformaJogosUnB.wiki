@@ -49,13 +49,14 @@ Para analisar o custo de mão de obra gasta no projeto, será definido o valor d
 
 ### 1.2 Saídas
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
-#### Unidades de medidas e nível de precisão
+#### Unidades de medidas
 
 | Recurso | Unidade de Medida | Cálculo |
 |:---:|:---:|:---:|
 | Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) |
 | Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | 
 
+#### Nível de precisão
 Para horas de trabalhos já trabalhadas, a precisão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta precisão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
 
  
