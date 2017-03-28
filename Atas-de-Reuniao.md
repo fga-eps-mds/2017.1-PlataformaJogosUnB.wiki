@@ -10,24 +10,25 @@ Trata das reuniões estabelecidas no [plano de comunicações](https://github.co
 
 * [Reunião 1 18/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao1)
 * [Reunião 2 22/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao2)
+* [Reunião 3 25/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/equipe_reuniao3)
 
 #### Quadro de presença
 
-|Nome|18/03/2017|22/03/2017|
-|-----|----------|---------|
-|GPP-Arthur Temporim|:white_check_mark:|:x:|
-|GPP-Artur Bersan|:white_check_mark:|:x:|
-|GPP-Eduardo Nunes|:white_check_mark:|:x:|
-|GPP-Marcelo Ferreira|:white_check_mark:|:white_check_mark:|
-|GPP-Matheus Miranda|:white_check_mark:|:x:|
-|MDS-João Robson|:white_check_mark:|:white_check_mark:|
-|MDS-Letícia de Souza|:white_check_mark:|:white_check_mark:|
-|MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|
-|MDS-Thiago Pereira|:white_check_mark:|:white_check_mark:|
-|MDS-Varley|:white_check_mark:|:white_check_mark:|
-|MDS-Victor Leite|:white_check_mark:|:white_check_mark:|
-|MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|
-|MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|
+|Nome|18/03/2017|22/03/2017|25/03/2017|
+|-----|----------|---------|----------|
+|GPP-Arthur Temporim|:white_check_mark:|:x:|:white_check_mark:|
+|GPP-Artur Bersan|:white_check_mark:|:x:|:white_check_mark:|
+|GPP-Eduardo Nunes|:white_check_mark:|:x:|:x:|
+|GPP-Marcelo Ferreira|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|GPP-Matheus Miranda|:white_check_mark:|:x:|:white_check_mark:|
+|MDS-João Robson|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Letícia de Souza|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Thiago Pereira|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Varley|:white_check_mark:|:white_check_mark:|:x:|
+|MDS-Victor Leite|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 
 
 ## Com cliente
@@ -38,20 +39,21 @@ Reuniões necessárias com clientes de acordo com o [plano de comunicações](ht
 
 * [Reunião 1 15/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao1)
 * [Reunião 2 16/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao2)
+* [Reunião 3 24/04/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao3)
 
 #### Quadro de presença
-|Nome|15/03/2017|16/03/2017|
-|-----|----------|----------|
-|GPP-Arthur Temporim|:white_check_mark:|:white_check_mark:|
-|GPP-Artur Bersan|:white_check_mark:|:white_check_mark:|
-|GPP-Eduardo Nunes|:white_check_mark:|:white_check_mark:|
-|GPP-Marcelo Ferreira|:white_check_mark:|:white_check_mark:|
-|GPP-Matheus Miranda|:x:|:white_check_mark:|
-|MDS-João Robson|:x:|:white_check_mark:|
-|MDS-Letícia de Souza|:x:|:white_check_mark:|
-|MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|
-|MDS-Thiago Pereira|:x:|:white_check_mark:|
-|MDS-Varley|:x:|:x:|
-|MDS-Victor Leite|:x:|:x:|
-|MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|
-|MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|
+|Nome|15/03/2017|16/03/2017|24/03/2017|
+|-----|----------|----------|---------|
+|GPP-Arthur Temporim|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|GPP-Artur Bersan|:white_check_mark:|:white_check_mark:|:x:|
+|GPP-Eduardo Nunes|:white_check_mark:|:white_check_mark:|:x:|
+|GPP-Marcelo Ferreira|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|GPP-Matheus Miranda|:x:|:white_check_mark:|:x:|
+|MDS-João Robson|:x:|:white_check_mark:|:x:|
+|MDS-Letícia de Souza|:x:|:white_check_mark:|:x:|
+|MDS-Rafael Bragança|:white_check_mark:|:white_check_mark:|:x:|
+|MDS-Thiago Pereira|:x:|:white_check_mark:|:x:|
+|MDS-Varley|:x:|:x:|:x:|
+|MDS-Victor Leite|:x:|:x:|:x:|
+|MDS-Vinicius de Lima|:white_check_mark:|:white_check_mark:|:x:|
+|MDS-Ícaro Aragão|:white_check_mark:|:white_check_mark:|:x:|
