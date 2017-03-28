@@ -25,8 +25,11 @@ Essa seção irá tratar de todos os fatores relacionados a qualidade técnica d
 
 ##### 1.1.3.1 Recursos humanos
 Levando em consideração o Relatório de Gestão do ano de 2015 da UnB, onde é indicado que o custo anual para cada aluno é de R$ 11.029,00, que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos, consideraremos o seguinte cálculo para a determinar o preço/hora de cada aluno:
+
 `((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)`
+
 Tendo como resultado:
+
 `((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
 
 ##### 1.1.3.2 Equipe de desenvolvimento
@@ -45,12 +48,14 @@ Essa seção irá definir os gastos gerais do projeto, tais como gasto com rede 
 Para analisar o custo de mão de obra gasta no projeto, será definido o valor da hora de trabalho de cada membro envolvido da equipe de desenvolvimento e gestão no projeto e analisado as horas trabalhadas por esses membros.
 
 ### 1.2 Saídas
-Essa secção irá definir como as entradas irão ser analisadas para ser definido o custo final do projeto.
+Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
 #### Unidades de medidas e nível de precisão
 
-| Recurso | Unidade de Medida | Cálculo | Precisão |
+| Recurso | Unidade de Medida | Cálculo |
 |:---:|:---:|:---:|:---:|
-| Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Preço do tempo de trabalho em reais e tempo de trabalho em horas |
-| Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Tempo de trabalho em horas e preço do tempo de trabalho em reais |
+| Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) |
+| Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | 
+
+Para horas de trabalhos já trabalhadas, a precisão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta precisão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
 
  
