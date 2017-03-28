@@ -10,10 +10,11 @@
 [1. Introdução](#1-introdução)  
 [2. Gerência dos Riscos](#2-gerência-dos-riscos)  
 [3. Identificação dos Riscos](#3-identificação-dos-riscos)  
-[4. Análise qualitativa dos Riscos](#4-analise-qualitativa-dos-riscos)  
-[5. Análise quantitativa dos Riscos](#5-analise-quantitativa-dos-riscos)  
+[4. Análise qualitativa dos Riscos](#4-análise-qualitativa-dos-riscos)  
+[5. Análise quantitativa dos Riscos](#5-análise-quantitativa-dos-riscos)  
 [6. Planejamento de Resposta dos Riscos](#6-planejamento-de-resposta-dos-riscos)  
-[7. Controle dos Riscos](#7-controle-dos-riscos)  
+[7. Controle dos Riscos](#7-controle-dos-riscos)
+
 ----------
 
 ### 1. Introdução
