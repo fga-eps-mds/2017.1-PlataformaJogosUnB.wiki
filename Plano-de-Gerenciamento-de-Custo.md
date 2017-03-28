@@ -51,12 +51,12 @@ Para analisar o custo de mão de obra gasta no projeto, será definido o valor d
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
 #### Unidades de medidas
 
-| Recurso | Unidade de Medida | Cálculo |
-|:---:|:---:|:---:|
-| Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) |
-| Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | 
+| Recurso | Unidade de Medida | Cálculo | Precisão
+|:---:|:---:|:---:|:---:|
+| Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos|
+| Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos |
 
-#### Nível de precisão
-Para horas de trabalhos já trabalhadas, a precisão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta precisão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
+#### Nível de exatidão
+Para horas de trabalhos já trabalhadas, a exatidão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta exatidão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
 
  
