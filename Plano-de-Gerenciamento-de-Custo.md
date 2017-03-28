@@ -52,7 +52,7 @@ Essa secção irá definir como as entradas serão analisadas para ser definido 
 #### Unidades de medidas e nível de precisão
 
 | Recurso | Unidade de Medida | Cálculo |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|
 | Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) |
 | Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | 
 
