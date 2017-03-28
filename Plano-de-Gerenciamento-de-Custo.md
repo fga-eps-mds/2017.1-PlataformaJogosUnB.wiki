@@ -11,11 +11,10 @@
 ## 1. Gerenciamento de custos
 
 ### 1.1 Entradas
-Essa seção irá definir todas as entradas que serão analisadas para definir os custos do projeto.
+Essa seção irá definir como todas as entradas serão analisadas para definir os custos do projeto.
 
 #### 1.1.1 Linha de base do escopo
-Com base no escopo do projeto definido pela [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos) e nos detalhes da EAP será estimado os custos gerais do projeto. Os requisitos analisados serão:
-
+Com base nos dados do projeto definido pelo [requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Requisitos) e nos detalhes da EAP será estimado o escopo geral do projeto. Para a analise do custo desse escopo para o projeto, será utilizado a técnica `Opinião especializada` que irá tomar como base projetos anteriores descritos na disciplina para ter a projeção da quantidade de horas gastas para as funcionalidades em geral.
 
 #### 1.1.2 Linha de base do cronograma
 Essa seção será pra definir quando cada custo irá ocorrer no projeto.
@@ -23,12 +22,22 @@ Essa seção será pra definir quando cada custo irá ocorrer no projeto.
 #### 1.1.3 Fatores ambientais do projeto e da equipe
 Essa seção irá tratar de todos os fatores relacionados a qualidade técnica dos envolvidos e recursos humanos do projeto.
 
+##### 1.1.3.1 Equipe de desenvolvimento
+Será analisado o tempo de treinamento com a tecnologia python com o framework django, e as demais tecnologias que são necessárias para o desenvolver do projeto como todo.
+
+##### 1.1.3.2 Equipe de gerenciamento
+Apesar da equipe ser mais experiente em relação a equipe de desenvolvimento, também será analisado o tempo gasto com estudo da tecnologia, com a preparação de treinamentos e estudo com tecnologias para gerenciamento de software.
+
+##### 1.1.3.1 Cliente
+Pelo cliente ser bastante técnico, o levantamento de requisitos será realizado com o tempo reduzido. 
 
 #### 1.1.4 Informações gerais
-Essa seção irá definir as demais entradas que serão custosas no projeto.
+Essa seção irá definir os gastos gerais do projeto, tais como gasto com rede de internet, hospedagem do projeto em um servidor e etc. 
 
 #### 1.1.5 Definição de processos organizacionais 
-Essa seção irá tratar da definições de todos os processos realizados para declaração de custo dos projetos (relatório de horas, análises obrigatórias de gastos e despesas, informações sobre históricas e bases de conhecimento de lições aprendidas e etc.).
+Para analisar o custo de mão de obra gasta no projeto, será definido o valor da hora de trabalho de cada membro envolvido da equipe de desenvolvimento e gestão no projeto e analisado as horas trabalhadas por esses membros.
 
-### 1.2 Técnicas e ferramentas
-### 1.3 Saídas
+### 1.2 Saídas
+Essa secção irá definir como as entradas irão ser analisadas para ser definido o custo final do projeto.
+#### Unidades de medidas e nível de precisão e exatidão
+ 
