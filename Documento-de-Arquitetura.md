@@ -26,8 +26,7 @@
 [4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
 [5. Visão Lógica](#5-visão-lógica)  
 [6. Visão-de-implementação](#6-visão-de-implementação)  
-[7. Tamanho e Desempenho](#7-tamanho-e-desempenho)
-
+[7. Tamanho e Desempenho](#7-tamanho-e-desempenho)  
 [8. Qualidade](#8-qualidade)
 
 ----------
