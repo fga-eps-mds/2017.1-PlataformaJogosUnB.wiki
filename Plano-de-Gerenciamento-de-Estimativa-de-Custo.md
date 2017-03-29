@@ -16,8 +16,8 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 | Recurso | Descrição  | Valor unitário | Valor Total(13 integrantes) | Unidade de medida  | Referência |
 |---------|------------|----------------|-----------------------------|--------------------|------------|
-| Computador pessoal | Computador pessoal com as especificações consideradas suficientes para o andamento do projeto levando em consideração um VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
-| Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas (levando em consideração que a equipe pega dois ônibus). | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
+| Computador pessoal | Computador pessoal VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
+| Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas. | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
 
 ### 2. Treinamentos
 
