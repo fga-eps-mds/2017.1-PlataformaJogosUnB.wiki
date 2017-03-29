@@ -148,7 +148,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 | UC07: Comentar jogo| Comentar jogo, por parte do usuario, que esteja na base de dados do sistema.|
 | UC08: Autenticar com rede externa| Autentica o perfil do usuario com a rede externa correspondente. |
 | UC09: Baixar jogo| Baixa jogo, por parte do usuário, que esteja na base de dados do sistema. |
-| UC10: Buscar jogo| Pesquisa por um jogo, por parte do usuário, que esteja na base de dados do sistema. | 
+| UC10: Buscar jogo| Pesquisa por um jogo, por parte do usuário, que esteja na base de dados do sistema. |
 
 ### 5. Visão Lógica
 
@@ -156,7 +156,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 #### 5.1 Visão Geral
 
-<center>![Visão Geral da Lógica](imagem/imagem-visaogeral5.png)</center>
+![Visão Geral da Lógica](imagem/imagem-visaogeral5.png)
 <center><strong>Imagem 3 - </strong> Diagrama da lógica de visão </center>
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
