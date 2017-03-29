@@ -4,13 +4,13 @@
 |:----:|:------:|:---------:|:-------:|
 | 18/03/2017 | 1.0 | Primeira versão do documento | Varley Silva |
 | 19/03/2017 | 1.2 | Revisão e correções até o tópico 3.5 | Ícaro Pires, Victor Leite |
-| 20/03/2017 | 1.3 | Recursos do Produto | Rafael Bragança | 
+| 20/03/2017 | 1.3 | Recursos do Produto | Rafael Bragança |
 | 20/03/2017 | 1.4 | Alternativas e Concorrência | Rafael Bragança, Victor Leite |
 | 21/03/2017 | 1.5 | 3.3, 3.4.1, 3.4.2, 3.5.2 e 3.5.3 | Vinicius Lima, Rafael Bragrança, Victor Leite |  
 | 21/03/2017 | 1.6 | Restrições e Faixas de Qualidade | Rafael Bragança, Vinicius Lima, João Robson, Letícia de Souza, Victor Leite |
 | 21/03/2017 | 1.7 | 3.6 Principais Necessidades | Vinicius Lima, Rafael Bragança |
 | 21/03/2017 | 1.8 | Adição das referências bibliográficas e requisito de desempenho | Varley Silva |
-| 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira | 
+| 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira |
 | 23/03/2017 | 2.0 | Revisão Final do Documento | Victor Leite, Ícaro Pires |
 
 ----------
@@ -55,7 +55,7 @@ http://store.steampowered.com/about/ . 21 de Março de 2017 às 19:42.
 IBM.com. _Vision Document_. Disponível em:
 http://www.ibm.com/support/knowledgecenter/SSYMRC_4.0.5/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html. 21 de Março de 2017 às 19:49.
 
-FUNPAR.UFPR.br. _Visão_. Disponível em: 
+FUNPAR.UFPR.br. _Visão_. Disponível em:
 http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision.htm. 21 de Março de 2017 às 19:51.
 
 ORIGIN.com. _Store_. Disponível em:
@@ -65,9 +65,9 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 
 <p align="justify">Este documento explica as características e objetivos do software que será construído, deixando registradas informações acerca do que se espera do produto final em vários aspectos.
 
-- Introduz o posicionamento do software frente ao problema, usuários e mercado; 
-- Descreve mais detalhadamente a participação dos envolvidos, considerando seus perfis e necessidades; 
-- E, por fim, dá uma visão geral do produto em si, englobando seus recursos, restrições e faixas de qualidade. 
+- Introduz o posicionamento do software frente ao problema, usuários e mercado;
+- Descreve mais detalhadamente a participação dos envolvidos, considerando seus perfis e necessidades;
+- E, por fim, dá uma visão geral do produto em si, englobando seus recursos, restrições e faixas de qualidade.
 
 ### 2. Posicionamento
 
@@ -129,7 +129,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 
 #### 3.1 Resumo dos Envolvidos
 
-|Nome| Descrição | Responsabilidade| 
+|Nome| Descrição | Responsabilidade|
 |----|-----------|-----------------|
 |Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.|Desenvolver, implementar e implantar o software descrito neste documento|
 |Equipe de Gestão do Projeto| Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.| Gerenciar o desenvolvimento do software, identificando possíveis problemas e apontando caminhos e soluções.|
@@ -155,35 +155,35 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 <table>
 <tr>
  <th>Representantes</th> 	
-	<td>Arthur Temporim<br> Artur Bersan<br> Eduardo Nunes<br> Marcelo Ferreira<br>Matheus Miranda<br></td> 
+	<td>Arthur Temporim<br> Artur Bersan<br> Eduardo Nunes<br> Marcelo Ferreira<br>Matheus Miranda<br></td>
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Gerentes de Projeto </td> 
+	<td>Gerentes de Projeto </td>
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólio e Projetos de Software</td> 
+	<td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólio e Projetos de Software</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Realizar o planejamento, monitorar e controlar o projeto,  resolver conflitos e auxiliar a equipe de desenvolvimento.<br></td> 
+	<td> Realizar o planejamento, monitorar e controlar o projeto,  resolver conflitos e auxiliar a equipe de desenvolvimento.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Manter a equipe com foco nas atividades a serem desenvolvidas, garantindo o cumprimento do planejamento e das metodologias de software escolhidas a fim de entregar um produto final que atenda as necessidades do cliente e que possua padrões altos de qualidade de software.<br></td> 
+	<td>Manter a equipe com foco nas atividades a serem desenvolvidas, garantindo o cumprimento do planejamento e das metodologias de software escolhidas a fim de entregar um produto final que atenda as necessidades do cliente e que possua padrões altos de qualidade de software.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td> 
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>O desafio em gerenciar um projeto com clientes para que obtenha sucesso na aplicação.<br></td> 
+	<td>O desafio em gerenciar um projeto com clientes para que obtenha sucesso na aplicação.<br></td>
 </tr>
 </table>
 
-##### 3.4.2 Equipe de Desenvolvimento 
+##### 3.4.2 Equipe de Desenvolvimento
 
 <table>
 <tr>
@@ -192,31 +192,31 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Desenvolvedores</td> 
+	<td>Desenvolvedores</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Estudantes da Universidade de Brasília, do campus do Gama matrículas na disciplina de MDS (Métodos de Desenvolvimento de Software).</td> 
+	<td>Estudantes da Universidade de Brasília, do campus do Gama matrículas na disciplina de MDS (Métodos de Desenvolvimento de Software).</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Desenvolver, implementar, testar e implantar a aplicação.<br></td> 
+	<td> Desenvolver, implementar, testar e implantar a aplicação.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Realização de todo o projeto, atendendo as exigências do cliente no prazo estipulado.<br></td> 
+	<td>Realização de todo o projeto, atendendo as exigências do cliente no prazo estipulado.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td> 
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>O desafio de lidar com novas tecnologias para a construção de uma plataforma web, incluindo também as utilizadas para auxiliar na gestão do projeto. Além do desafio de cumprimento dos prazos estabelecidos e padrões de qualidade de código.<br></td> 
+	<td>O desafio de lidar com novas tecnologias para a construção de uma plataforma web, incluindo também as utilizadas para auxiliar na gestão do projeto. Além do desafio de cumprimento dos prazos estabelecidos e padrões de qualidade de código.<br></td>
 </tr>
 </table>
 
-##### 3.4.3 Gerenciadores da Plataforma de Jogos da UnB 
+##### 3.4.3 Gerenciadores da Plataforma de Jogos da UnB
 
 <table>
 <tr>
@@ -225,32 +225,32 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Professores que trabalham orientando os alunos nas matérias relacionadas a jogos.</td> 
+	<td>Professores que trabalham orientando os alunos nas matérias relacionadas a jogos.</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Clientes especialistas em programação e mais especificamente em programação para games.</td> 
+	<td>Clientes especialistas em programação e mais especificamente em programação para games.</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Designar os principais requisitos e as informações para elaboração do software<br></td> 
+	<td> Designar os principais requisitos e as informações para elaboração do software<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Ao final do processo, ter disponível uma plataforma que possa ser utilizada para hospedar jogos dos alunos e a partir deles, obter estatísticas e disponíveis para download.<br></td> 
+	<td>Ao final do processo, ter disponível uma plataforma que possa ser utilizada para hospedar jogos dos alunos e a partir deles, obter estatísticas e disponíveis para download.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td> 
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Expectativa de que todas as equipes envolvidas no projeto consigam realizar suas partes<br></td> 
+	<td>Expectativa de que todas as equipes envolvidas no projeto consigam realizar suas partes<br></td>
 </tr>
 </table>
 
-#### 3.5 Perfis dos Usuários 
-##### 3.5.1 Desenvolvedores de jogos da UnB 
+#### 3.5 Perfis dos Usuários
+##### 3.5.1 Desenvolvedores de jogos da UnB
 
 <table>
 <tr>
@@ -259,31 +259,31 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Pessoas que desenvolvem jogos na UnB</td> 
+	<td>Pessoas que desenvolvem jogos na UnB</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos</td> 
+	<td>Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Desenvolver jogos, disponibilizar informações dos jogos para serem adicionados e divulgados na plataforma.<br></td> 
+	<td> Desenvolver jogos, disponibilizar informações dos jogos para serem adicionados e divulgados na plataforma.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Ter seus jogos disponibilizados na plataforma<br></td> 
+	<td>Ter seus jogos disponibilizados na plataforma<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td> 
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Falta de um destino final adequado aos jogos produzidos e consequentemente ausência de uma devida divulgação  e distribuição.<br></td> 
+	<td>Falta de um destino final adequado aos jogos produzidos e consequentemente ausência de uma devida divulgação  e distribuição.<br></td>
 </tr>
 </table>
 
-##### 3.5.2 Comunidade Acadêmica 
+##### 3.5.2 Comunidade Acadêmica
 <table>
 <tr>
  <th>Representantes</th> 	
@@ -291,31 +291,31 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Visitantes da plataforma interessados na coleta de informações e dados para fins acadêmicos; professores do curso de Música que orientam alunos no desenvolvimento de trilhas sonoras disponibilizadas na plataforma; professores do curso de Desenho Industrial que orientam alunos no desenvolvimento da arte exibida nos jogos. </td> 
+	<td>Visitantes da plataforma interessados na coleta de informações e dados para fins acadêmicos; professores do curso de Música que orientam alunos no desenvolvimento de trilhas sonoras disponibilizadas na plataforma; professores do curso de Desenho Industrial que orientam alunos no desenvolvimento da arte exibida nos jogos. </td>
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Usuários que desejam utilizar os dados gerados para a produção de artigos ou pesquisas científicas.</td> 
+	<td>Usuários que desejam utilizar os dados gerados para a produção de artigos ou pesquisas científicas.</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Obter os dados estatísticos do software.<br></td> 
+	<td> Obter os dados estatísticos do software.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Obtenção dos dados de forma clara e coesa para análise futura.<br></td> 
+	<td>Obtenção dos dados de forma clara e coesa para análise futura.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Baixo<br></td> 
+	<td>Baixo<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Ausência de uma coleta de dados organizada e de fácil acesso para análise estatística.<br></td> 
+	<td>Ausência de uma coleta de dados organizada e de fácil acesso para análise estatística.<br></td>
 </tr>
 </table>
 
-##### 3.5.3 Usuários Visitantes da Plataforma 
+##### 3.5.3 Usuários Visitantes da Plataforma
 
 <table>
 <tr>
@@ -324,29 +324,29 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Visitantes da plataforma interessados em jogos</td> 
+	<td>Visitantes da plataforma interessados em jogos</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
 	<td>
 Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos da comunidade acadêmica da UnB.
-</td> 
+</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Fazer o download de jogos, feedback dos jogos.<br></td> 
+	<td> Fazer o download de jogos, feedback dos jogos.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Realizar o download e instalação do jogo no seu computador pessoal de maneira rápida e eficaz.<br></td> 
+	<td>Realizar o download e instalação do jogo no seu computador pessoal de maneira rápida e eficaz.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td> 
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Baixa diversidade de jogos disponíveis para download.<br></td> 
+	<td>Baixa diversidade de jogos disponíveis para download.<br></td>
 </tr>
 </table>
 
@@ -359,32 +359,32 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </tr>
 <tr>
  <th>Descrição</th> 	
-	<td>Pessoas com conhecimento na área de programação que queiram contribuir com a melhoria de jogos da plataforma</td> 
+	<td>Pessoas com conhecimento na área de programação que queiram contribuir com a melhoria de jogos da plataforma</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
 	<td> Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos
-</td> 
+</td>
 </tr>
 <tr>
  <th>Respondabilidades</th> 	
-	<td> Reportar falhas (“bugs”) encontradas nos jogos cadastrados na plataforma e realizar requisição para upload da versão melhorada.<br></td> 
+	<td> Reportar falhas (“bugs”) encontradas nos jogos cadastrados na plataforma e realizar requisição para upload da versão melhorada.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Correção de falhas (“bugs”) de um jogo ser aceita pelo administrador<br></td> 
+	<td>Correção de falhas (“bugs”) de um jogo ser aceita pelo administrador<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Baixo<br></td> 
+	<td>Baixo<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Possível dificuldade de compreensão do código escrito<br></td> 
+	<td>Possível dificuldade de compreensão do código escrito<br></td>
 </tr>
 </table>
 
-#### 3.6 Usuários Desenvolvedores 
+#### 3.6 Usuários Desenvolvedores
 
 |Necessidade |Solução atual| Solução proposta|
 |------------|-------------|-----------------|
@@ -420,9 +420,9 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ![Steam](imagem/steam_page.png)
 
-<p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador. 
+<p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador.
 
-<p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário. 
+<p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário.
 
 <p align="justify"><b>A Plataforma de Jogos UnB</b> será "limpa", visualmente, e direta, proporcionando ao usuário uma interação fácil e completa. Outra diferença do sistema é a proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
 
@@ -446,7 +446,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 <p align="justify">O sistema oferece as seguintes funcionalidades ao usuário:
 
 - **Download do jogo**: Essa funcionalidade permite ao usuário realizar o download do jogo desejado.
-- **Comentar jogo**: Essa funcionalidade permite ao usuário comentar na página de um jogo específico, desde que o mesmo faça login em uma conta do Facebook. 
+- **Comentar jogo**: Essa funcionalidade permite ao usuário comentar na página de um jogo específico, desde que o mesmo faça login em uma conta do Facebook.
 - **Avaliar jogo**: Essa funcionalidade permite ao usuário avaliar um jogo específico.  
 - **Filtrar jogos**: Essa funcionalidade permite ao usuário filtrar jogos por gênero ou relevância.
 - **Buscar jogos**: Essa funcionalidade permite ao usuário filtrar jogos por gênero ou relevância.
@@ -496,4 +496,3 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 #### 7.5 Requisitos de Desempenho
 
 <p align="justify">O sistema deverá retornar uma nova página para o usuário em menos de 5 segundos (caso o usuário tenha acesso constante à internet), de forma a possibilitar uma navegação pelo site de maneira agradável, fazendo com que o usuário tenha curiosidade de explorar o serviço e consequentemente conhecer novos jogos.
-

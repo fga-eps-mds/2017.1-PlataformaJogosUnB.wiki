@@ -132,3 +132,11 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 | UC08: Autenticar com rede externa|  |
 | UC09: Baixar jogo|  |
 | UC10: Buscar jogo|  | |
+
+### 5. Visão Lógica
+
+<p align="justify">A Plataforma de Jogos da UnB utiliza a base da arquitetura MTV (com o template gerenciado pelo framework React) e design responsivo, em que o site se adapta ao browser do usuário, ou seja, todos os tipos de usuários podem acessar os dados a partir do navegador. Os dois tipos de usuários, quando realizarem acesso ao site, terão contato com a view, que realizará uma requisição, executando as ações lógicas.
+
+#### 5.1 Visão Geral
+
+![Visão Geral da Lógica](imagem/imagem-visaogeral5.png)
