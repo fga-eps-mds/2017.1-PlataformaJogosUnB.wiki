@@ -79,7 +79,7 @@ Nos pontos de entrega, será aberto um Pull Request da branch <i>devel</i> para 
 
 ### 4.3 - Utilização das Branches
 
-Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a branch a partir da master, com o padrão definido abaixo:
+Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a <i>branch</i> a partir da <i>master</i>, com o padrão definido abaixo:
 
 Padrão para Casos de Uso:
 - Nome da branch iniciada com UCX, onde X é o número de identificação do Caso de Uso. Em seguida o nome do Caso de Uso, com palavras em minúsculo e separadas por underline.
