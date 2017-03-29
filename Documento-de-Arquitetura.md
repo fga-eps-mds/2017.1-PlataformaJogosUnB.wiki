@@ -21,8 +21,8 @@
 ----------
 ## Sumário
 [1. Introdução](#1-introdução)  
-[2. Representação da Arquitetura](#2-repressentação-da-arquitetura)  
-[3. Metas e Restrição da Arquitetura](#3-metas-e-restrição-da-arquitetura)  
+[2. Representação da Arquitetura](#2-representação-da-arquitetura)  
+[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)  
 [4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
 [5. Visão Lógica](#5-visão-lógica)  
 [6. Visão-de-implementação](#6-visão-de-implementação)  
