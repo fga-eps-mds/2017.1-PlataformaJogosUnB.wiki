@@ -170,7 +170,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 <p align="justify">Como dito anteriormente, será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, mas que segue, basicamente, o mesmo padrão do sistema MVC. A separação por camadas, que tal arquitetura propõe, tem por objetivo o desacoplamento da lógica entre elas, de forma que se tornem independentes, no sentido de que cada uma delas pode ser modificada sem alterar o funcionamento das outras. Além disso, essa arquitetura também facilita a modularidade do sistema.
 Na arquitetura MTV, o próprio framework é quem funciona como controlador da arquitetura MTV. Dessa forma, o mesmo se torna responsável pelo funcionamento do sistema. Além de models, templates e views, o framework Django também possui o URL Dispatcher, os middlewares e os handlers, que são tratados como “Controllers”, conforme esquematizado nas imagens abaixo.
 
-<div style="text-align: center;"><img src="imagem/implementation-image.png" style="center">
+<p style="text-align: center;"><img src="imagem/implementation-image.png" style="center">
 <p align="center"><strong>Imagem 5 - </strong> Arquitetura MTV do Django
 <p align="center"> Fonte: http://blog.chattyhive.com/wp-content/uploads/2014/01/Django_mvc.png </center>
 
