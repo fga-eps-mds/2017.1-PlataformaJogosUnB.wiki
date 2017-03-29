@@ -14,6 +14,9 @@
 | 27/03/2017 | 1.8 | Descrição dos casos de uso | Letícia e Victor |
 | 27/03/2017 | 1.9 | Ajustes e Revisão do tópico 8 | Letícia e Victor |
 | 27/03/2017 | 2.0 | Ajuste revisão do tópico 4.3 | Rafael |
+| 28/03/2017 | 2.1 | Ajuste e revisão dos tópicos 2.2 e 4.1 | Varley |
+| 28/03/2017 | 2.2 | Reelaboração do tópico 7 (tamanho e desempenho) | Ícaro e João |
+| 28/03/2017 | 2.2 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
 
 ----------
 ## Sumário
@@ -24,6 +27,7 @@
 [5. Visão Lógica](#5-visão-lógica)  
 [6. Visão-de-implementação](#6-visão-de-implementação)  
 [7. Tamanho e Desempenho](#7-tamanho-e-desempenho)
+
 [8. Qualidade](#8-qualidade)
 
 ----------
@@ -74,8 +78,12 @@ O MTV separa o projeto estruturalmente em três partes:
 
 - Model
 - Template
-- View   
-![](imagem/arquiteturaMVT.png)
+- View  
+
+<center>![Arquitetura MVT](imagem/arquiteturaMVT.png)</center>
+<center> <strong>Imagem 1 - </strong> Diagrama do funcionamento do MTV </center>
+<center> Fonte: Fundamentos de Django: Mini curso gratuito </center>
+
 
 #### 2.1 Model
 
@@ -94,7 +102,10 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 <p align="justify">O react será utilizado em nossa arquitetura substituindo o papel do template na arquitetura MTV. Ele será executado no browser do cliente, o cliente faz uma solicitação no template (React) e assim uma API Hashing pega uma classe (atributos e afins), transforma num arquivo JSON e depois envia para o back-end (Django).
 
-![](imagem/react.png)
+<center>![Diagrama de arquitetura com o React](imagem/arquiteturaMTV-react.png)</center>
+<center> <strong>Imagem 1.1 - </strong> Representação da arquitetura que será adotada no projeto </center>
+<center> Fonte: Fundamentos de Django: Mini curso gratuito </center>
+
 
 ### 3. Metas e Restrições de Arquitetura
 
@@ -114,24 +125,30 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 | Atores | Descrição |
 |:----:|---------|
-| Jogador |  |
-| Administrador |  |
+| Jogador | O jogador consumirá os serviços providos pela plataforma e alimentará a plataforma com comentários, avaliações e relatos de bugs dos jogos. |
+| Administrador |  O administrador irá gerenciar os jogos e manter o perfil de administrador dentro da plataforma. Além de poder consumir os serviços da plataforma e poder fazer avaliações e relatos dos bugs dos jogos.|
 
 #### 4.2 Diagrama de Casos de Uso
+
+<center>![Diagrama de Casos de Uso](imagem/diagrama-UC.png)</center>
+<center> <strong>Imagem 2 - </strong> Diagrama de Casos de Uso </center>
+
+
+
 #### 4.3 Descrição dos Casos de Uso
 
 | Caso de Uso | Descrição |
 |:----:|---------|
-| UC01: Manter perfil de administrador|  |
-| UC02: Gerenciar Jogo|  |
-| UC03: Logar no sistema|  |
-| UC04: Reportar bug|  |
-| UC05: Visualizar jogo|  |
-| UC06: Avaliar Jogo|  |
-| UC07: Comentar jogo|  |
-| UC08: Autenticar com rede externa|  |
-| UC09: Baixar jogo|  |
-| UC10: Buscar jogo|  | |
+| UC01: Manter perfil de administrador| Criação, exclusão, edição de um usuário administrador, que são os únicos usuários com autenticação feito pela plataforma. |
+| UC02: Gerenciar Jogo| Criação, exclusão, edição de um usuário administrador, que são os únicos usuários com autenticação feito pela plataforma. |
+| UC03: Logar no sistema| Reconhece perfil de usuário administrador já cadastrado no sistema disponibilizando permissões. |
+| UC04: Reportar bug| Informa ao sistema, por parte do usuario, de algum problema encontrado no jogo.|
+| UC05: Visualizar jogo| Visualização de jogo, por parte do usuario, que estejam na base de dados do sistema. |
+| UC06: Avaliar Jogo| Avaliacao de jogo, por parte do usuario, que esteja na base de dados do sistema.|
+| UC07: Comentar jogo| Comentar jogo, por parte do usuario, que esteja na base de dados do sistema.|
+| UC08: Autenticar com rede externa| Autentica o perfil do usuario com a rede externa correspondente. |
+| UC09: Baixar jogo| Baixa jogo, por parte do usuário, que esteja na base de dados do sistema. |
+| UC10: Buscar jogo| Pesquisa por um jogo, por parte do usuário, que esteja na base de dados do sistema. | 
 
 ### 5. Visão Lógica
 
@@ -139,4 +156,53 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 #### 5.1 Visão Geral
 
-![Visão Geral da Lógica](imagem/imagem-visaogeral5.png)
+<center>![Visão Geral da Lógica](imagem/imagem-visaogeral5.png)</center>
+<center><strong>Imagem 3 - </strong> Diagrama da lógica de visão </center>
+
+#### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+
+<center>![Diagrama de Pacotes](imagem/pkg-diagram.png)</center>
+<center><strong>Imagem 4 - </strong> Diagrama de pacotes </center>
+
+### 6. Visão de Implementação
+
+#### 6.1 Visão Geral
+
+<p align="justify">Como dito anteriormente, será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, mas que segue, basicamente, o mesmo padrão do sistema MVC. A separação por camadas, que tal arquitetura propõe, tem por objetivo o desacoplamento da lógica entre elas, de forma que se tornem independentes, no sentido de que cada uma delas pode ser modificada sem alterar o funcionamento das outras. Além disso, essa arquitetura também facilita a modularidade do sistema.
+Na arquitetura MTV, o próprio framework é quem funciona como controlador da arquitetura MTV. Dessa forma, o mesmo se torna responsável pelo funcionamento do sistema. Além de models, templates e views, o framework Django também possui o URL Dispatcher, os middlewares e os handlers, que são tratados como “Controllers”, conforme esquematizado nas imagens abaixo.
+
+<center>![Diagrama de Pacotes](imagem/implementation-image.png)</center>
+<center> <strong>Imagem 5 - </strong> Arquitetura MTV do Django </center>
+<center> Fonte: http://blog.chattyhive.com/wp-content/uploads/2014/01/Django_mvc.png </center>
+
+#### 6.2 Camadas
+
+##### 6.2.1 Model
+
+<p align="justify">Nesta camada são descritas as classes que definirão as tabelas do banco de dados, representando as entidades de domínio e que, por isso, tem comunicação direta com os mecanismos de persistência no banco de dados. Sendo assim, é na camada Model onde está tudo o que se refere aos dados: como acessá-los, como validá-los, seus comportamentos e os relacionamentos entre si. É onde são escritas as regras de negócio para acesso às informações, as regras para os eventos (delete, save, etc) para cada modelo e, também, regras genéricas para eventos comuns a vários modelos (sinais). Em outras palavras, toda a lógica de manipulação das informações, nesse caso, contidas no banco de dados, estará nesta camada.
+
+##### 6.2.2 Template
+
+<p align="justify">A camada Template é a mais externa da aplicação, resumindo-se à interface do usuário. Ela define como os dados vindos das camadas inferiores (View e Model) serão apresentados.
+Neste projeto, essa camada será substituída/consumida pela biblioteca Javascript React, além de outra(s) biblioteca(s), pacote(s) e/ou módulo(s) que se faça(m) necessário(s) -- integradas ao React, por meio das quais toda a interface da aplicação será implementada.
+
+##### 6.2.3 View
+
+<p align="justify">Na camada View, são definidas as regras de negócio e as regras de apresentação do sistema. Contém a lógica que acessa as Models e as direciona para os Templates apropriados. Pode-se dizer que esta camada funciona como uma ponte entre models e templates, comunicando-as, e devolvendo os dados obtidos pela model à interface do usuário.
+
+##### 6.2.4 Serializers
+
+<p align="justify">Uma das funcionalidades do framework Django Rest, é a possibilidade de se criar APIs de comunicação entre as camadas internas da aplicação e/ou mecanismos externos à aplicação. Neste projeto, utilizar-se-á tal funcionalidade do Django Rest Framework para criação de APIs, de forma que todos as requisições realizadas pela interface gráfica, também sejam possíveis por linha de comando. Para tal, a funcionalidade de ‘Serialization’ será utilizada para converter os dados armazenados em querysets e/ou tabelas SQL (instâncias das Models) em tipos de dados nativos do Python, para então serem facilmente renderizados em JSON, XML ou outros tipos de conteúdos, ou vice-versa.
+
+### 7. Tamanho e Desempenho
+
+<p align="justify">Por se tratar de uma plataforma web em que os objetivos principais são servir para a divulgação e hospedagem de jogos produzidos na universidade e que inicialmente não está prevista uma grande quantidade de acessos e nem processamento de um grande volume de dados, não será necessário ser muito exigente com relação ao hardware para a hospedagem da plataforma.
+Com relação ao acesso, a arquitetura foi escolhida de forma que a plataforma tenha mecanismos de armazenamento, navegação, busca e modificação de jogos suficientemente eficientes para atender à quantidade de pacotes disponibilizados e às requisições de download e upload até em hardwares menos poderosos, como smartphones e tablets.
+Um ponto a ressaltar é que a eficiência na transferência desses arquivos é influenciada, também, pela velocidade da conexão do usuário com a internet e à disponibilidade do servidor.
+
+### 8. Qualidade
+
+<p align="justify">O uso da arquitetura MTV, que é necessária devido à utilização do framework Django, propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código mais compreensível e manutenível.
+Aliado à isso, a arquitetura foi planejada de forma que fossem usadas tecnologias diferentes para o front-end e o back-end, de certa forma personalizando o MVT. Essa modularização causa um desacoplamento do código facilitando futuras trocas ou atualizações de tecnologia, além de também tornar a plataforma mais manutenível.
+A tecnologia escolhida para lidar com o front-end foi a biblioteca React , que tem como foco a elaboração da parte visual da plataforma. Entre suas vantagens está  o uso do Virtual DOM, que promove ganhos no desempenho da plataforma no navegador porque otimiza o processo de modificação do DOM, alterando apenas os dados de interesse.
+Optar pela utilização do React permite também a criação de componentes pequenos e reutilizáveis, o que trará uma simplificação nas atividades do projeto, resultando numa maior agilidade e consequentemente o desenvolvimento de mais funcionalidades para a aplicação durante o mesmo período de trabalho e melhora na qualidade geral do produto.
