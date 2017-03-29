@@ -1,6 +1,8 @@
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
+| 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
+
 
 ## Sumário
 
@@ -21,7 +23,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 2. Treinamentos
 
-Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro
+Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro realizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo]() 
 
 #### Desenvolvimento
 
