@@ -12,6 +12,7 @@
 1. [Gerenciamento dos membros do projeto](#5---Gerenciamento-dos-membros-do-projeto)
 1. [Treinamento](#6---Treinamento)
 1. [Controle e Acompanhamento da equipe](#7---Controle-e-Acompanhamento-da-equipe)
+1. [Referências](#8---referências)
 
 ## 1 - Introdução
 
@@ -48,3 +49,7 @@ Os treinamentos planejados estarão documentados no [Plano de Treinamento](https
 ## 7 - Controle e Acompanhamento da equipe
 
 O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. De acordo com as [Comunicações do projeto](), serão realizadas reuniões semanais para alinhamento da equipe e será realizada uma avaliação das atividades desempenhadas pela equipe.
+
+## 8 - Referências
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
