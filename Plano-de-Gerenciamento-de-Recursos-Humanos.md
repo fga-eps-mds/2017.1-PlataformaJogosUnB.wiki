@@ -3,6 +3,16 @@
 |----|------|---------|-----------|
 |28/03/2017|1.0|Criação do documento|Marcelo Ferreira|
 
+## Sumário
+
+1. [Introdução](#1---introdução)
+1. [Origem de recursos humanos](#2---Origem-de-recursos-humanos)
+1. [Papéis e Responsabilidades](#3---Papéis-e-Responsabilidades)
+1. [Equipe do projeto](#4---Equipe-do-projeto)
+1. [Gerenciamento dos membros do projeto](#5---Gerenciamento-dos-membros-do-projeto)
+1. [Treinamento](#6---Treinamento)
+1. [Controle e Acompanhamento da equipe](#7---Controle-e-Acompanhamento-da-equipe)
+
 ## 1 - Introdução
 
 O plano de gerenciamento de recursos humanos inclui a descrição do planejamento tomado em relação a criação das equipes, distribuição de responsabilidades e competências entre as equipes. Declarar quais são as habilidades técnicas necessárias dos membros do projeto e formas de gerênciar as necessidades de conhecimento.

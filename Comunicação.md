@@ -4,6 +4,15 @@
 |:----:|:------:|:---------:|:-----:|
 |29/03/2017|1.0|Criação do artefato|Marcelo Ferreira|
 
+## Sumário
+
+1. [Introdução](#1---introdução)
+1. [Ferramentas](#2---ferramentas)
+    1. [Não escolhidas](#21---não-escolhidas)
+1. [Estratégia de comunicação](#3---estratégia-de-comunicação)
+    1. [Comunicação interna](#31---comunicação-interna)
+    1. [Comunicação externa](#32---comunicação-externa)
+
 ## 1 - Introdução
 
 Neste documento serão definidas as ferramentas escolhidas para a comunicação entre as partes interessadas, as estratégias de comunicação.

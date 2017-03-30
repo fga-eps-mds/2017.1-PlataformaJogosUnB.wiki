@@ -3,6 +3,16 @@
 |----|------|---------|-----------|
 |28/03/2017|1.0|Criação do documento|Marcelo Ferreira|
 
+## Sumário
+
+1. [Introdução](#1---introdução)
+1. [Equipes do projeto](#2---equipes-do-projeto)
+    1. [Desenvolvimento de Software](#21---desenvolvimento-de-software)
+    1. [Gerenciamento do projeto](#22---gerenciamento-do-projeto)
+1. [Acompanhamento dos membros](#3---acompanhamento-dos-membros)
+1. [Treinamento](#4---treinamento)
+1. [Quadro de conhecimentos](#5---quadro-de-conhecimentos)
+
 ## 1 - Introdução
 
 Este documento trata da execução do planejamento de recursos humanos, mostrando a equipe, as necessidades de treinamento identificadas e o acompanhamento da evolução do conhecimento.

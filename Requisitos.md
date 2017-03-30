@@ -16,37 +16,15 @@ Histórico de Revisão
 ## Sumário
 
 1. [Problema](#1---problema)
-2. [Necessidades](#2---necessidades)
-3. [Características](#3---características)
-4. [Requisitos do sistema](#4---requisitos-do-sistema)
-5. [Matriz de rastreabilidade](#5---matriz-de-rastreabilidade)
-    1. [Problema X Necessidade](#51---problema-x-necessidade)
-    1. [Necessidade X Característica](#52---necessidade-x-característica)
-    1. [Característica x RF e RNF](#53---Característica-X-RF-e-RNF)
-
-|        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 |
-|--------|------|------|------|------|------|------|------|------|------|
-|**RF01**|   |   |   | X |   |   |   |   |   |
-|**RF02**| X |   |   |   |   |   |   |   |   |
-|**RF03**|   |   |   |   |   |   |   | X |   |
-|**RF04**|   |   |   |   |   |   |   | X |   |
-|**RF05**|   |   |   | X |   |   |   |   |   |
-|**RF06**|   |   |   | X |   |   |   |   |   |
-|**RF07**|   |   | X |   |   |   |   |   |   |
-|**RF08**|   |   |   |   | X |   |   |   |   |
-|**RF09**|   |   |   |   |   |   |   | X |   |
-|**RF10**|   |   |   |   |   |   |   | X |   |
-|**RF11**|   |   |   | X |   |   |   |   |   |
-|**RF12**|   | X |   |   |   |   |   |   |   |
-|**RF13**|   |   |   | X |   |   |   |   |   |
-|**RF14**|   |   |   |   |   |   |   |   | X |
-|**RF15**|   |   |   |   |   | X |   |   |   |
-|**RNF01**|   |   | X | X |   |   |   | X |   |
-|**RNF02**|   |   |   |   |   | X |   |   |   |
-|**RNF03**|   |   |   |   |   |   | X |   |   |
-|**RNF04**|   |   |   |   |   |   | X |   |   |
-
-
+1. [Necessidades](#2---necessidades)
+1. [Características](#3---características)
+1. [Requisitos do sistema](#4---requisitos-do-sistema)
+1. [Casos de uso](#5---casos-de-uso)
+1. [Matriz de rastreabilidade](#6---matriz-de-rastreabilidade)
+    1. [Problema X Necessidade](#61---problema-x-necessidade)
+    1. [Necessidade X Característica](#62---necessidade-x-característica)
+    1. [Característica x RF e RNF](#63---Característica-X-RF-e-RNF)
+    1. [RF X Caso de uso](#64---rf-x-caso-de-uso)
 ## 1 - Problema
 
 | ID    | Nome | O Problema é | Afeta | Cujo Impacto é |
@@ -85,23 +63,24 @@ Histórico de Revisão
 
 ## 4.1 - Requisitos Funcionais
 
-| ID    | Requisito Funcional |
-|-------|---------------------|
-| RF 01 | O usuário deve conseguir visualizar as informações básicas dos jogos |
-| RF 02 | O usuário deve conseguir facilmente baixar e instalar jogos, através de seus instaladores |
-| RF 03 | O usuário deve conseguir avaliar os jogos |
-| RF 04 | O usuário deve conseguir deixar comentários a respeito dos jogos |
-| RF 05 | O administrador deve conseguir adicionar, remover e editar jogos no portifólio de jogos disponíveis na aplicação |
-| RF 06 | O usuário deve conseguir buscar por jogos na plataforma |
-| RF 07 | O usuário deve conseguir reportar bugs e falhas encontrados nos jogos |
-| RF 08 | O usuário deve conseguir ver os jogos separados em um ranking |
-| RF 09 | Autenticação com Redes sociais e GitHub para poder comentar |
-| RF 10 | O usuário deve poder relatar um <i>bug</i> que gera issue no repositório do jogo |
-| RF 11 | O usuário deve ver os premios dados aos jogos poderão ser exibidos |
-| RF 12 | O usuário deve conseguir baixar as mídias dos jogos |
-| RF 13 | O usuário deve saber os colaboradores do repositório do GitHub |
-| RF 14 | O usuário deve gerar os pacotes de forma automatizada para distribuição |
-| RF 15 | O usuário deve baixar um pacote que tenha sido validado por um scanner de anti-vírus |
+| ID    | Requisito Funcional |Observação|
+|-------|---------------------|----------|
+| RF 01 | O usuário deve conseguir visualizar as informações básicas dos jogos | |
+| RF 02 | O usuário deve conseguir facilmente baixar e instalar jogos, através de seus instaladores | |
+| RF 03 | O usuário deve conseguir avaliar os jogos | |
+| RF 04 | O usuário deve conseguir deixar comentários a respeito dos jogos | |
+| RF 05 | O administrador deve conseguir adicionar, remover e editar jogos no portifólio de jogos disponíveis na aplicação | |
+| RF 06 | O usuário deve conseguir buscar por jogos na plataforma | |
+| RF 07 | O usuário deve conseguir reportar bugs e falhas encontrados nos jogos | |
+| RF 08 | O usuário deve conseguir ver os jogos separados em um ranking | |
+| RF 09 | Autenticação com Redes sociais e GitHub para poder comentar | |
+| RF 10 | O usuário deve poder relatar um <i>bug</i> que gera issue no repositório do jogo | |
+| RF 11 | O usuário deve ver os premios dados aos jogos poderão ser exibidos | |
+| RF 12 | O usuário deve conseguir baixar as mídias dos jogos ||
+| RF 13 | O usuário deve saber os colaboradores do repositório do GitHub | |
+| RF 14 | O usuário deve gerar os pacotes de forma automatizada para distribuição |**Esta funcionalidade será implementada por partes interessadas, definidos como colaboradores**|
+| RF 15 | O usuário deve baixar um pacote que tenha sido validado por um scanner de anti-vírus | |
+| RF 16 | O administrador deve ser capaz de manter outros administradores na plataforma | |
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
@@ -111,9 +90,24 @@ Histórico de Revisão
 | RNF 03 | A plataforma deve possuir uma API para realizar requisições via API |
 | RNF 04 | Mesmo se um dos serviços de autenticação ou verificação cair, a plataforma deve continuar funcionando |
 
-## 5 - Matriz de rastreabilidade
+## 5 - Casos de Uso
 
-### 5.1 - Problema X Necessidade 
+|Identificador|Nome|Descrição|
+|-------------|----|---------|
+|UC01|Manter perfil de administrador|Criação, exclusão, edição de um usuário administrador, que são os únicos usuários com autenticação feito pela plataforma.|
+|UC02|Gerenciar Jogo|Criação, atualização e exclusão de jogos na plataforma por parte do usuário administrador, podendo ser via API.|
+|UC03|Logar no sistema|Reconhece perfil de usuário administrador já cadastrado no sistema disponibilizando permissões de acesso as áreas de administrador.|
+|UC04|Reportar bug|Usuário envia relatos de problemas encontrados em algum jogo.|
+|UC05|Visualizar jogo|Usuário visualiza os jogos que estão armazenados e disponibilizados para download na plataforma.|
+|UC06|Avaliar jogo|Usuário avalia os jogos disponíveis na base de dados de acordo com uma escala definida.|
+|UC07|Comentar jogo|Usuário comenta os jogos que estão na base de dados do sistema para auxiliar na melhoria dos jogos.|
+|UC08|Autenticar com rede externa|Autenticação baseada no consumo de serviços externos fornecidos por outros softwares.|
+|UC09|Baixar jogo|Usuário baixa um jogo que esteja na base de dados do sistema, com verificação de malware por serviços externos.|
+|UC10|Buscar jogo|Usuário pesquisa por um jogo com ou sem filtros.|
+
+## 6 - Matriz de rastreabilidade
+
+### 6.1 - Problema X Necessidade 
 
 | | PB01 | PB02 |
 |-|------|------|
@@ -127,7 +121,7 @@ Histórico de Revisão
 |**NE08**|   | X |
 
 
-### 5.2 - Necessidade X Característica
+### 6.2 - Necessidade X Característica
 
 |        | NE01 | NE02 | NE 03 | NE04 | NE05 | NE06 | NE07 | NE08 |
 |--------|------|------|-------|------|------|------|------|------|
@@ -141,7 +135,7 @@ Histórico de Revisão
 |**CA08**|      |       |  X   |      |      |      |      |
 |**CA09**|      |       |      |      |      |      |  X   |
 
-### 5.3 - Característica X RF e RNF
+### 6.3 - Característica X RF e RNF
 
 |        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 |
 |--------|------|------|------|------|------|------|------|------|------|
@@ -160,8 +154,23 @@ Histórico de Revisão
 |**RF13**|   |   |   | X |   |   |   |   |   |
 |**RF14**|   |   |   |   |   |   |   |   | X |
 |**RF15**|   |   |   |   |   | X |   |   |   |
+|**RF16**|   |   |   | X |   |   |   |   |   |
 |**RNF01**|   |   | X | X |   |   |   | X |   |
 |**RNF02**|   |   |   |   |   | X |   |   |   |
 |**RNF03**|   |   |   |   |   |   | X |   |   |
 |**RNF04**|   |   |   |   |   |   | X |   |   |
 
+### 6.4 - RF X Caso de uso
+
+| |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|
+|-|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
+|**UC01**| | | | | | | | | | | | | | | |X|
+|**UC02**| | | | |X| | | | | | | | | | | |
+|**UC03**| | | | |X| | | | | | | | | | |X|
+|**UC04**| | | | | | |X| | |X| | | | | | |
+|**UC05**|X| | | | | | | | | |X| |X| | | |
+|**UC06**| | |X| | | | | | | | | | | | | |
+|**UC07**| | | |X| | | | | | | | | | | | |
+|**UC08**| | | | | | | | |X| | | | | | | |
+|**UC09**| |X| | | | | | | | | |X| | |X| |
+|**UC10**| | | | | |X| |X| | | | | | | | |
