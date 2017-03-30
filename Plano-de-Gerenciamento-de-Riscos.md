@@ -6,6 +6,7 @@
 | 28/03/2017 | 0.1 | Primeira versão do documento | Arthur Temporim |
 | 29/03/2017 | 0.2 | Tópicos incrementados ao documento | Arthur Temporim |
 | 30/03/2017 | 1.0 | Primera versão finalizada | Arthur Temporim |
+| 30/03/2017 | 2.0 | Quantificação e Qualificação dos Riscos alterado | Arthur Temporim |
 
 ----------
 ## Sumário
@@ -74,19 +75,21 @@ Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro
 
 ## 4. Registro dos Riscos
 
+Os riscos devem ser dividos em 2 tabelas de acordo com seu tipo, **positivo** e **negativo** tanto na documentação quanto na interpretação.
+
 ### 4.1 Documentação dos Riscos
 
-| Identificador | Tipo | Título | Evento que pode ocorrer | causando impacto de | cuja causa é |
-|:-------------:|:----:|:------:|:-----------------------:|:-------------------:|:------------:|
+| Identificador | Título | Se | ocorrer, pode causar o impacto de | cuja causa é | Categoria EAR |
+|:-------------:|:------:|:--:|:---------------------------------:|:------------:|:-------------:|
 | | | | | | | |
 
 ### 4.2 Interpretação dos Riscos
 
 Após o registro dos riscos, eles devem ser organizados na tabela a seguir para melhorar a interpretação relacionando o risco com outros fatores.
 
-| Identificador |Categoria EAR | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
-| | | | | | | | | |
+| Identificador | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
+|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+| | | | | | | | |
 
 ## 5. Análise qualitativa dos Riscos
 
@@ -108,7 +111,7 @@ Para conseguir quantificar o impacto foram definidos objetivos do projeto: **cus
 
 Cada célula da tabela indica em que classificação está o impacto de acordo com o objetivo do projeto específico.
 
-|Objetivos do projeto| Muito baixo | Baixo | Moderado | Alto | Muito alto |
+|Objetivos do projeto| Muito baixo | Baixo | Médio | Alto | Muito alto |
 |:-----------------:|:-----------:|:-----:|:--------:|:----:|:----------:|
 | **Custo**         | Aumento insignificante do custo | < 10% aumento do custo | 10 - 20% aumento do custo | 20 - 40% aumento do custo | > 40% aumento do custo |
 | **Tempo**         | Aumento insignificante do tempo | < 5% aumento do tempo | 5 - 10% aumento do tempo | 10 - 20% aumento do tempo | > 20% aumento do tempo |
@@ -129,15 +132,25 @@ Para quantificar os riscos em relação a sua probabilidade de ocorrência a seg
 
 ### 6.3. Quatificação da Prioridade
 
+Para definir a prioridade do risco deve-se relacionar a Probabilidade com o Impacto do risco como na tabela a seguir:
+
+| Probabilidade / Impacto | Muito Baixa | Baixo | Média | Alta | Muito Alta |
+|:-----------------------:|:-----------:|:-----:|:-----:|:----:|:----------:|
+| **Muito Baixo** | 1 | 2 | 3 | 4 | 5 |
+| **Baixo** | 2 | 4 | 6 | 8 | 10 |
+| **Médio** | 3 | 6 | 9 | 12 | 15 |
+| **Alto** | 4 | 8 | 12 | 16 | 20 |
+| **Muito Alto** | 5 | 10 | 15 | 20 | 25 |
+
 A prioridade dos riscos deve ser definida pela equipe de gerência de acordo com a experiência de seus integrantes. A tabela a seguir deve ser usada para quantificar os riscos:
 
 | Prioridade | Intervalo |
 |:-------------:|:---------:|
-| **Muito Baixa** | menor que 20% |
-| **Baixa** | de 21% a 40% |
-| **Média** | de 41% a 60% |
-| **Alta** | de 61% a 80% |
-| **Muito Alta** | Acima de 80% |
+| **Muito Baixa** | 1 ~ 5 |
+| **Baixa** | 6 ~ 10 |
+| **Média** | 11 ~ 15 |
+| **Alta** | 16 ~ 20 |
+| **Muito Alta** | 21 ~ 25 |
 
 ## 7. Planejamento de Resposta dos Riscos
 
