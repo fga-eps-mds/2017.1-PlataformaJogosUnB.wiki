@@ -36,12 +36,12 @@ Será analisado o tempo de treinamento com a tecnologia python com o framework d
 Apesar da equipe ser mais experiente em relação a equipe de desenvolvimento, também será analisado o tempo gasto com estudo da tecnologia, com a preparação de treinamentos e estudo com tecnologias para gerenciamento de software.
 
 #### 1.3.1 Cliente
-Pelo cliente ser bastante técnico, o levantamento de requisitos será realizado com o tempo reduzido. 
+Pelo cliente ser bastante técnico, o levantamento de requisitos será realizado com o tempo reduzido.
 
 ### 1.4 Informações gerais
-Essa seção irá definir os gastos gerais do projeto, tais como gasto com rede de internet, hospedagem do projeto em um servidor e etc. 
+Essa seção irá definir os gastos gerais do projeto, tais como gasto com rede de internet, hospedagem do projeto em um servidor e etc.
 
-### 1.5 Definição de processos organizacionais 
+### 1.5 Definição de processos organizacionais
 Para analisar o custo de mão de obra gasta no projeto, será definido o valor da hora de trabalho de cada membro envolvido da equipe de desenvolvimento e gestão no projeto e analisado as horas trabalhadas por esses membros.
 
 ## 2 Saídas
@@ -55,5 +55,3 @@ Essa secção irá definir como as entradas serão analisadas para ser definido 
 
 ### 2.2 Nível de exatidão
 Para horas de trabalhos já trabalhadas, a exatidão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta exatidão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
-
- 
