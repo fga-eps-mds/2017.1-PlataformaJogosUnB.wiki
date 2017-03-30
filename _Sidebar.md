@@ -25,7 +25,7 @@
 * :ballot_box_with_check: [Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma)
     * :arrows_clockwise: [Cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Cronograma)
 * :white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
-    * :ballot_box_with_check: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Estimativa-de-Custo)
+    * :ballot_box_with_check: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
     * :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
 * :ballot_box_with_check: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
