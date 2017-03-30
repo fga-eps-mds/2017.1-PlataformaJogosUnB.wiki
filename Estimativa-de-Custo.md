@@ -27,15 +27,15 @@ Essa seção será analisada entre as equipes de desenvolvimento e gestão separ
 
 #### Desenvolvimento
 
-| Integrante | Atividade | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------|-----------------|------------|-------------|
-| Varlei | | | | |
-| Ícaro | | | | |
-| João | | | | |
-| Letícia | | | | |
-| Rafael | | | | |
-| Thiago | | | | |
-| Victor | | | | |
-| Vinícius | | | | |
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Varlei | | | |
+| Ícaro | | | |
+| João | | | |
+| Letícia | | | |
+| Rafael | | | |
+| Thiago | | | |
+| Victor | | | |
+| Vinícius | | | |
 
 #### Gestão
