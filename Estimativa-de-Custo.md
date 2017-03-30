@@ -2,12 +2,13 @@
 |------------|--------|-------------|---------------|
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
+| 30/03/2017 | 0.2    | Definindo estrutura dos custos de treinamentos | Artur Bersan |
 
 
 ## Sumário
 
 1. [Custos gerais](#1-custo-gerais)
-2. [Treinamentos]
+2. [Treinamentos](#2-treinamentos)
 3. [Levantamento de requisitos]
 4. [Definição de arquitetura]
 5. [Implementação]
@@ -23,7 +24,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 2. Treinamentos
 
-Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro utilizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo). A técnica utilizada para estimar o custo total será a `estimativa paramétrica` representada pela coleta de horas trabalhadas, `Bottom-Up` representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas. 
+Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro utilizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo). As técnicas utilizadas para estimar o custo total serão a `estimativa paramétrica` representada pela coleta de horas trabalhadas, `Bottom-Up` representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas. 
 
 #### Desenvolvimento
 
