@@ -13,6 +13,9 @@
 1. [Ferramentas de Comunicação](#3---ferramentas-de-comunicação)
 1. [Estratégia de comunicação](#4---estratégia-de-comunicação)
 1. [Reuniões](#5---reuniões)
+1. [Referências](#6---referências)
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
 
 ## 1 - Introdução
 
@@ -55,3 +58,7 @@ Todas as reuniões marcadas deverão ser dumentadas na forma de atas, estas deve
 |Objetivos|explicita a pauta da reunião|
 |Registros|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|
 |Pendências|lista de atividades que surgiram para fazer a partir da reunião, ou de items que ficaram a se decidir|
+
+## 6 - Referências
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
