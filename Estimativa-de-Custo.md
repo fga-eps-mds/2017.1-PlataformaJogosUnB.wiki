@@ -2,19 +2,31 @@
 |------------|--------|-------------|---------------|
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
-| 30/03/2017 | 0.2    | Definindo estrutura dos custos de treinamentos | Artur Bersan |
+| 30/03/2017 | 0.3    | Definindo estrutura dos custos de treinamentos | Artur Bersan |
 
 
 ## Sumário
 
-1. [Custos gerais](#1-custo-gerais)
-2. [Treinamentos](#2-treinamentos)
-3. [Levantamento de requisitos]
-4. [Definição de arquitetura]
-5. [Implementação]
-6. [Análise de reservas]
+1. [Recursos humanos](#1-recursos-humanos)
+2. [Custos gerais](#2-custo-gerais)
+3. [Treinamentos](#3-treinamentos)
+4. [Levantamento de requisitos]
+5. [Definição de arquitetura]
+6. [Implementação]
+7. [Análise de reservas]
 
-### 1. Custo gerais
+### 1. Recursos humanos
+
+Levando em consideração o Relatório de Gestão do ano de 2015 da UnB, onde é indicado que o custo anual para cada aluno é de R$ 11.029,00, que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos, consideraremos o seguinte cálculo para a determinar o preço/hora de cada aluno:
+
+`((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)`
+
+Tendo como resultado:
+
+`((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
+
+
+### 2. Custo gerais
 Essa seção é para definir todos os custos gerais do projeto.
 
 | Recurso | Descrição  | Valor unitário | Valor Total(13 integrantes) | Unidade de medida  | Referência |
@@ -22,9 +34,9 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Computador pessoal | Computador pessoal VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
 | Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas. | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
 
-### 2. Treinamentos
+### 3. Treinamentos
 
-Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro utilizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo). As técnicas utilizadas para estimar o custo total serão a `estimativa paramétrica` representada pela coleta de horas trabalhadas, `Bottom-Up` representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas. 
+As técnicas utilizadas para estimar o custo total serão a `estimativa paramétrica` representada pela coleta de horas trabalhadas, `Bottom-Up` representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas. 
 
 #### Desenvolvimento
 
@@ -48,3 +60,5 @@ Essa seção será analisada entre as equipes de desenvolvimento e gestão separ
 | Matheus | | | |
 | Marcelo | | | |
 | Eduardo | | | |
+
+### 4. Levantamento de requisitos
