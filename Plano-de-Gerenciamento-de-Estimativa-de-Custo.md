@@ -23,7 +23,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 2. Treinamentos
 
-Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro utilizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo). A técnica utilizada para estimar o custo total será a `estimativa paramétrica`. 
+Essa seção será analisada entre as equipes de desenvolvimento e gestão separadamente por essas duas equipes terem trabalhos e conhecimentos diferenciados. Para calcular o tempo da realização das atividades, será somado o tempo que cada membro utilizou para executar a atividade e multiplicado ao custo/hora definido no [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo). A técnica utilizada para estimar o custo total será a `estimativa paramétrica` Bottom-Up. 
 
 #### Desenvolvimento
 
