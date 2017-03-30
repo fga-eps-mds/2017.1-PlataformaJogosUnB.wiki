@@ -13,7 +13,8 @@
 4. [Levantamento de requisitos]
 5. [Definição de arquitetura]
 6. [Implementação]
-7. [Análise de reservas]
+7. [Gerenciamento]
+8. [Análise de reservas]
 
 ### 1. Recursos humanos
 
