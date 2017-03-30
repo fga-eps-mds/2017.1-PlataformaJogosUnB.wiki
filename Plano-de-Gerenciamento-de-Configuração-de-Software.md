@@ -29,24 +29,24 @@
 
 ## 1 - Introdução
 
-Neste documento será descritos o planejamento dos principais itens relevantes em relação á Gerência de Configuração do Projeto. Objetiva-se por meio deste definiar as políticas de configuração que serão utilzadas ao longo desenvolvimento e manutenção do projeto.
+Neste documento será descrito o planejamento dos principais itens relevantes em relação á Gerência de Configuração do Projeto. Objetiva-se por meio deste definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção deste.
 
 ## 2 - Item de configuração
 
 Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração.
 Para o contexto deste projeto, serão considerados dois princpais itens de configuração a serem mantidos:
 
-* **Documentos**: arquivos em texto contendo planejamentos, relatórios de reunião, descrição do produto e projeto e outros semelhantes.
-* **Código**: é um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, mas que o conteúdo seja uma linguagem de programação, HTML e CSS.
+* **Documentos**: Arquivos em texto contendo planejamentos, relatórios de reunião, descrição do produto e projeto e outros semelhantes.
+* **Código**: É um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, que conterão código de uma ou mais linguagens de programação, HTML ou CSS.
 
 ## 3 - Ferramentas
 
 ### 3.1 - Chef + Chake + Vagrant + Virtual Box
 
 Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant.
-Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e condiguração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas chef instalam o Posgres e preparam a máquina para sua utilização como base de dados principal.
+Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e condiguração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
 
-Uma vez que, para configuração das ferramentas acima citadas é necessário a intalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa e nem polua a integridade dos sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
+Uma vez que, para configuração das ferramentas acima citadas é necessário a intalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
 
 A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
 
@@ -56,12 +56,12 @@ A ferramenta web **Travis CI** será utilizada no projeto para integração cont
 
 ### 3.3 - Git / GitHub
 
-O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente código a qual será armazenada na estrutura de uma Wiki.
+O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código, a qual será armazenada na estrutura de uma Wiki.
 Para hospedagem do código fonte, documentações e outros itens do projeto será utilizado um repositório no Github.
 
 ## 4 - Gerenciamento de repositórios de código
 
-Será mantido apenas um repositório, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de portfólio e projetos de software e Método de desenvolvimento de software. 
+Será mantido apenas um repositório, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Método de Sesenvolvimento de Software.
 
 ### 4.1 - Política de Commits
 
