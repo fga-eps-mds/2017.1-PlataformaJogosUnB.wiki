@@ -39,3 +39,11 @@ Essa seção será analisada entre as equipes de desenvolvimento e gestão separ
 | Vinícius | | | |
 
 #### Gestão
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Artur Bersan | | | |
+| Arthur Temporim | | | |
+| Matheus | | | |
+| Marcelo | | | |
+| Eduardo | | | |
