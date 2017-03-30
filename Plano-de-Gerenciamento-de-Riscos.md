@@ -37,19 +37,19 @@ Os **Responsáveis** pelo monitoramento dos riscos será a equipe de gerenciamen
 
 Os riscos podem ser definidos em categorias. As categorias de riscos que serão utilizadas são:
 
-* Técnico
+* **Técnico**
 
 Os riscos técnicos abordam os requisitos, tecnologia, complexidade, interfaces, desempenho e confiabilidade e qualidade.
 
-* Externo
+* **Externo**
 
 Os riscos externos abordam fornecedores, mercado, cliente e condições climáticas.
 
-* Organizacional
+* **Organizacional**
 
 Os riscos organizacionais abordam as dependências do projeto, resursos, financiamento e priorização.
 
-* Gerenciamento de projetos
+* **Gerenciamento de projetos**
 
 Os riscos de gerenciamento do projeto abordam a estimativa, planejamento, controle e a comunicação.
 
@@ -106,9 +106,9 @@ Para documentar a análise será usado faixas de estimativas. As faixas de estim
 
 A tabela a seguir exemplifica a estrutura das faixas de estimativas:
 
-| Elemento do EAP | Otimista | Mais provável | Pessimista |
-|:---------------:||:-------:||:----------- :||:---------:|
-| **Projetar** | R$ custo n | R$ custo n  | R$ custo n |
+| Elemento do EAP | Otimista | Mais provável | Pessimista | 
+|:---------------:|:--------:|:------------ :|:----------:| 
+| **Projetar** | R$ custo n | R$ custo n  | R$ custo n | 
 | **Construir** | R$ custo n | R$ custo n | R$ custo n |
 | **Teste** | R$ custo n | R$ custo n | R$ custo n |
 | **Total do projeto** | R$ custo n | R$ custo n | R$ custo n |
