@@ -4,7 +4,8 @@
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
 | 28/03/2017 | 0.1 | Primeira versão do documento | Arthur Temporim |
-| 28/03/2017 | 0.2 | Tópicos incrementados ao documento | Arthur Temporim |
+| 29/03/2017 | 0.2 | Tópicos incrementados ao documento | Arthur Temporim |
+| 30/03/2017 | 1.0 | Primera versão finalizada | Arthur Temporim |
 
 ----------
 ## Sumário
@@ -120,24 +121,52 @@ Os riscos serão classificados em 2 tipos **Riscos negativos** e **Riscos positi
 
 #### 6.1. Riscos negativos
 
+Riscos negativos são aqueles que podem atrapalhar ou impedir a execução do projeto.
+
+Caso seja necessário utilizar alguma abordagem pela equipe de gerenciamento, ela deve ser documentada de forma sucinta.
+
+As seguintes atitudes devem ser tomadas para abordar da melhor forma os riscos negativos:
+
 ##### 6.1.1. Prevenir
+
+Uma estratégia de resposta ao risco, a equipe do projeto deve agir para eliminar a ameaça ou proteger o projeto contra o impacto desse risco. Para isso os planejamentos podem ser alterados buscando a total eliminação da ameaça. Extensão do cronograma, alteração da estratégia ou redução do escopo podem ser atitudes adotadas buscando a prevenção do risco.
 
 ##### 6.1.2. Transferir
 
+A estratégia aplicada com a transferência de riscos consiste em alocar o impacto e responsabilidade  da ameaça para terceiros. Essa abordagem não elimina o risco apenas tira o esforço de gerenciamento dela para outra área, equipe ou software.
+
 ##### 6.1.3. Mitigar
+
+Mitigar o risco é uma resposta em que a equipe do projeto age para reduzir a probabilidade ou impacto do risco. Buscar a redução da possível ocorrência do risco é melhor do que reparar o dano dele. Quando não é possível reduzir a probabilidade, deve-se abordar fatores determinantes para a gravidade do impacto.
 
 ##### 6.1.4. Aceitar
 
+A aceitação é a resposta ao risco em que a equipe decide não agir para diminuir a orcorrência do risco. Essa abordagem é aplicada quando não é possível ou economicamente inviável evitar, diminuir ou transferir o risco.
+
 #### 6.2. Riscos positivos
+
+As estratégias a seguir devem ser usadas de acordo com o risco positivo, buscando o melhor aproveitamento dele.
 
 ##### 6.2.1. Explorar
 
+Essa estratégia pode ser escolhida para riscos em que exista o desejo de garantir que a oportunidade seja concretizada. Ela procura eliminar incertezas e garante o acontecimento do risco.
+
 ##### 6.2.2. Melhorar
+
+Essa estratégia é usada para aumentar a probabilidade ou impacto de um risco positivo.Identificar e maximizar os principais fatores desse risco pode trazer grandes avanços para os objetivos do projeto.
 
 ##### 6.2.3. Compartilhar
 
+O compartilhamento de um risco consiste em alocar integral ou parcialmente a responsabilidade a um terceiro que tenha mais capacidade de explora-lo.
+
 ##### 6.2.4. Aceitar
+
+Essa estratégia consiste em aceitar a oportunidade caso ocorra, porém não persegui-la.
 
 ### 7. Controle dos Riscos
 
+O Controle dos riscos é a implementação da **resposta aos riscos**. Tendo em mente as estratégias de abordagem dos diferentes riscos, a equipe deve se organizar para explorar ou eliminar riscos. A Técnica utilizada para gerenciar os riscos é a de **reuniões**.
+
 #### 7.1. Reuniões
+
+Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto. O tempo e atenção devem ser alocados de acordo com o estado de cada risco. A aplicação dessa técnica visa melhorar a gerência de riscos com o monitoramento frequênte dos riscos.
