@@ -20,15 +20,6 @@ Essa seção será pra definir quando cada custo irá ocorrer no projeto.
 ### 1.3 Fatores ambientais do projeto e da equipe
 Essa seção irá tratar de todos os fatores relacionados a qualidade técnica dos envolvidos e recursos humanos do projeto.
 
-#### 1.3.1 Recursos humanos
-Levando em consideração o Relatório de Gestão do ano de 2015 da UnB, onde é indicado que o custo anual para cada aluno é de R$ 11.029,00, que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos, consideraremos o seguinte cálculo para a determinar o preço/hora de cada aluno:
-
-`((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)`
-
-Tendo como resultado:
-
-`((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
-
 #### 1.3.2 Equipe de desenvolvimento
 Será analisado o tempo de treinamento com a tecnologia python com o framework django, e as demais tecnologias que são necessárias para o desenvolver do projeto como todo.
 
