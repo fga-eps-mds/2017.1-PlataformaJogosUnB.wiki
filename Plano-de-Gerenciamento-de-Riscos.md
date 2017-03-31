@@ -107,16 +107,17 @@ A quantificação de cada risco deve ser feita em reunião da equipe de gerencia
 
 ### 6.1. Quatificação do Impacto
 
-Para conseguir quantificar o impacto foram definidos objetivos do projeto: **custo**, **tempo**, **escopo** e **qualidade**, e relaciona-los com valores de quantificação **Muito baixo**, **Baixo**, **Moderado**, **Alto**, **Muito Alto**.
+Para conseguir quantificar o impacto a equipe de gerenciamento deve levar em conta **custo**, **tempo**, **escopo** e **qualidade** para quantificar o impacto. Após reunião e entendimento sobre o risco, é necessário relaciona-los com valores de quantificação **Muito baixo**, **Baixo**, **Moderado**, **Alto**, **Muito Alto**.
 
-Cada célula da tabela indica em que classificação está o impacto de acordo com o objetivo do projeto específico.
+A tabela abaixo deve ser usada como referência:
 
-|Objetivos do projeto| Muito baixo | Baixo | Médio | Alto | Muito alto |
-|:-----------------:|:-----------:|:-----:|:--------:|:----:|:----------:|
-| **Custo**         | Aumento insignificante do custo | < 10% aumento do custo | 10 - 20% aumento do custo | 20 - 40% aumento do custo | > 40% aumento do custo |
-| **Tempo**         | Aumento insignificante do tempo | < 5% aumento do tempo | 5 - 10% aumento do tempo | 10 - 20% aumento do tempo | > 20% aumento do tempo |
-| **Escopo**        | Aumento insignificante do escopo | Áreas secundárias do escopo afetadas | Áreas principais do escopo afetadas | Redução do escopo inaceitável para o patricinador | Produto final do projeto é efetivamente inútil |
-| **Qualidade**     | Degradação pouco notável da qualidade | Somente aplicações muito exigentes são afetadas | Redução da qualidade requer aprovação do patrocinador | Redução do escopo inaceitável para o patricinador | Produto final do projeto é efetivamente inútil |
+| Impacto | Intervalo |
+|:-------------:|:---------:|
+| **Muito Baixo** | menor que 20% |
+| **Baixo** | de 21% a 40% |
+| **Médio** | de 41% a 60% |
+| **Alto** | de 61% a 80% |
+| **Muito Alto** | Acima de 80% |
 
 ### 6.2. Quatificação da Probabilidade
 
