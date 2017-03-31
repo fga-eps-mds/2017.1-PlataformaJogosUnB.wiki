@@ -100,7 +100,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 
 <table style="width:100">
   <tr>
-    <td align="right"><b>para</b></td>
+    <td align="right"><b>Para</b></td>
     <td align="left">os alunos da UnB, comunidade acadêmica e demais interessados em jogos eletrônicos</td>
   </tr>
   <tr>
@@ -113,7 +113,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
   </tr>
   <tr>
     <td align="right"><b>que</b></td>
-    <td align="left">disponibiliza um ambiente de hospedagem e divulgação para downloads</td>
+    <td align="left">disponibiliza um ambiente de hospedagem e divulgação de jogos para downloads</td>
   </tr>
   <tr>
     <td align="right"><b>diferente de</b></td>
@@ -121,7 +121,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
   </tr>
   <tr>
     <td align="right"><b>nosso produto</b></td>
-    <td align="left">oferece uma forma prática de hospedar, divulgar e realizar downloads de jogos desenvolvidos na UnB sem fins lucrativos</td>
+    <td align="left">oferece uma maneira de hospedar, divulgar e realizar downloads de jogos desenvolvidos na UnB de forma gratuita.</td>
   </tr>
 </table>
 
@@ -415,7 +415,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 <p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário.
 
-<p align="justify"><b>A Plataforma de Jogos UnB</b> não terá fins lucrativos , será "limpa", visualmente, e direta, proporcionando ao usuário uma interação fácil e completa e uma proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
+<p align="justify"><b>A Plataforma de Jogos UnB</b> irá disponibilizar o conteúdo de forma gratuita , com boa usabilidade proporcionando ao usuário uma interação fácil e completa. A plataforma de jogos também irá gerar uma proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
 
 ### 4. Visão Geral do Produto
 
