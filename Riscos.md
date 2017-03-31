@@ -1,4 +1,11 @@
-# Riscos Negativos
+# Riscos do Projeto
+
+## Histórico de Revisões
+| Data | Versão | Descrição | Autores |
+|:----:|:------:|:---------:|:-------:|
+| 30/03/2017 | 0.1 | Criação dos Riscos | Arthur Temporim / Artur Bersan / Matheus Miranda/ Marcelo Herton |
+
+## Riscos Negativos
 | Identificador | Se | por conta | o impacto será |
 |:-------------:|:--:|:---------:|:--------------:|
 | RN01 | o cliente reclamar da qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. |
@@ -14,7 +21,7 @@
 | RN11 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento |
 | RN12 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto |
 
-# Riscos Positivos
+## Riscos Positivos
 | Identificador | Se | por conta | o impacto será |
 |:-------------:|:--:|:---------:|:--------------:|
 | RP01 | o design ficar com ótima usabilidade | da experiência em design de um integrante | uma melhor experiência do usuário |
