@@ -41,5 +41,9 @@ caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais,
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-03-Logar-no-sistema)
 =======
 
+<<<<<<< c67a8ff948cbe1449b93749a30f0da3c3382f03b
 [UC 01 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Visão)
 >>>>>>> Use cases specification
+=======
+[UC 01 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-01-Gerenciar-jogo)
+>>>>>>> [create] UC 01 specification (markdown)
