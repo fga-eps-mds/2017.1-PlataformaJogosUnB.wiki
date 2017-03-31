@@ -21,4 +21,4 @@ caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais,
 </p>
 
 
-[UC 01 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Visão)
+[UC 01 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-01-Gerenciar-jogo)
