@@ -1,22 +1,22 @@
-----------
+---
 ## Histórico  de Revisões
 
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
-| 21/03/2017 | 0.0 | Abertura do documento | Varley Silva |
-| 23/03/2017 | 0.1 | Adição do índice e dos tópicos 1, 2 e 3 | Letícia e Varley |
-| 23/03/2017 | 0.2 | Início da elaboração do tópico 8 | Ícaro e Vinícius |
-| 23/03/2017 | 0.3 | Início da elaboração do tópico 6 | João e Letícia |
-| 24/03/2017 |0.4 | Adição do tópico 5, revisão no diagrama de casos de uso e adição do sub-tópico 2.4 | Varley |
-| 24/03/2017 | 0.5 | Início da elaboração do tópico 7 | Thiago |
-| 26/03/2017 | 0.6 | Adição do tópico 6 | Victor |
-| 26/03/2017 | 0.7 | Ajustes no tópico 7 | Letícia |
-| 27/03/2017 | 0.8 | Descrição dos casos de uso | Letícia e Victor |
-| 27/03/2017 | 0.9 | Ajustes e Revisão do tópico 8 | Letícia e Victor |
-| 27/03/2017 | 1.0 | Ajuste revisão do tópico 4.3 | Rafael |
-| 28/03/2017 | 1.1 | Ajuste e revisão dos tópicos 2.2 e 4.1 | Varley |
-| 28/03/2017 | 1.2 | Reelaboração do tópico 7 (tamanho e desempenho) | Ícaro e João |
-| 28/03/2017 | 1.3 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
+| 21/03/2017 | 1.0 | Abertura do documento | Varley Silva |
+| 23/03/2017 | 1.1 | Adição do índice e dos tópicos 1, 2 e 3 | Letícia e Varley |
+| 23/03/2017 | 1.2 | Início da elaboração do tópico 8 | Ícaro e Vinícius |
+| 23/03/2017 | 1.3 | Início da elaboração do tópico 6 | João e Letícia |
+| 24/03/2017 | 1.4 | Adição do tópico 5, revisão no diagrama de casos de uso e adição do sub-tópico 2.4 | Varley |
+| 24/03/2017 | 1.5 | Início da elaboração do tópico 7 | Thiago |
+| 26/03/2017 | 1.6 | Adição do tópico 6 | Victor |
+| 26/03/2017 | 1.7 | Ajustes no tópico 7 | Letícia |
+| 27/03/2017 | 1.8 | Descrição dos casos de uso | Letícia e Victor |
+| 27/03/2017 | 1.9 | Ajustes e Revisão do tópico 8 | Letícia e Victor |
+| 27/03/2017 | 2.0 | Ajuste revisão do tópico 4.3 | Rafael |
+| 28/03/2017 | 2.1 | Ajuste e revisão dos tópicos 2.2 e 4.1 | Varley |
+| 28/03/2017 | 2.2 | Reelaboração do tópico 7 (tamanho e desempenho) | Ícaro e João |
+| 28/03/2017 | 2.2 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
 
 ----------
 ## Sumário

@@ -79,7 +79,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 
 <table style="width:100%">
   <tr>
-    <td align="right"><b>O problema</b></td>
+    <td align="right"><b>O problema é</b></td>
     <td align="left">a ausência de um local para  armazenar, disponibilizar para download e divulgar os jogos produzidos por algumas disciplinas da Universidade de Brasília</td>
   </tr>
   <tr>
@@ -100,7 +100,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 
 <table style="width:100">
   <tr>
-    <td align="right"><b>Para</b></td>
+    <td align="right"><b>para</b></td>
     <td align="left">os alunos da UnB, comunidade acadêmica e demais interessados em jogos eletrônicos</td>
   </tr>
   <tr>
@@ -108,7 +108,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
     <td align="left">necessitam de um local adequado para armazenar, divulgar e buscar os jogos desenvolvidos nas disciplinas</td>
   </tr>
   <tr>
-    <td align="right"><b>o</b></td>
+    <td align="right"><b>a</b></td>
     <td align="left"><b>Plataforma de Jogos da UnB</b> é uma plataforma web</td>
   </tr>
   <tr>
@@ -116,12 +116,12 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
     <td align="left">disponibiliza um ambiente de hospedagem e divulgação para downloads</td>
   </tr>
   <tr>
-    <td align="right"><b>Diferente de</b></td>
-    <td align="left">Github, Gitlab e/ou dispositivos pessoais de armazenamento</td>
+    <td align="right"><b>diferente de</b></td>
+    <td align="left">Gog e Steam</td>
   </tr>
   <tr>
-    <td align="right"><b>Nosso produto</b></td>
-    <td align="left">oferece uma forma prática de hospedar, divulgar e realizar downloads de jogos desenvolvidos na UnB.</td>
+    <td align="right"><b>nosso produto</b></td>
+    <td align="left">oferece uma forma prática de hospedar, divulgar e realizar downloads de jogos desenvolvidos na UnB sem fins lucrativos</td>
   </tr>
 </table>
 
@@ -141,7 +141,8 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 |:----:|---------|
 |Administrador da plataforma|Pessoa que fará o upload dos jogos na Plataforma, divulgando-o e disponibilizando-o para download, e verificará a submissão de novos jogos na plataforma.|
 |Comunidade Acadêmica|Alunos de graduação ou pós-graduação, professores envolvidos nas disciplinas de desenvolvimento de jogos e orientadores de trabalhos acadêmicos, que poderão utilizar a plataforma como ferramenta e/ou as estatísticas geradas por ela.|
-|Comunidade|Pessoas que irão realizar o download dos jogos. Poderão contribuir com os jogos caso desejem, já que o repositório (Git) dos jogos estará disponível.|
+|Jogador|Pessoas que irão realizar o download dos jogos. Poderão contribuir com os jogos caso desejem, já que o repositório (Git) dos jogos estará disponível.|
+|Interessado em desenvolvedores|Pessoa física ou jurídica que poderá utilizar a plataforma para contactar os desenvolvedores.|
 |Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pela correção de falhas nos jogos (“bugs”),  pelo melhoramento desses ao longo do tempo e/ou subsequente requisição para upload.
 
 #### 3.3 Ambiente de Usuário
@@ -166,7 +167,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 	<td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólio e Projetos de Software</td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Realizar o planejamento, monitorar e controlar o projeto,  resolver conflitos e auxiliar a equipe de desenvolvimento.<br></td>
 </tr>
 <tr>
@@ -199,7 +200,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 	<td>Estudantes da Universidade de Brasília, do campus do Gama matrículas na disciplina de MDS (Métodos de Desenvolvimento de Software).</td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Desenvolver, implementar, testar e implantar a aplicação.<br></td>
 </tr>
 <tr>
@@ -232,7 +233,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 	<td>Clientes especialistas em programação e mais especificamente em programação para games.</td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Designar os principais requisitos e as informações para elaboração do software<br></td>
 </tr>
 <tr>
@@ -266,7 +267,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 	<td>Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos</td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Desenvolver jogos, disponibilizar informações dos jogos para serem adicionados e divulgados na plataforma.<br></td>
 </tr>
 <tr>
@@ -298,7 +299,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 	<td>Usuários que desejam utilizar os dados gerados para a produção de artigos ou pesquisas científicas.</td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Obter os dados estatísticos do software.<br></td>
 </tr>
 <tr>
@@ -333,8 +334,8 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
-	<td> Fazer o download de jogos, feedback dos jogos.<br></td>
+ <th>Responsabilidades</th> 	
+	<td> Fazer o download de jogos e feedback dos jogos.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
@@ -367,7 +368,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </td>
 </tr>
 <tr>
- <th>Respondabilidades</th> 	
+ <th>Responsabilidades</th> 	
 	<td> Reportar falhas (“bugs”) encontradas nos jogos cadastrados na plataforma e realizar requisição para upload da versão melhorada.<br></td>
 </tr>
 <tr>
@@ -398,25 +399,15 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 #### 3.7 Alternativas e Concorrência
 
-##### 3.7.1 Repositórios do Github
-
-![Github](imagem/github_page.png)
-
-<p align="justify">O Github é uma plataforma web, open source, das mais utilizadas para versionamento e desenvolvimento conjunto de software. Com ele, pode-se realizar, de forma gratuita, upload de arquivos, documentos e conteúdos de projetos para um repositório remoto, permitindo um melhor controle e gestão de versões. Atualmente, depois de desenvolvidos, uma parte dos jogos é deixada disponível para a comunidade apenas através de forges como o git.
-
-<p align="justify">Dessa forma, os jogos não adquirem grande visibilidade porque, no geral, ela é utilizada apenas por desenvolvedores e similares. Outro ponto a se considerar é a falta de praticidade para encontrar, baixar e instalar os jogos desenvolvidos, visto que é necessário muito conhecimento técnico além de que os jogos não ficam centralizados de forma que a navegação entre eles seja uma tarefa simples.
-
-<p align="justify">A <b>Plataforma de Jogos UnB</b> proporcionará um ambiente específico para os jogos, de fácil navegação e utilização, permitindo o download rápido e interativo dos instaladores dos jogos para os mais diversos usuários, tanto desenvolvedores como qualquer usuário interessado em jogos eletrônicos.
-
-##### 3.7.2 GOG
+##### 3.7.1 GOG
 
 ![GOG.COM](imagem/gog_page.png)
 
 <p align="justify">O GOG.com é uma plataforma de distribuicao digital de jogos e filmes. A plataforma disponibiliza um grande acervo que os usuários podem baixar diretamente nos seus computadores.
 
-<p align="justify">Diferentemente do GOG, a <b>Plataforma de Jogos UnB</b> disponibilizará gratuitamente todos os jogos, além de divulgar os repositórios oficiais dos jogos disponibilizados para exploração dos códigos-fonte.. Embora possua alguns jogos gratuitos, não apresenta uma real concorrência à proposta que a <b>Plataforma de Jogos UnB</b> oferece, visto que essa possui proximidade com a comunidade acadêmica e maior facilidade de inserção de jogos criados, incentivando a produção local (interna ao ambiente acadêmico).
+<p align="justify">Diferentemente do GOG, a <b>Plataforma de Jogos UnB</b> disponibilizará gratuitamente todos os jogos, além de divulgar os repositórios oficiais dos jogos disponibilizados para exploração dos códigos-fonte. Embora possua alguns jogos gratuitos, não apresenta uma real concorrência à proposta que a <b>Plataforma de Jogos UnB</b> oferece, visto que essa possui proximidade com a comunidade acadêmica e maior facilidade de inserção de jogos criados, incentivando a produção local (interna ao ambiente acadêmico).
 
-##### 3.7.3 Steam
+##### 3.7.2 Steam
 
 ![Steam](imagem/steam_page.png)
 
@@ -424,7 +415,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 <p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário.
 
-<p align="justify"><b>A Plataforma de Jogos UnB</b> será "limpa", visualmente, e direta, proporcionando ao usuário uma interação fácil e completa. Outra diferença do sistema é a proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
+<p align="justify"><b>A Plataforma de Jogos UnB</b> não terá fins lucrativos , será "limpa", visualmente, e direta, proporcionando ao usuário uma interação fácil e completa e uma proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
 
 ### 4. Visão Geral do Produto
 
