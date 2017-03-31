@@ -1,6 +1,6 @@
-#Especificação de casos de uso
+# Especificação de casos de uso
 
-##Histórico de revisões 
+## Histórico de revisões 
 
 | Data             | Versão              | Descrição            |  Autor   				     |
 |:----------------:|:-------------------:|:--------------------:|:--------------------------:|
@@ -9,7 +9,7 @@
 | 27/03/2017       | 3.0                 | Logar no sistema     | Ícaro/João Robson/Vinícius |
 
 
-##Introdução
+## Introdução
 <p align="justify">
 
 

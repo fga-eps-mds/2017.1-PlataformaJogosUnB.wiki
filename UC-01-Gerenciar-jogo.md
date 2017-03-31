@@ -1,4 +1,4 @@
-##UC - 01 Gerenciar Jogo
+## UC - 01 Gerenciar Jogo
 
 
 ### 1 - Descrição 
@@ -34,7 +34,7 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 8. O caso de uso se encerra.
 
 #### 4.2 - Fluxos Alternativos
-#####[FA01] - Excluir jogo.
+##### [FA01] - Excluir jogo.
 1. O usuário seleciona o jogo que irá excluir.
 2. O sistema abre a página do jogo.
 3. Usuário seleciona a opção de excluir o jogo.
@@ -42,7 +42,7 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 5. O usuário aceita os termos.
 6. O caso de uso é encerrado.
 
-#####[FA02] - Atualizar jogo.
+##### [FA02] - Atualizar jogo.
 1. O Usuário seleciona o jogo que irá editar.
 2. O sistema abre a página do jogo com os campos preenchidos.
 3. O Usuário seleciona a opção de atualizar o jogo.
@@ -54,13 +54,13 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 
 ### 5 - Fluxo de Exceção
 
-#####[FE01] - Campo em branco
+##### [FE01] - Campo em branco
 <p aling="justify">
 No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os campos requisitados. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
 
 </p>
 
-#####[FE02] - Dados inválidos
+##### [FE02] - Dados inválidos
 
 <p aling="justify">
 No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
@@ -68,7 +68,7 @@ No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os ca
 </p>
 
 ### 6. Regras de Negócio
-#####[RN01] - Dados de cadastro/atualização do jogo
+##### [RN01] - Dados de cadastro/atualização do jogo
 
 
 | Nome do campo                   | Formato                                | Obrigatoriedade      |   
