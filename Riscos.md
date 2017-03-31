@@ -59,7 +59,7 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
 <table>
   <tr>
     <td>
-      <center><h3>**FORÇAS**</h3></center>
+      <center><h3>FORÇAS</h3></center>
       <p>
       cliente técnico
       <p>
@@ -73,10 +73,9 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
       <p>
       Equipe de desenvolvimento com rápida absorção de conhecimento
       <p>
-
     </td>
     <td>
-      <center><h3>**OPORTUNIDADES**</h3></center>
+      <center><h3>OPORTUNIDADES</h3></center>
       <p>
       Infraestrutura do LAPPIS disponível para implantar o Software
       <p>
@@ -90,7 +89,7 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
   </tr>
   <tr>
     <td>
-      <center><h3>**FRAQUEZAS**</h3></center>
+      <center><h3>FRAQUEZAS</h3></center>
       <p>
       Integração da equipe de desenvolvimento
       <p>
@@ -101,7 +100,7 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
       Equipe de Gerência sem experiência com gerênciamento
     </td>
     <td>
-    <center><h3>**AMEAÇAS**</h3></center>
+    <center><h3>AMEAÇAS</h3></center>
     <p>
     Mudança no calendário
     <p>
