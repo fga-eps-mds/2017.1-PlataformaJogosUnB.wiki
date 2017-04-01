@@ -3,6 +3,7 @@
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de custos    | Artur Bersan  |
 | 28/03/2017 | 0.1    | Definindo as saídas e refinando as entradas    | Artur Bersan  |
 | 28/03/2017 | 1.0    | Modularizando o documento    | Artur Bersan  |
+| 01/04/2017 | 1.1    | Refatorando treinamentos e recursos humanos    | Artur Bersan  |
 
 ## Sumário
 1. [Entradas](#1-entradas)
