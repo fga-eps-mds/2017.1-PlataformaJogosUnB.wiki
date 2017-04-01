@@ -35,11 +35,11 @@
 
 #### 1.1 Finalidade
 
-<p align="justify">Este documento apresenta uma visão geral e abrangente da arquitetura do sistema, além de utilizar uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+<p align="justify">Este documento apresenta uma visão geral e abrangente da arquitetura do sistema, além de utilizar uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema e trazer uma melhor compreensão dos requisitos e forma do projeto.
 
 #### 1.2 Escopo
 
-<p align="justify">A Plataforma de Jogos da UnB  tem como foco solucionar problemas enfrentados pelos alunos e professores da UnB relacionados às disciplinas de desenvolvimento de jogos, os quais são entregues ao final da disciplina. Dentre os problemas atualmente enfrentados, temos a ausência de um local ideal para disponibilização desses jogos e a consequente falta de divulgação dos mesmos. Dessa forma, este documento rege os paradigmas arquiteturais que serão aplicados no software, além de dar uma visão abrangente do comportamento da Plataforma de Jogos da UnB, explorando seus aspectos e peculiaridades e explicitando as tecnologias utilizadas.
+<p align="justify">A Plataforma de Jogos da UnB  tem como foco solucionar problemas enfrentados pelos alunos e professores da UnB relacionados às disciplinas de desenvolvimento de jogos, os quais são entregues ao final da disciplina. Dentre os problemas atualmente enfrentados, temos a ausência de um local ideal para disponibilização desses jogos e a consequente falta de divulgação dos mesmos. Dessa forma, este documento rege os paradigmas arquiteturais que serão aplicados no software, além de dar uma visão abrangente do comportamento da Plataforma de Jogos da UnB, explorando seus aspectos e peculiaridades, explicitando as tecnologias utilizadas e também auxiliará na objetividade do desenvolvimento.
 
 #### 1.3 Definições, acrônimos e abreviações
 
@@ -125,7 +125,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 | Atores | Descrição |
 |:----:|---------|
 | Jogador | O jogador consumirá os serviços providos pela plataforma e alimentará a plataforma com comentários, avaliações e relatos de bugs dos jogos. |
-| Administrador |  O administrador irá gerenciar os jogos e manter o perfil de administrador dentro da plataforma. Além de poder consumir os serviços da plataforma e poder fazer avaliações e relatos dos bugs dos jogos.|
+| Administrador |  O administrador irá gerenciar os jogos, manterá o perfil de administrador da plataforma, além de poder consumir os serviços da plataforma e poder fazer avaliações e relatos dos bugs dos jogos.|
 | Verificador | O verificador irá inspecionar o jogo baixado e exibir um selo de segurança.|
 | OAoth API |O OAuth autorizará o acesso das informações do jogador os identificando sem requisitar senhas e autenticará o jogador para avaliar e comentar jogos.|
 
