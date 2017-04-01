@@ -22,6 +22,8 @@ O usuário estará logado, possui acesso a todas as áreas do sistema.
 <p align="justify">
 O fluxo principal inicia quando o usuário administrador abre a página do site.
 </p>
+
+
 1. Usuário clica no botão que o redireciona para a tela de login.
 2. Na tela de login, serão requisitados o _e-mail_ e senha do usuário.
 3. O usuário preenche todos os campos. [RN01][FA01]
@@ -44,6 +46,7 @@ O fluxo principal inicia quando o usuário administrador abre a página do site.
 3. O caso de uso é encerrado.
 
 #### 4.3 - Fluxo de Exceção
+
 ##### [FE01] - Validação de dados.
 <p align="justify">
 No passo 4 do fluxo principal, o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo 3.

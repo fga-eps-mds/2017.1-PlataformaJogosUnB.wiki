@@ -5,6 +5,7 @@
 <p align="justify"> 
 Este caso de uso é destinado ao usuário administrador que quer gerenciar os jogos da plataforma. Permite o usuário administrador cadastrar, atualizar e excluir jogos da plataforma.  
 </p>
+
 ### 2 - Atores 
 Administrador. 
 
@@ -14,6 +15,7 @@ Administrador.
 <p align="justify">
 Caso o usuário queira atualizar, adicionar ou excluir um jogo, é necessário que o administrador esteja cadastrado na plataforma.
 </p>
+
 #### 3.2 - Pós-condições
 
 Ao final desse caso de uso, o jogo deverá ter sido devidamente inserido, atualizado ou deletado da plataforma.
@@ -59,7 +61,6 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 
 #### 4.3 - Fluxo de Exceção
 
-
 ##### [FE01] - Campo em branco
 
 <p aling="justify">
@@ -74,7 +75,6 @@ No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os ca
 No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
 
 </p>
-
 
 ### 5 - Regras de Negócio
 
