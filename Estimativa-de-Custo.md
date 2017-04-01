@@ -37,8 +37,6 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 3. Treinamentos
 
-As técnicas utilizadas para estimar o custo total serão a `estimativa paramétrica` representada pela coleta de horas trabalhadas, `Bottom-Up` representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas. 
-
 #### Desenvolvimento
 
 | Integrante | Tempo realizado | Custo/hora | Custo total |
