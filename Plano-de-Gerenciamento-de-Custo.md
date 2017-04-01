@@ -35,6 +35,7 @@ O preço da mão de obra gasta no projeto será calculada com base no custo anua
 
 ### 1.4 Técnicas mais utilizadas
 Essa seção será para estimar o custo da implementação, da definição de arquitetura, levantamento de requisitos e gerenciamento.
+
 As técnicas utilizadas para estimar o custo total serão a estimativa paramétrica representada pela coleta de horas trabalhadas, Bottom-Up representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(treinamentos ou implementação ou definição de arquitetura ou levantamento de requisitos ou gerenciamento), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas.
 
 ### 1.5 Informações gerais
