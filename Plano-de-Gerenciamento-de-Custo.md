@@ -22,12 +22,14 @@ As técnicas utilizadas para definir como será estimado o custo de levantamento
 Para a analise do custo do escopo do projeto, será utilizado a técnica `opinião especializada` que irá tomar como base projetos anteriores descritos na disciplina para ter a projeção da quantidade de horas gastas para as funcionalidades em geral junto com a `estimativas de três pontos` que ajudará a dar precisão à estimativa. O peso para a estimativa de 3 pontos será de:
 
 `Mais provável (cM) = 3`
+
 `Otimista (cO) = 1`
+
 `Pessimista (cP) = 2`
 
 Calculo final:
 
-(cM*3) + c0 + (cP*2) / 5 
+`(cM*3) + c0 + (cP*2) / 5 `
 
 ### 1.2 Linha de base do cronograma
 Essa seção será pra definir quando cada custo irá ocorrer no projeto.
