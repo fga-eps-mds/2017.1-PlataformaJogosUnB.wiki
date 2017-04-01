@@ -14,9 +14,7 @@
 <p align="justify">
 
 
-Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar 
-detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis 
-caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
+Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
 
 
 </p>
