@@ -34,7 +34,8 @@ As técnicas utilizadas para definir como será estimado o custo do treinamento 
 O preço da mão de obra gasta no projeto será calculada com base no custo anual de cada aluno da UnB e feito uma relação entre a quantidade de crédito necessário para se terminar o curso e a quantidade de horas gasta por crédito em aula. 
 
 ### 1.4 Técnicas mais utilizadas
-As técnicas utilizadas para estimar o custo total serão a estimativa paramétrica representada pela coleta de horas trabalhadas, Bottom-Up representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas.
+Essa seção será para estimar o custo da implementação, da definição de arquitetura, levantamento de requisitos e gerenciamento.
+As técnicas utilizadas para estimar o custo total serão a estimativa paramétrica representada pela coleta de horas trabalhadas, Bottom-Up representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(treinamentos ou implementação ou definição de arquitetura ou levantamento de requisitos ou gerenciamento), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas.
 
 ### 1.5 Informações gerais
 Essa seção irá definir os gastos gerais do projeto. Será analisado o preço por se adquirir um computador pessoal com configurações necessárias para desenvolver o projeto e gastos com transporte. Gasto com rede de internet e a hospedagem do projeto em um servidor não serão analisadas por serem gastos que serão disponibilizados pela UnB e a infra do Lappis.
