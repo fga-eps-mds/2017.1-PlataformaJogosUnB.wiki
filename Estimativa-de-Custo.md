@@ -14,7 +14,7 @@
 5. [Definição de arquitetura]
 6. [Implementação]
 7. [Gerenciamento]
-8. [Análise de reservas]
+8. [Estimativa de custo de riscos]
 
 ### 1. Recursos humanos
 
