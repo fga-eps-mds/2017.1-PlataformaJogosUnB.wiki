@@ -20,20 +20,16 @@ Essa seção será pra definir quando cada custo irá ocorrer no projeto.
 ### 1.3 Fatores ambientais do projeto e da equipe
 Essa seção irá tratar de todos os fatores relacionados a qualidade técnica dos envolvidos e recursos humanos do projeto.
 
-#### 1.3.2 Equipe de desenvolvimento
-Será analisado o tempo de treinamento com a tecnologia python com o framework django, e as demais tecnologias que são necessárias para o desenvolver do projeto como todo.
+#### Treinamentos
 
-#### 1.3.3 Equipe de gerenciamento
-Apesar da equipe ser mais experiente em relação a equipe de desenvolvimento, também será analisado o tempo gasto com estudo da tecnologia, com a preparação de treinamentos e estudo com tecnologias para gerenciamento de software.
+As técnicas utilizadas para estimar o custo total serão a estimativa paramétrica representada pela coleta de horas trabalhadas, Bottom-Up representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(Treinamentos), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas.
 
-#### 1.3.1 Cliente
-Pelo cliente ser bastante técnico, o levantamento de requisitos será realizado com o tempo reduzido.
+#### Recursos humanos
+
+O preço da mão de obra gasta no projeto será calculada com base custo anual de cada aluno da UnB e feito uma relação entre a quantidade de crédito necessário para se terminar o curso e a quantidade de horas gasta por crédito em aula. 
 
 ### 1.4 Informações gerais
-Essa seção irá definir os gastos gerais do projeto, tais como gasto com rede de internet, hospedagem do projeto em um servidor e etc.
-
-### 1.5 Definição de processos organizacionais
-Para analisar o custo de mão de obra gasta no projeto, será definido o valor da hora de trabalho de cada membro envolvido da equipe de desenvolvimento e gestão no projeto e analisado as horas trabalhadas por esses membros.
+Essa seção irá definir os gastos gerais do projeto. Será analisado o preço por se adquirir um computador pessoal com configurações necessárias para desenvolver o projeto e gastos com transporte. Gasto com rede de internet e a hospedagem do projeto em um servidor não serão analisadas por serem gastos que serão disponibilizados pela UnB e a infra do Lappis.
 
 ## 2 Saídas
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
