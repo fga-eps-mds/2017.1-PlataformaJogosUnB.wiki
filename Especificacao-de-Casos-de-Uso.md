@@ -14,7 +14,13 @@
 <p align="justify">
 
 
+<<<<<<< 3564e8370d4fe9061820c1165c85ea56e00cf783
 Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
+=======
+Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar 
+detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis 
+caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
+>>>>>>> update use cases specification
 
 </p>
 
@@ -24,6 +30,7 @@ Esse documento tem como finalidade demonstrar as sequências de ações realizad
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-02-Gerenciar-jogo)
 <br>
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-03-Logar-no-sistema)
+<<<<<<< 3564e8370d4fe9061820c1165c85ea56e00cf783
 
 
 
@@ -38,4 +45,6 @@ Esse documento tem como finalidade demonstrar as sequências de ações realizad
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-02-Gerenciar-jogo)
 <br>
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-03-Logar-no-sistema)
+>>>>>>> update use cases specification
+=======
 >>>>>>> update use cases specification
