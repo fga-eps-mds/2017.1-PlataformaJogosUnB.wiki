@@ -121,13 +121,49 @@ Os principais riscos identificados para o planejamento deste projeto foram.
 ## 8 - Resumo do cronograma de marcos
 Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
 
+* (07/03/2017) Abertura do projeto: data em que foi iniciado o projeto.
+
 * (22/04/2017) Release 1: será entregue uma versão já funcional do produto e toda documentação necessária para sua produção.
 
-* (26/06) Release 2 será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
+* (20/06/2017) Release 2 será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
 
 ## 9 - Resumo do orçamento
 
-O custo estimado do projeto é de X mil reais
+O custo do projeto foi estimado considerando o custo médio anual de um aluno da universidade de brasília. O custo anual de um aluno declarado pela UnB é de R$: 11020,00, e considerando que ele em um semestre normal no curso de engenharia de software faça uma média de 24 créditos em um semestre, no ano ele teria realizado então 48 créditos.
+
+De acordo com as linhas de base do cronograma, o projeto terá um total de 15 semanas de execução, sendo o seu início dia 07 de Março de 2017 e com a entrega dia 20 de Junho de 2017. Cada integrante da equipe de desenvolvimento e gerenciamento do projeto deverá trabalhar 13 horas semanais no desenvolvimento de suas atividades.
+
+A tabela abaixo apresenta o custo por hora de um aluno:
+
+|Nome|Valor|Fórmula|
+|-|-|-|
+|**Custo Anual**|R$: 11.020,00| - |
+|**Créditos anuais**|48| crédito médio por semestre * 2 |
+|**Crédito por hora**| 15 | Cada crédito é equivalente a 15 horas no semestre |
+|**Horas gasta no ano**|720| Créditos anuais * Crédito por hora |
+|**Custo por hora**|R$: 15,30| Custo anual / Horas gasta no ano|
+
+Considerando que o membro da equipe irá trabalhar 13 horas semanais e que há um total de 15 semanas para o projeto, cada membro terá trabalhado um total de 195 horas ao final do projeto. Para a Release 1 serão 70 horas e até a Release 2 serão gastas 115 horas, já os coachs que são alunos de consultoria trabalharão apenas 2 horas por semana, 30 horas ao final do projeto. A tabela abaixo apresenta o resumo dos cálculos realizados.
+
+|Nome|Valor|Fórmula|
+|----|-----|-------|
+|**Semanas**|15|( Data fim do projeto - Data início do projeto ) / 7|
+|**Horas semanais trabalhadas**|13| - |
+|**Semanas até Release 1**|6|(Data release 1 - Data início projeto) / 7|
+|**Semanas até Release 2**|9|(Data fim do projeto - Data data início R1) / 7|
+|**Horas total: no projeto, Release 1, Release 2**|195, 80, 115| (Semanas * 13)|
+|**Coachs**|30| (Hora por semana * 2 ) |
+
+O custo médio de notebooks foi avaliado de acordo com a seguinte especificação: intel core i3u quinta geração x64, memória ram 4 GB DDR4, disco rígido 500 GB, placa de rede com suporte a Wireless, o valor desta máquina foi de R$: 2.000,00
+
+A partir destas informações foram calculados os seguintes valores do projeto.
+
+|Nome|Valor|
+|**Custo aluno**|R$: 2.984,00|
+|**Custo total com recursos humanos**|R$: 38.788,58|
+|**Custo coachs**|R$: 918,33|
+|**Custo aquisição**|R$: 26.000,00|
+|**Custo de base**|R$: 65.258,75|
 
 ## 10 - Premissas
 
