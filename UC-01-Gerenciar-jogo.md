@@ -5,6 +5,7 @@
 <p align="justify"> 
 Este caso de uso é destinado ao usuário administrador que quer gerenciar os jogos da plataforma. Permite o usuário administrador cadastrar, atualizar e excluir jogos da plataforma.  
 </p>
+
 ### 2 - Atores 
 Administrador. 
 
@@ -14,6 +15,7 @@ Administrador.
 <p align="justify">
 Caso o usuário queira atualizar, adicionar ou excluir um jogo, é necessário que o administrador esteja cadastrado na plataforma.
 </p>
+
 #### 3.2 - Pós-condições
 
 Ao final desse caso de uso, o jogo deverá ter sido devidamente inserido, atualizado ou deletado da plataforma.
