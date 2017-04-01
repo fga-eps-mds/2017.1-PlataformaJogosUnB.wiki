@@ -12,8 +12,8 @@
 3. [Treinamentos](#3-treinamentos)
 4. [Levantamento de requisitos]
 5. [Definição de arquitetura]
-6. [Implementação]
-7. [Gerenciamento]
+6. [Gerenciamento]
+7. [Implementação]
 8. [Estimativa de custo de riscos]
 
 ### 1. Recursos humanos
@@ -61,3 +61,80 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Eduardo | | | |
 
 ### 4. Levantamento de requisitos
+
+#### Desenvolvimento
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Varlei | | | |
+| Ícaro | | | |
+| João | | | |
+| Letícia | | | |
+| Rafael | | | |
+| Thiago | | | |
+| Victor | | | |
+| Vinícius | | | |
+
+#### Gestão
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Artur Bersan | | | |
+| Arthur Temporim | | | |
+| Matheus | | | |
+| Marcelo | | | |
+| Eduardo | | | |
+
+#### 5. Definição de arquitetura
+
+#### Desenvolvimento
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Varlei | | | |
+| Ícaro | | | |
+| João | | | |
+| Letícia | | | |
+| Rafael | | | |
+| Thiago | | | |
+| Victor | | | |
+| Vinícius | | | |
+
+#### Gestão
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Artur Bersan | | | |
+| Arthur Temporim | | | |
+| Matheus | | | |
+| Marcelo | | | |
+| Eduardo | | | |
+
+### 6. Gerenciamento
+
+#### Desenvolvimento
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Varlei | | | |
+| Ícaro | | | |
+| João | | | |
+| Letícia | | | |
+| Rafael | | | |
+| Thiago | | | |
+| Victor | | | |
+| Vinícius | | | |
+
+#### Gestão
+
+| Integrante | Tempo realizado | Custo/hora | Custo total |
+|------------|-----------------|------------|-------------|
+| Artur Bersan | | | |
+| Arthur Temporim | | | |
+| Matheus | | | |
+| Marcelo | | | |
+| Eduardo | | | |
+
+### 7. Implementação
+
+### 8. Estimativa de custo de riscos
