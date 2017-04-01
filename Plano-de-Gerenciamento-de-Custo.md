@@ -52,7 +52,19 @@ As técnicas utilizadas para estimar o custo total serão a estimativa paramétr
 Essa seção irá definir os gastos gerais do projeto. Será analisado o preço por se adquirir um computador pessoal com configurações necessárias para desenvolver o projeto e gastos com transporte. Gasto com rede de internet e a hospedagem do projeto em um servidor não serão analisadas por serem gastos que serão disponibilizados pela UnB e a infra do Lappis.
 
 ### 1.6 Estimativa de custo de riscos
-Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos.
+Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
+
+`quantificação do impacto*quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido`
+
+Tendo como um exemplo um risco com os seguintes dados:
+
+quantificação do impacto: `baixo`
+quantificação da probabilidade: `baixa`
+tempo ou recurso para recuperar o risco ocorrido: `30 horas de trabalho`
+
+Resultado:
+
+`0.2*0.2*(30*15.3) = 18,36`
 
 ## 2 Saídas
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
