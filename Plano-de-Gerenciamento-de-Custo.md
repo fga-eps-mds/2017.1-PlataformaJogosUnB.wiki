@@ -19,7 +19,15 @@ Com base nos dados do projeto definido pelos [requisitos](https://github.com/fga
 As técnicas utilizadas para definir como será estimado o custo de levantamento de requisitos será no tópico [1.4](#14-t%C3%A9cnicas-mais-utilizadas).
 
 #### Estimativa de implementação
-Para a analise do custo do escopo do projeto, será utilizado a técnica `opinião especializada` que irá tomar como base projetos anteriores descritos na disciplina para ter a projeção da quantidade de horas gastas para as funcionalidades em geral junto com a `estimativas de três pontos` que ajudará a dar precisão à estimativa.
+Para a analise do custo do escopo do projeto, será utilizado a técnica `opinião especializada` que irá tomar como base projetos anteriores descritos na disciplina para ter a projeção da quantidade de horas gastas para as funcionalidades em geral junto com a `estimativas de três pontos` que ajudará a dar precisão à estimativa. O peso para a estimativa de 3 pontos será de:
+
+`Mais provável (cM) = 3`
+`Otimista (cO) = 1`
+`Pessimista (cP) = 2`
+
+Calculo final:
+
+(cM*3) + c0 + (cP*2) / 5 
 
 ### 1.2 Linha de base do cronograma
 Essa seção será pra definir quando cada custo irá ocorrer no projeto.
@@ -40,6 +48,9 @@ As técnicas utilizadas para estimar o custo total serão a estimativa paramétr
 
 ### 1.5 Informações gerais
 Essa seção irá definir os gastos gerais do projeto. Será analisado o preço por se adquirir um computador pessoal com configurações necessárias para desenvolver o projeto e gastos com transporte. Gasto com rede de internet e a hospedagem do projeto em um servidor não serão analisadas por serem gastos que serão disponibilizados pela UnB e a infra do Lappis.
+
+### 1.6 Estimativa de custo de riscos
+Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos.
 
 ## 2 Saídas
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
