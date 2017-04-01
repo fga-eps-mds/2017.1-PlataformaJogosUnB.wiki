@@ -29,7 +29,7 @@ Para a analise do custo do escopo do projeto, será utilizado a técnica `opini�
 
 Calculo final:
 
-`(cM*3) + c0 + (cP*2) / 5 `
+`((cM*3) + c0 + (cP*2)) / 5 `
 
 ### 1.2 Linha de base do cronograma
 Essa seção será pra definir quando cada custo irá ocorrer no projeto.
