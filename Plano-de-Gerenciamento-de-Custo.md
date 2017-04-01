@@ -56,13 +56,15 @@ Para definir como estimar os custos gerados através dos riscos do projeto será
 
 `quantificação do impacto*quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido`
 
-Tendo como um exemplo um risco com os seguintes dados:
+#### Tendo como um exemplo um risco com os seguintes dados:
 
 quantificação do impacto: `baixo`
+
 quantificação da probabilidade: `baixa`
+
 tempo ou recurso para recuperar o risco ocorrido: `30 horas de trabalho`
 
-Resultado:
+##### Resultado:
 
 `0.2*0.2*(30*15.3) = 18,36`
 
