@@ -12,7 +12,7 @@
 | 21/03/2017 | 1.8 | Adição das referências bibliográficas e requisito de desempenho | Varley Silva |
 | 21/03/2017 | 1.9 | Resumo dos envolvidos e correções 3.4.2, 3.5.2 | Thiago Pereira |
 | 23/03/2017 | 2.0 | Revisão Final do Documento | Victor Leite, Ícaro Pires |
-
+|31/03/2017| 2.1| Revisões gerais| Thiago |
 ----------
 ## Sumário
 [1. Introdução](#1-introdução)  
@@ -21,7 +21,8 @@
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)  
 [5. Recursos do Produto](#5-recursos-do-produto)  
 [6. Restrições](#6-restrições)  
-[7. Requisitos Não-Funcionais](#7-requisitos-não-funcionais)  
+[7. Requisitos Não-Funcionais](#7-requisitos-não-funcionais)
+
 
 ----------
 
