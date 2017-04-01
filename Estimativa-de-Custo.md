@@ -10,11 +10,11 @@
 1. [Recursos humanos](#1-recursos-humanos)
 2. [Custos gerais](#2-custo-gerais)
 3. [Treinamentos](#3-treinamentos)
-4. [Levantamento de requisitos]
-5. [Definição de arquitetura]
-6. [Gerenciamento]
-7. [Implementação]
-8. [Estimativa de custo de riscos]
+4. [Levantamento de requisitos](#4-levantamento-de-requisitos)
+5. [Definição de arquitetura](#5-defini%C3%A7%C3%A3o-de-arquitetura)
+6. [Gerenciamento](#6-gerenciamento)
+7. [Implementação](#7-implementa%C3%A7%C3%A3o)
+8. [Estimativa de custo de riscos](#8-estimativa-de-custo-de-riscos)
 
 ### 1. Recursos humanos
 
@@ -85,7 +85,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Marcelo | | | |
 | Eduardo | | | |
 
-#### 5. Definição de arquitetura
+### 5. Definição de arquitetura
 
 #### Desenvolvimento
 
