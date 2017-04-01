@@ -11,6 +11,7 @@
 
 
 ## Introdução
+<<<<<<< 283f42cf64607d7ff21b36c7e5897f4a1e81bcfc
 <p align="justify">
 
 
@@ -24,6 +25,12 @@ caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais,
 
 </p>
 
+=======
+
+<p align="justify">Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
+
+
+>>>>>>> new change in paragraph of UC specification
 ----------
 <<<<<<< 3725e335ced2397c101dac8e746060d248bfd004
 <<<<<<< 0d298dc84bd56c51f21cc160a325e1619abda8df
