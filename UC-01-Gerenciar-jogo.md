@@ -1,25 +1,26 @@
 ##UC - 01 Gerenciar Jogo
 
 
-### 1 - Descrição 
+### 1 - Descrição
+<p align="justify"> 
 Este caso de uso é destinado ao usuário administrador que quer gerenciar os jogos da plataforma. Permite o usuário administrador cadastrar, atualizar e excluir jogos da plataforma.  
-
+</p>
 ### 2 - Atores 
 Administrador. 
 
 ### 3 - Condições
 
 #### 3.1 - Pré-condições
-
+<p align="justify">
 Caso o usuário queira atualizar, adicionar ou excluir um jogo, é necessário que o administrador esteja cadastrado na plataforma.
-
+</p>
 #### 3.2 - Pós-condições
 
 Ao final desse caso de uso, o jogo deverá ter sido devidamente inserido, atualizado ou deletado da plataforma.
 
 ### 4 - Fluxo de Eventos 
 #### 4.1 - Fluxo Principal
-<p>
+<p align="justify">
 O fluxo principal inicia quando o usuário administrador seleciona a opção de gerenciar jogo.
 </p>
 
@@ -52,7 +53,7 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 7. O usuário aceita os termos.
 8. O caso de uso é encerrado.
 
-### 5 - Fluxo de Exceção
+#### 4.3 - Fluxo de Exceção
 
 #####[FE01] - Campo em branco
 <p aling="justify">
@@ -67,8 +68,16 @@ No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os ca
 
 </p>
 
+<<<<<<< 92af4c4af1f4825761a6c72a7834112072873c54
 ### 6. Regras de Negócio
 #####[RN01] - Dados de cadastro/atualização do jogo
+=======
+
+### 5 - Regras de Negócio
+
+##### [RN01] - Dados de cadastro/atualização do jogo
+
+>>>>>>> [update] UC 01 specification (markdown)
 
 
 | Nome do campo                   | Formato                                | Obrigatoriedade      |   
