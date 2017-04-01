@@ -19,6 +19,7 @@ Esse documento tem como finalidade demonstrar as sequências de ações realizad
 </p>
 
 ----------
+<<<<<<< 0d298dc84bd56c51f21cc160a325e1619abda8df
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-02-Gerenciar-jogo)
 <br>
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-03-Logar-no-sistema)
@@ -28,3 +29,7 @@ Esse documento tem como finalidade demonstrar as sequências de ações realizad
 
 
 
+=======
+[UC 01 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-01-Gerenciar-jogo)
+[UC 02 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-02-Logar-no-sistema)
+>>>>>>> [update 2] use cases specification (markdown)
