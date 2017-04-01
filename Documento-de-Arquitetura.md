@@ -19,6 +19,8 @@
 | 28/03/2017 | 2.3 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
 | 31/03/2017 | 2.4 | Revisões gerais| Thiago |
 -----------
+|
+
 ## Sumário
 [1. Introdução](#1-introdução)  
 [2. Representação da Arquitetura](#2-repressentação-da-arquitetura)  
