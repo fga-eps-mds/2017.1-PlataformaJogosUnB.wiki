@@ -6,6 +6,7 @@ Este documento contém os Riscos levantados no projeto.
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
 | 30/03/2017 | 0.1 | Criação dos Riscos | Arthur Temporim / Artur Bersan / Matheus Miranda/ Marcelo Herton |
+| 02/04/2017 | 1.0 | SWOT e EAR adicionados | Arthur Temporim / Artur Bersan / Matheus Miranda/ Marcelo Herton |
 
 ## 1. Riscos Negativos
 
