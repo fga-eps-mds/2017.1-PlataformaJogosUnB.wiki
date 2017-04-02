@@ -1,6 +1,3 @@
-## UC02 - Gerenciar Jogo
-
-
 ### 1 - Descrição
 <p align="justify"> 
 Este caso de uso é destinado ao usuário administrador que quer gerenciar os jogos da plataforma. Permite o usuário administrador cadastrar, atualizar e excluir jogos da plataforma.  
