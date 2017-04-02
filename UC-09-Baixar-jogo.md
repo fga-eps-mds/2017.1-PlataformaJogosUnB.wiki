@@ -52,7 +52,7 @@ Uma mensagem de aviso informando a existência de vírus aparece e o jogador sel
 O download não é completado e o jogo não é salvo no computador do jogador.
 
 ### 5 - Regras de Negócio
-#####[RN01] - Dados de login
+##### [RN01] - Dados de login
 
 | Nome do campo                   | Formato         | Obrigatoriedade      |   
 |:-------------------------------:|:---------------:|:--------------------:|
