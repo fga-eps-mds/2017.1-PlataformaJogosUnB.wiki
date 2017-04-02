@@ -14,7 +14,11 @@
 
 
 ----------
+<<<<<<< a7f968eaa970f3d673e5bc07535a71655db5cc4a
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
+=======
+[UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02‐Gerenciar-jogo.md)
+>>>>>>> replace UC02 file
 <br>
 <br>
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC03--‐--Logar-no-sistema)
