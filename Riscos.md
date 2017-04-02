@@ -65,7 +65,7 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
     <td>
       <center><h3>FORÇAS</h3></center>
       <p>
-      cliente técnico
+      Cliente técnico
       <p>
       Equipe de GCS contribuindo para o projeto
       <p>
