@@ -1,5 +1,3 @@
-# Especificação de casos de uso
-
 ## Histórico de revisões 
 
 
