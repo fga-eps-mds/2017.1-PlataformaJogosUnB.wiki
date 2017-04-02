@@ -13,7 +13,7 @@ Este documento contém os Riscos levantados no projeto.
 ### 1.1. Documentação dos Riscos
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
-|:-------------:|:--:|:---------:|:--------------:|:-------------:|
+|:--:|:--:|:---------:|:--------------:|:-------------:|
 | RN01 | o cliente reclamar da qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. | |
 | RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | |
 | RN03 | o tempo para o projeto diminuir | da definição da professora | replanejamento do projeto.  | |
@@ -30,14 +30,14 @@ Este documento contém os Riscos levantados no projeto.
 ### 1.2 Interpretação
 
 | ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
 | | | | | | | | |
 
 ## 2. Riscos Positivos
 
 ### 2.1. Documentação
 | ID | Se | por conta | o impacto será | Categoria EAR |
-|:-------------:|:--:|:---------:|:--------------:|:-------------:|
+|:--:|:--:|:---------:|:--------------:|:-------------:|
 | RP01 | o design ficar com ótima usabilidade | da experiência em design de um integrante | uma melhor experiência do usuário | |
 | RP02 | o software for hospedado na infraestrutura do lappis | de haver disponibilidade | economia de recursos | |
 | RP03 | o software ficar com muita qualidade | da equipe ser numerosa | boa manutenibilidade do software | |
@@ -47,7 +47,7 @@ Este documento contém os Riscos levantados no projeto.
 
 ### 2.2 Interpretação
 | ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
 | | | | | | | | |
 
 ## 3. EAR
