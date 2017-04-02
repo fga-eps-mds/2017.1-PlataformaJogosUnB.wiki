@@ -6,13 +6,14 @@ Este documento contém os Riscos levantados no projeto.
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
 | 30/03/2017 | 0.1 | Criação dos Riscos | Arthur Temporim / Artur Bersan / Matheus Miranda/ Marcelo Herton |
+| 02/04/2017 | 1.0 | SWOT e EAR adicionados | Arthur Temporim |
 
 ## 1. Riscos Negativos
 
 ### 1.1. Documentação dos Riscos
 
-| Identificador | Se | por conta | o impacto será | Categoria EAR |
-|:-------------:|:--:|:---------:|:--------------:|:-------------:|
+| ID | Se | por conta | o impacto será | Categoria EAR |
+|:--:|:--:|:---------:|:--------------:|:-------------:|
 | RN01 | o cliente reclamar da qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. | |
 | RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | |
 | RN03 | o tempo para o projeto diminuir | da definição da professora | replanejamento do projeto.  | |
@@ -28,15 +29,15 @@ Este documento contém os Riscos levantados no projeto.
 
 ### 1.2 Interpretação
 
-| Identificador | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+| ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
+|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
 | | | | | | | | |
 
 ## 2. Riscos Positivos
 
 ### 2.1. Documentação
-| Identificador | Se | por conta | o impacto será | Categoria EAR |
-|:-------------:|:--:|:---------:|:--------------:|:-------------:|
+| ID | Se | por conta | o impacto será | Categoria EAR |
+|:--:|:--:|:---------:|:--------------:|:-------------:|
 | RP01 | o design ficar com ótima usabilidade | da experiência em design de um integrante | uma melhor experiência do usuário | |
 | RP02 | o software for hospedado na infraestrutura do lappis | de haver disponibilidade | economia de recursos | |
 | RP03 | o software ficar com muita qualidade | da equipe ser numerosa | boa manutenibilidade do software | |
@@ -45,12 +46,15 @@ Este documento contém os Riscos levantados no projeto.
 | RP05 | terceiros se interessarem com o projeto | da visibilidade da plataforma | financiamento do software | | |
 
 ### 2.2 Interpretação
-| Identificador | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+| ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
+|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
 | | | | | | | | |
 
 ## 3. EAR
 
+Segue abaixo a Estrutura Analítica de Riscos definida pela equipe de Gerência.
+
+![EAR](imagem/ear.png)
 
 ## 4. SWOT
 
@@ -61,7 +65,7 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
     <td>
       <center><h3>FORÇAS</h3></center>
       <p>
-      cliente técnico
+      Cliente técnico
       <p>
       Equipe de GCS contribuindo para o projeto
       <p>

@@ -23,7 +23,7 @@
 
 ## 1. Introdução
 
-O Plano de gerênciamento de riscos  consiste na identificação, análise, planejamento de respostas e controle dos riscos. Após o planjamento é possível gerenciar os riscos de forma a aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos negativos.
+O Plano de gerênciamento de riscos  consiste na identificação, análise, planejamento de respostas e controle dos riscos. Após o planjamento é possível gerenciar os riscos de forma a aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos negativos. Toda aplicação deste planejamento está presente no documento [Riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos).
 
 ## 2. Gerência dos Riscos
 
@@ -57,15 +57,15 @@ Os riscos de gerenciamento do projeto abordam a estimativa, planejamento, contro
 
 ### 2.3. EAR
 
-As categorias de Riscos listadas acima serão organizadas na Estrutura Analítica de Riscos (EAR), dessa forma permitindo uma visão macro dos riscos identificados no projeto. O EAR deve ser dividido nas quatro categorias e todas as subcategorias deve ter um identificador.
+As categorias de Riscos listadas acima serão organizadas na Estrutura Analítica de Riscos (EAR), dessa forma permitindo uma visão macro dos riscos identificados no projeto. O EAR deve ser dividido nas quatro categorias, e por fim subcategorias deve ser definidas de acordo com o contexto do projeto.
 
 ## 3. Identificação dos Riscos
 
-Os riscos podem ser identificados de várias formas, porém quanto mais cedo os riscos são identificados mais tempo é a equipe de gerenciamento tem para gerenciar os riscos. Após o estudo, o grupo definiu que a técnica que mais se aplica é o SWOT.
+Os riscos podem ser identificados de várias formas, porém quanto mais cedo os riscos são identificados mais tempo a equipe de gerenciamento tem para gerênciar-los. Após estudo, o grupo definiu que a metodologia que mais se aplica é o SWOT.
 
 ### 3.1. SWOT
 
-A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa técnica examina o projeto buscando aumentar a abrangência dos riscos identificados, incluindo riscos gerados internamente.
+A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa metodologia examina o projeto buscando aumentar a abrangência dos riscos identificados, incluindo riscos gerados internamente.
 
 Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto ameaças, a tabela abaixo exemplifica essa organização:
 
@@ -75,39 +75,47 @@ Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro
 
 ## 4. Registro dos Riscos
 
-Os riscos devem ser dividos em 2 tabelas de acordo com seu tipo, **positivo** e **negativo** tanto na documentação quanto na interpretação.
+Os riscos devem ser dividos em 2 grupos de acordo com seu tipo, **positivo** e **negativo** tanto na documentação quanto na interpretação.
 
 ### 4.1 Documentação dos Riscos
 
-| Identificador | Título | Se | ocorrer, pode causar o impacto de | cuja causa é | Categoria EAR |
-|:-------------:|:------:|:--:|:---------------------------------:|:------------:|:-------------:|
-| | | | | | | |
+| ID | Se | por conta | o impacto será | Categoria EAR |
+|:--:|:--:|:---------:|:--------------:|:-------------:|
+| | | | | |
 
 ### 4.2 Interpretação dos Riscos
 
 Após o registro dos riscos, eles devem ser organizados na tabela a seguir para melhorar a interpretação relacionando o risco com outros fatores.
 
-| Identificador | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:-------------:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
-| | | | | | | | |
+| ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
+|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
+| | | | | | | |
 
 ## 5. Análise qualitativa dos Riscos
 
-A análise qualitativa dos riscos consiste no processo de priorização de riscos para que seja possível relaciona-los com a sua probabilidade de ocorrência e impacto. Com a sua aplicação os gerentes do projeto podem reduzir o nível de incerteza e focar os ricos de alta prioridade.
+A análise qualitativa dos riscos consiste no processo de priorização de riscos para que seja possível relaciona-los com a sua probabilidade de ocorrência e impacto. Com a sua aplicação os gerentes do projeto podem reduzir o nível de incerteza e focar os ricos de alta prioridade. Essa análise é vista nas tabelas definidas anteriormente.
 
 ### 5.1. Categorização de riscos
 
-Com a utilização do EAR e a compreensão do risco, a equipe de gerência deve identificar à qual área do EAR o risco melhor se encaixa.
+A utilização do EAR deve ser usada para a compreensão dos riscos. A equipe de gerência deve identificar à qual categoria e subcategorias do EAR os riscos se  encaixam.
 
 ## 6. Análise quantitativa dos Riscos
 
-Análise quantitativa consiste em analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. As faixas de estimativas de custo serão a forma de documentar os riscos visando a quantificação.
+Análise quantitativa consiste em analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. Os riscos vão ser quantificados em relação a **impacto**, **probabilidade** e **prioridade**.
 
-A quantificação de cada risco deve ser feita em reunião da equipe de gerenciamento para atribuir a quantidade correta a cada risco.
+Os riscos então devem ser classificados usando a seguinte escala:
+
+* **Muito baixo**
+* **Baixo**
+* **Moderado**
+* **Alto**
+* **Muito Alto**
+
+A classificação de cada risco deve ser feita em reunião da equipe de gerenciamento para atribuir o valor correto a cada risco.
 
 ### 6.1. Quatificação do Impacto
 
-Para conseguir quantificar o impacto a equipe de gerenciamento deve levar em conta **custo**, **tempo**, **escopo** e **qualidade** para quantificar o impacto. Após reunião e entendimento sobre o risco, é necessário relaciona-los com valores de quantificação **Muito baixo**, **Baixo**, **Moderado**, **Alto**, **Muito Alto**.
+Para conseguir quantificar o impacto a equipe de gerenciamento deve levar em conta **custo**, **tempo**, **escopo** e **qualidade**.
 
 A tabela abaixo deve ser usada como referência:
 
