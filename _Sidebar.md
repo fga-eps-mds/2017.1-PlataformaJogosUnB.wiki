@@ -7,11 +7,12 @@
 ### MDS
 
 * :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Vis%C3%A3o)
-* :ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura)
-* :ballot_box_with_check: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Uso)
-* :ballot_box_with_check: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Teste)
+* :white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura)
+* :white_check_mark: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificacao-de-Casos-de-Uso)
+    * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificacao-de-Casos-de-Teste)
     * :ballot_box_with_check: [Relatório de Testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Testes)
 * :ballot_box_with_check: [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Folha-de-Estilo)
+* :ballot_box_with_check: [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
 
 ### GPP
 
@@ -29,10 +30,10 @@
     * :arrows_clockwise: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
     * :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
-* :ballot_box_with_check: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
+* :white_check_mark: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Itera%C3%A7%C3%B5es)
 * :ballot_box_with_check: [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * :white_check_mark: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
-* :ballot_box_with_check: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* :arrows_clockwise: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * :white_check_mark: [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
     * :white_check_mark: [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Recursos-Humanos)
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)

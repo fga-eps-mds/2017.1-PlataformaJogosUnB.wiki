@@ -3,16 +3,16 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |30/03/2017|0.1|Criação do documento|Marcelo Ferreira|
-|01/04/2017|0.1|Estimativas e atividades executadas|Marcelo Ferreira|
+|01/04/2017|1.0|Estimativas e atividades executadas|Marcelo Ferreira|
 
 ## Sumário
 
-1. [Introdução](#1---Introdução)
-1. [Atividades](#2---Atividades)
-1. [Estimativas](#3---Estimativas)
-    1. [Recursos](#31---Recursos)
-    1. [Duração](#32---Duração)
-1. [Controlar  o  cronograma](#4---Controlar  o  cronograma)
+1. [Introdução](#1---introdução)
+1. [Atividades](#2---atividades)
+1. [Estimativas](#3---estimativas)
+    1. [Recursos](#31---recursos)
+    1. [Duração](#32---duração)
+1. [Controlar  o  cronograma](#4---controlar-o-cronograma)
 
 ## 1 - Introdução
 
@@ -42,7 +42,7 @@ Para garantir o acompanhamento tanto de tarefas quanto dos artefatos mapeados pa
 
 |% conclusão|Ícone para artefato|Descrição|
 |-----------|-----|---------|
-|0%|:ballon_box_with_check:|Atividade ainda não iniciada, nem pensada na execução.|
+|0%|:ballot_box_with_check:|Atividade ainda não iniciada, nem pensada na execução.|
 |50%|:arrows_clockwise:|Atividade já iniciada porém ainda não concluida, nem revisada.|
 |100%|:white_check_mark:|Atividade concluida e revisada.|
 

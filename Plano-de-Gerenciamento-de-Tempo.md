@@ -50,9 +50,10 @@ Ao chegar nesta etapa do planejamento, as atividades a serem executadas por todo
 O monitoramento do andamento das atividades do projeto deve ser feito periódicamente para garantir que a equipe esteja trabalhando de acordo com o planejado. Para que isto seja possível é necessário que hava a determinação de um índice ou taxa de andamento da conclusão de atividades, estes índices devem servir como guia tanto para controlar atividades do cronograma quanto dos artefatos e entregáveis no repositório de documentos do projeto mapeados com as atividades.
 
 O cronograma precisar ter uma forna de controle de atividades, de forma que seja possível definir ações para entregas antecipadas e entregas atrasadas. 
+
 |% conclusão|ícone|descrição|
 |-----------|-----|---------|
-|0%|:ballon_box_with_check:|Atividade ainda não iniciada, nem pensada na execução.|
+|0%|:ballot_box_with_check:|Atividade ainda não iniciada, nem pensada na execução.|
 |50%|:arrows_clockwise:|Atividade já iniciada porém ainda não concluida, nem revisada.|
 |100%|:white_check_mark:|Atividade concluida e revisada.|
 
