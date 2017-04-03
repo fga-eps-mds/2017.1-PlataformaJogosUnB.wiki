@@ -471,20 +471,18 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 #### 7.1 Requisitos do Sistema
 
-<p align="justify">A aplicação deve possibilitar acesso através de navegadores web atuais (Chrome, Firefox, Explorer), sendo necessário a conectividade à internet para acessá-la.
+* A aplicação deve possibilitar acesso através de navegadores web (Chrome, Firefox, Explorer).
+* A aplicação deve ser utilizada através da internet.
 
 #### 7.2 Requisitos de Design
 
-<p align="justify">É necessário que a aplicação possibilite uma interação do usuário de forma prática e intuitiva. Para isso o sistema contará com uma interface limpa e de fácil compreensão por parte do usuário.
+* O sistema deve possuir uma aplicação que possibilite uma interação do usuário de forma prática e intuitiva. Para isso o sistema contará com uma interface de fácil compreensão por parte do usuário.
 
-#### 7.3 Requisitos de Portabilidade
+#### 7.3 Requisitos de Segurança
 
-<p align="justify">Não será possível definir, inicialmente, a portabilidade do software entre servidores Linux, Windows ou outros. Será possível, no entanto, garantir a portabilidade entre servidores Linux de distribuições diferentes.
+* O sistema irá garantir o sigilo dos dados dos usuários.
+* O sistema deve prover a verificação de possíveis softwares maliciosos nos jogos hospedados.
 
-#### 7.4 Requisitos de Segurança
+#### 7.4 Requisitos de Desempenho
 
-<p align="justify">A arquitetura projetada deve garantir o sigilo dos dados dos usuários, bem como prover a verificação de possíveis softwares maliciosos nos jogos hospedados.
-
-#### 7.5 Requisitos de Desempenho
-
-<p align="justify">O sistema deverá retornar uma nova página para o usuário em menos de 5 segundos (caso o usuário tenha acesso constante à internet), de forma a possibilitar uma navegação pelo site de maneira agradável, fazendo com que o usuário tenha curiosidade de explorar o serviço e consequentemente conhecer novos jogos.
+* O sistema deverá retornar uma nova página para o usuário em menos de 5 segundos.
