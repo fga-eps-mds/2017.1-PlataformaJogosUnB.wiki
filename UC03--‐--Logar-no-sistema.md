@@ -1,5 +1,3 @@
-## UC03 - Logar no sistema
-
 ### 1 - Descrição 
 <p align="justify">
 Este caso de uso é destinado ao usuário administrador que quer logar no sistema. Permite ao usuário gerenciar seu perfil e também ter acesso ao caso de uso “Gerenciar jogo”. 
