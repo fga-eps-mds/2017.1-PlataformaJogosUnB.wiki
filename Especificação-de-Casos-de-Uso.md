@@ -17,10 +17,10 @@
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
 <br>
 <br>
-[UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-03-Logar-no-sistema)
+[UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC03--‐--Logar-no-sistema)
 <br>
 <br>
-[UC05 - Visualizar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-05-Visualizar-jogo)
+[UC05 - Visualizar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC05--‐--Visualizar-jogo)
 <br>
 <br>
-[UC09 - Baixar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC-09-Baixar-jogo)
+[UC09 - Baixar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC09--‐--Baixar-jogo)
