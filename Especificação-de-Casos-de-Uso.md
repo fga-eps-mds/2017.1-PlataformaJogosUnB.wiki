@@ -14,6 +14,7 @@
 
 
 ----------
+<<<<<<< 49b558b258fb58a41bb88f119027407f4107d43a
 <<<<<<< f38d4d388f9c4595e3e29f487cc870a409a3b0ae
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
 =======
@@ -25,6 +26,9 @@
 [UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐Gerenciar-jogo)
 >>>>>>> fix the url problem once for all
 >>>>>>> fix the url problem once for all
+=======
+[UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
+>>>>>>> fixing url [update 7]
 <br>
 <br>
 [UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC03--‐--Logar-no-sistema)
