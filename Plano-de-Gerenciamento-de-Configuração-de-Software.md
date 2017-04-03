@@ -61,7 +61,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 ## 4 - Gerenciamento de repositórios de código
 
-Será mantido apenas um repositório, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Método de Sesenvolvimento de Software.
+Serão mantidos dois repositórios principais no Github, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Método de Sesenvolvimento de Software, e o repositório de suporte ao projeto criado dentro da organização "PlataformaJogosUnB", onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem, e etc.
 
 ### 4.1 - Política de Commits
 
