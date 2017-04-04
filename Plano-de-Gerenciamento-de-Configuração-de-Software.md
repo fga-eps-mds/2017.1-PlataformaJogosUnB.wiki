@@ -109,7 +109,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 ## 5 - Gerenciamento repositórios de documentação
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de **Plataforma UnB Games/Wiki**[LINKPARAREPOSITORIO].
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de [Plataforma UnB Games/wiki](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki).
 
 ### 5.1 - Política de Commits
 
