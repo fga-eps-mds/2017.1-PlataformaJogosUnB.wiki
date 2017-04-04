@@ -14,18 +14,18 @@ Este documento contém os Riscos levantados no projeto.
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
-| RN01 | o cliente reclamar da qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. | |
-| RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | |
-| RN03 | o tempo para o projeto diminuir | da definição da professora | replanejamento do projeto.  | |
-| RN04 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerênciamento. | |
-| RN05 | o escopo for muito pequeno | da equipe ser numerosa | terminar o projeto antes do prazo | |
-| RN06 | um membro da equipe sair | de motivos diversos | enfraquecimento do desempenho da equipe | |
-| RN07 | um membro da equipe ficar ausente| de motivos diversos | enfraquecimento temporário do desempenho da equipe | |
-| RN08 | o cliente mudar o escopo | de motivos diversos | replanejamento do projeto | |
-| RN09 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma | |
-| RN10 | a equipe de gerência não tiver domínio do código | da falta de experiência | baixa produtividade | |
-| RN11 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento | |
-| RN12 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto | | |
+| RN01 | o cliente reclamar da qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. | 2.3.Cliente |
+| RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | 4.1.Estimativa |
+| RN03 | o tempo para o projeto diminuir | de definição da disciplina | o replanejamento do projeto.  | 4.3.planejamento |
+| RN04 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerênciamento. | 4.4.Comunicação |
+| RN05 | o escopo for muito pequeno | da equipe ser numerosa | terminar o projeto antes do prazo. | 1.4.Desempenhos e Confiabilidade |
+| RN06 | um membro da equipe sair | de motivos diversos | enfraquecimento do desempenho da equipe. | 3.2.Recursos |
+| RN07 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. |  3.2.Recursos |
+| RN08 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | 4.4 |
+| RN09 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. | 4.1 Estimativas |
+| RN10 | a equipe de gerência não tiver domínio do código | da falta de experiência | baixa produtividade. |  4.3.Controle |
+| RN11 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | 4.3.planejamento |
+| RN12 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto. | | 2.4.Segurança |
 
 ### 1.2 Interpretação
 
