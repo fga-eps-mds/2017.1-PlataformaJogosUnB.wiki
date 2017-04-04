@@ -11,7 +11,7 @@
 * :white_check_mark: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Uso)
 * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Teste)
     * :ballot_box_with_check: [Relatório de Testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Testes)
-* :ballot_box_with_check: [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Folha-de-Estilo)
+* :white_check_mark: [Folha de Estilo](https://www.python.org/dev/peps/pep-0008/)
 * :ballot_box_with_check: [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
 
 ### GPP
@@ -23,8 +23,8 @@
     * :arrows_clockwise: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Atas-de-Reuniao)
     * :white_check_mark: [Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunicação)
 * :arrows_clockwise: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
-* :arrows_clockwise: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
-    * :ballot_box_with_check: [Atividades e estimativas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Atividades-e-estimativas)
+* :white_check_mark: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
+    * :white_check_mark: [Atividades e estimativas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Tempo-e-Atividades)
     * :arrows_clockwise: [Cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Cronograma)
 * :white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
     * :arrows_clockwise: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
