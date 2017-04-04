@@ -29,12 +29,12 @@
 
 ## 1 - Introdução
 
-Neste documento será descrito o planejamento dos principais itens relevantes em relação á Gerência de Configuração do Projeto. Objetiva-se por meio deste definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção deste.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste documento, será descrito o planejamento dos principais itens relevantes em relação a Gerência de Configuração do Projeto. Objetiva-se por meio deste, definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção do mesmo.
 
 ## 2 - Item de configuração
 
-Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração.
-Para o contexto deste projeto, serão considerados dois princpais itens de configuração a serem mantidos:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração.
+Para o contexto deste projeto, serão considerados dois principais itens de configuração a serem mantidos:
 
 * **Documentos**: Arquivos em texto contendo planejamentos, relatórios de reunião, descrição do produto e projeto e outros semelhantes.
 * **Código**: É um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, que conterão código de uma ou mais linguagens de programação, HTML ou CSS.
@@ -43,16 +43,16 @@ Para o contexto deste projeto, serão considerados dois princpais itens de confi
 
 ### 3.1 - Chef + Chake + Vagrant + Virtual Box
 
-Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant.
-Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e condiguração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e configuração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas Chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
 
-Uma vez que, para configuração das ferramentas acima citadas é necessário a intalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma vez que, para configuração das ferramentas acima citadas é necessário a instalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
 
-A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
 
 ### 3.2 - Travis CI
 
-A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do Github, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
 
 ### 3.3 - Git / GitHub
 
@@ -61,31 +61,31 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 ## 4 - Gerenciamento de repositórios de código
 
-Serão mantidos dois repositórios principais no Github, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Método de Sesenvolvimento de Software, e o repositório de suporte ao projeto criado dentro da organização "PlataformaJogosUnB", onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem, e etc.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software, e o repositório de suporte ao projeto criado dentro da organização "PlataformaJogosUnB", onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem [LINKPARAREPOSITORIO]. 
 
 ### 4.1 - Política de Commits
 
-Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
 - Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
 - Ao commitar utilizar-se da linha de comando $git commit -s
 
 ### 4.2 - Política de Branches
 
-A branch <i>devel</i> será sempre atualizada a partir da branch master deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A branch <i>devel</i> será sempre atualizada a partir da branch master deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
 
-A integração contínua será configurada nas <i>branches devel</i> e <i>master</i>, e os Pull Requests só serão integrados à elas uma vez que as <i>builds</i> estejam passando.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A integração contínua será configurada nas <i>branches devel</i> e <i>master</i>, e os Pull Requests só serão integrados à elas uma vez que as <i>builds</i> estejam passando.
 
-Nos pontos de entrega, será aberto um Pull Request da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos pontos de entrega, será aberto um "Pull Request" da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
 
 ### 4.3 - Utilização das Branches
 
-Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a <i>branch</i> a partir da <i>master</i>, com o padrão definido abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a <i>branch</i> a partir da <i>master</i>, com o padrão definido abaixo:
 
-Padrão para Casos de Uso:
+#### Padrão para Casos de Uso:
 - Nome da branch iniciada com UCX, onde X é o número de identificação do Caso de Uso. Em seguida o nome do Caso de Uso, com palavras em minúsculo e separadas por underline.
 - Ex: UC10_buscar_jogo
 
-Padrão para Histórias de Usuário:
+#### Padrão para Histórias de Usuário:
 - Nome da branch iniciada com USX, onde X é o número de identificação da História de Usuário. Em seguida o nome da História de Usuário, com palavras em minúsculo e separadas por underline. Para Histórias Técnicas deve-se aplicar o mesmo padrão, porém substituindo USX por TSX, sendo X o número de identificação da História Técnica.
 
 - Ex: US10_avaliar_jogo
@@ -93,44 +93,44 @@ Padrão para Histórias de Usuário:
 
 ### 4.4 - Política de aprovação
 
-Para que o Pull Request das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a <i>build</i> da Integração Contínua deve estar "passando" para tal funcionalidade.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para que o "Pull Request" das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a <i>build</i> da Integração Contínua deve estar "passando" para tal funcionalidade.
 
-### 4.5 - Uso das issues
+### 4.5 - Uso das Issues
 
-Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com <i>labels</i> que facilitem o seu mapeamento com as Histórias. Haverão <i>labels</i> para cada história desenvolvida, e além destas haverão as seguintes label padrão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com <i>labels</i> que facilitem o seu mapeamento com as Histórias. Haverão <i>labels</i> para cada história desenvolvida, e além destas haverão as seguintes label padrão:
 
-- Bug;
-- Documentation;
-- Software configuration Management;
-- Extras;
+* Bug;
+* Documentation;
+* Software configuration Management;
+* Extras;
 
-Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Inserir Jogo**, deve adicionar à ela as tags **bug** e **Inserir Jogo**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Inserir Jogo**, deve adicionar à ela as tags **bug** e **Inserir Jogo**.
 
 ## 5 - Gerenciamento repositórios de documentação
 
-A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de **Plataforma UnB Games/Wiki**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de **Plataforma UnB Games/Wiki**[LINKPARAREPOSITORIO].
 
 ### 5.1 - Política de Commits
 
-Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
 - Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
 - Ao commitar utilizar-se da linha de comando $git commit -s
 
 ### 5.2 - Política de Branches
 
-A <i>branch master</i> será sempre utilizada para manter os documentos. Não há restrições quanto a criação novas <i>branches</i> para propósitos de edição, adição ou exclusão de artefatos. Deve-se saber que contribuidores externos sem permissão de escrita no repositório, devem submeter um <i>merge request</i> a partir de um repositório <i>fork</i>.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A <i>branch master</i> será sempre utilizada para manter os documentos. Não há restrições quanto a criação novas <i>branches</i> para propósitos de edição, adição ou exclusão de artefatos. Deve-se saber que contribuidores externos sem permissão de escrita no repositório, devem submeter um <i>merge request</i> a partir de um repositório <i>fork</i>.
 
 ### 5.3 - Versionamento do documento
 
-Deve-se manter uma tabela de histórico no topo de cada documento elaborado, esta tabela possibilitará descobrir quais alterações foram feitas no documento e quem foi o autor destas. A tabela de histórico deve ser no seguinte padrão baseado nos templates de RSC (2001):
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deve-se manter uma tabela de histórico no topo de cada documento elaborado, esta tabela possibilitará descobrir quais alterações foram feitas no documento e quem foi o autor destas. A tabela de histórico deve ser no seguinte padrão baseado nos templates de RSC (2001):
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|DIA/MÊS/ANO que foi realizada a alteração|Versionamento do documento, seguindo o padrão **0.X**,**1.X**, **2.X**, **...**, **N.X** no qual muda-se de versão quando há alterações substãnciais no artefato desde sua versão N.0|Descreve qual seção foi modificada ou qual alteração foi feita no artefato|Nome do autor/responsável pela alteração|
+|DIA/MÊS/ANO que foi realizada a alteração|Versionamento do documento, seguindo o padrão **0.X**,**1.X**, **2.X**, **...**, **N.X** no qual muda-se de versão quando há alterações substanciais no artefato desde sua versão N.0|Descreve qual seção foi modificada ou qual alteração foi feita no artefato|Nome do autor/responsável pela alteração|
 
 ## 6 - Monitoramento e controle
 
-A equipe de gerenciamento do projeto deverá manter sobre revisão constante todos os artefatos produzidos para verificar se estão de acordo com o que foi estabelecido neste planejamento. Caso alguma política tenha sido violada, ou o não seguimento dos padrões aqui estabelecidos, o responsável será notificado e deverá corrigir imediatamente para manter a padronização nos itens de configuração.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe de gerenciamento do projeto deverá manter sobre revisão constante todos os artefatos produzidos para verificar se estão de acordo com o que foi estabelecido neste planejamento. Caso alguma política tenha sido violada, ou o não seguimento dos padrões aqui estabelecidos, o responsável será notificado e deverá corrigir imediatamente para manter a padronização nos itens de configuração.
 
 ## 7 - Referências
 
