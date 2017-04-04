@@ -26,14 +26,24 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 
 A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
 
-* [![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
+<!-- * [![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
 * [![Django](../imagem/tecnologia/django.png)](https://www.djangoproject.com/)
 * [![PostgreSQL](../imagem/tecnologia/postgresql.png)](https://www.postgresql.org/)
 * [![Git](../imagem/tecnologia/git.png)](https://git-scm.com/)
 * [![React](../imagem/tecnologia/react.png)](https://facebook.github.io/react/)
 * [![Vagrant](../imagem/tecnologia/vagrant.png)](https://www.vagrantup.com/)
 * [![Django-Rest](../imagem/tecnologia/djangorest.png)](http://www.django-rest-framework.org/)
-* [![Cheff](../imagem/tecnologia/chef.png)](https://www.chef.io/chef/)
+* [![Cheff](../imagem/tecnologia/chef.png)](https://www.chef.io/chef/) -->
+
+* [Python](https://www.python.org/)
+* [Django](https://www.djangoproject.com/)
+* [PostgreSQL](https://www.postgresql.org/)
+* [Git](https://git-scm.com/)
+* [React](https://facebook.github.io/react/)
+* [Vagrant](https://www.vagrantup.com/)
+* [Django-Rest](http://www.django-rest-framework.org/)
+* [Cheff](https://www.chef.io/chef/)
+
 
 # Contribuir
 
