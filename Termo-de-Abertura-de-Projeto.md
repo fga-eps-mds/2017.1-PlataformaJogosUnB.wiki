@@ -42,17 +42,16 @@
 
 ## 4 - Objetivo do projeto
 
-O principal objetivo do projeto é então oferecer aos usuários uma plataforma divertida e interativa, voltada para livre distribuição e instalação dos jogos desenvolvidos na matéria de Introdução aos Jogos Eletrônicos. Com isso, objetiva-se que os projetos alcancem um público muito maior, possam ser assim mais conhecidos e atraiam a colaboração e o interesse do maior número de usuários possível.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O principal objetivo do projeto é então oferecer aos usuários uma plataforma interativa, voltada para livre distribuição e instalação dos jogos desenvolvidos na matéria de Introdução aos Jogos Eletrônicos da Universidade de Brasilia. Com isso, objetiva-se que os projetos alcancem um público muito maior, possam ser assim mais conhecidos e atraiam a colaboração e o interesse do maior número de usuários possível.
 
 ## 5 - Requisitos de alto nível
 
-Plataforma de Jogos - UnB gama é uma plataforma de disponibilização de jogos eletrônicos, não havendo necessidade de pagamento para sua utilização.
-Estará disponível como uma aplicação web no qual os alunos e envolvidos nas disciplinas de Física para Jogos e Introdução aos Jogos Eletrônicos, possam distribuir seus produtos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Plataforma de Jogos - UnB é uma plataforma de disponibilização de jogos eletrônicos, não havendo necessidade de pagamento para sua utilização. Estará disponível como uma aplicação web no qual os alunos e envolvidos nas disciplinas de Física para Jogos e Introdução aos Jogos Eletrônicos, possam distribuir seus produtos.
 
 ## 6 - Lista das partes interessadas
 
-### Clientes
-Os clientes da aplicação serão os próprios professores das disciplinas da Universidade de Brasília.
+### 6.1 - Clientes
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os clientes da aplicação serão os professores das disciplinas da Universidade de Brasília.
 
 |Nome|Descrição|
 |----|---------|
@@ -60,8 +59,8 @@ Os clientes da aplicação serão os próprios professores das disciplinas da Un
 |Mateus Farias|Professor da Faculdade Gama|
 |Fábio Mendes|Professor da Faculdade Gama|
 
-### Desenvolvimento e projeto do software
-Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são as de projetar, arquitetar tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar todo o que for necessário para a entrega do produto final.
+### 6.2 - Desenvolvimento e projeto do software
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta equipe da tabela abaixo é composta, obrigatoriamente, por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Métodos de desenvolvimento de software. Suas atribuições são de projetar, arquitetar, tomar decisões referentes a projeto do software, especificar e executar os testes que garantam os requisitos funcionais e não funcionais, implementar o código do produto e documentar o que for necessário para a entrega do produto final.
 
 |Matrícula|Nome|Github|
 |----------|---|------|
@@ -74,8 +73,8 @@ Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disc
 |15/0047428|Varley Santana Silva|varleysilva|
 |14/0164006|Thiago Ribeiro Pereira|thiagorpereira|
 
-### Gerência de projeto
-Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Gestão de Portfólios e Projetos de Software. Possuem a responsabilidade planejar a execução o projeto, assim como garantir a qualidade do produto. Também devem auxiliar na construção, documentação, tomada de decisões referentes ao software e suas características.
+### 6.3 - Gerência de projeto
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disciplina de Engenharia de Software, cursando a disciplina de Gestão de Portfólios e Projetos de Software. Possuem a responsabilidade planejar a execução o projeto, assim como garantir a qualidade do produto. Também devem auxiliar na construção, documentação, tomada de decisões referentes ao software e suas características.
 
 |Matrícula|Nome|Github|
 |----------|---|------|
@@ -85,30 +84,30 @@ Esta equipe da tabela abaixo é composta obrigatoriamente por estudantes da disc
 |14/0056688|Marcelo Ferreira|marcelohpf|
 |14/0056793|Matheus Miranda|MatheusMiranda|
 
-### Coach
-Auxiliam e orientam as equipes de desenvolvimento e gerência do projeto, facilitando a resolução de problemas e tomadas de decisões.
+### 6.4 - Coach
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Auxiliam e orientam as equipes de desenvolvimento e gerência do projeto, facilitando a resolução de problemas e tomadas de decisões.
 
 |Disciplina|Nome|
 |----------|----|
 |Gestão de portfólios e projetos de software|Attany Nathaly|
 |Método de desenvolvimento de software|Vitor Barbosa|
 
-### Docente
-Parte que avaliará a entrega final do produto, o planejamento e sua execução, anotando os pontos positivos e negativos durante a execução deste projeto.
+### 6.5 - Docente
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parte que avaliará a entrega final do produto, o planejamento e sua execução, anotando os pontos positivos e negativos durante a execução deste projeto.
 
 |Disciplina|Nome|
 |----------|----|
 |Gestão de portfólios e projetos de software e Método de desenvolvimento de software|Carla Rocha|
 
-### Alunos externos
+### 6.6 - Alunos externos
 
-Trata-se de alunos que desejam contribuir para o projeto de alguma forma, logo possuem interesse em ajudar na codificação de alguma funcionalidade ou requisito específico.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Trata-se de alunos que desejam contribuir para o projeto de alguma forma, logo possuem interesse em ajudar na codificação de alguma funcionalidade ou requisito específico.
 
 |Nome|Descrição da contribuição|
 |Parley Martins|Estudante da Faculdade do Gama - UnB e irá contribuir com funcionalidades relacionadas ao empacotamento automatizado dos jogos|
 
 ## 7 - Riscos de alto nível
-Os principais riscos identificados para o planejamento deste projeto foram.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais riscos identificados para o planejamento deste projeto foram.
 
 |Risco|Nome|Descrição|
 |----|----|---------|
@@ -119,7 +118,7 @@ Os principais riscos identificados para o planejamento deste projeto foram.
 |alto|Infraestrutura limitada|Os requisitos mínimos de hardware exigido pelo produto pode ser superior aos que serão disponibilizados pela faculdade para instalação do produto|
 
 ## 8 - Resumo do cronograma de marcos
-Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
 
 * (07/03/2017) Abertura do projeto: data em que foi iniciado o projeto.
 
@@ -129,9 +128,9 @@ Este projeto será caracterizado por dois principais pontos de entrega do produt
 
 ## 9 - Resumo do orçamento
 
-O custo do projeto foi estimado considerando o custo médio anual de um aluno da universidade de brasília. O custo anual de um aluno declarado pela UnB é de R$: 11020,00, e considerando que ele em um semestre normal no curso de engenharia de software faça uma média de 24 créditos em um semestre, no ano ele teria realizado então 48 créditos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo do projeto foi estimado considerando o custo médio anual de um aluno da universidade de brasília. O custo anual de um aluno declarado pela UnB é de R$: 11020,00, e considerando que ele em um semestre normal no curso de Engenharia de Software, faça uma média de 24 créditos em um semestre, no ano ele teria realizado então 48 créditos.
 
-De acordo com as linhas de base do cronograma, o projeto terá um total de 15 semanas de execução, sendo o seu início dia 07 de Março de 2017 e com a entrega dia 20 de Junho de 2017. Cada integrante da equipe de desenvolvimento e gerenciamento do projeto deverá trabalhar 13 horas semanais no desenvolvimento de suas atividades.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De acordo com as linhas de base do cronograma, o projeto terá um total de 15 semanas de execução, sendo o seu início dia 07 de Março de 2017 e com a entrega dia 20 de Junho de 2017. Cada integrante da equipe de desenvolvimento e gerenciamento do projeto deverá trabalhar 13 horas semanais no desenvolvimento de suas atividades.
 
 A tabela abaixo apresenta o custo por hora de um aluno:
 
@@ -143,7 +142,7 @@ A tabela abaixo apresenta o custo por hora de um aluno:
 |**Horas gasta no ano**|720| Créditos anuais * Crédito por hora |
 |**Custo por hora**|R$: 15,30| Custo anual / Horas gasta no ano|
 
-Considerando que o membro da equipe irá trabalhar 13 horas semanais e que há um total de 15 semanas para o projeto, cada membro terá trabalhado um total de 195 horas ao final do projeto. Para a Release 1 serão 70 horas e até a Release 2 serão gastas 115 horas, já os coachs que são alunos de consultoria trabalharão apenas 2 horas por semana, 30 horas ao final do projeto. A tabela abaixo apresenta o resumo dos cálculos realizados.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Considerando que o membro da equipe irá trabalhar 13 horas semanais e que há um total de 15 semanas para o projeto, cada membro terá trabalhado um total de 195 horas ao final do projeto. Para a Release 1 serão 70 horas e até a Release 2 serão gastas 115 horas, já os coachs que são alunos de consultoria trabalharão apenas 2 horas por semana, 30 horas ao final do projeto. A tabela abaixo apresenta o resumo dos cálculos realizados.
 
 |Nome|Valor|Fórmula|
 |----|-----|-------|
@@ -154,7 +153,7 @@ Considerando que o membro da equipe irá trabalhar 13 horas semanais e que há u
 |**Horas total: no projeto, Release 1, Release 2**|195, 80, 115| (Semanas * 13)|
 |**Coachs**|30| (Hora por semana * 2 ) |
 
-O custo médio de notebooks foi avaliado de acordo com a seguinte especificação: intel core i3u quinta geração x64, memória ram 4 GB DDR4, disco rígido 500 GB, placa de rede com suporte a Wireless, o valor desta máquina foi de R$: 2.000,00
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo médio de notebooks foi avaliado de acordo com a seguinte especificação: intel core i3u quinta geração x64, memória ram 4 GB DDR4, disco rígido 500 GB, placa de rede com suporte a Wireless, o valor desta máquina foi de R$: 2.000,00
 
 A partir destas informações foram calculados os seguintes valores do projeto.
 
@@ -167,7 +166,7 @@ A partir destas informações foram calculados os seguintes valores do projeto.
 
 ## 10 - Premissas
 
-Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
 
 * Serão disponibilizados os pacotes dos jogos e aplicativos em formato .deb, .exe e .app
 * Os códigos binários submetidos à distribuição na Plataforma de Jogos UnB não possuem conteúdo malicioso que possa danificar a máquina dos usuários.
@@ -176,7 +175,7 @@ Para o planejamento deste projeto, serão assumidas as seguintes afirmativas.
 
 ## 11 - Restrições
 
-A lista a seguir apresenta as restrições impostas ao projeto e que afetam diretamente em seu planejamento e execução.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A lista a seguir apresenta as restrições impostas ao projeto e que afetam diretamente em seu planejamento e execução.
 
 * Este produto deverá ser uma aplicação web.
 * A execução deste projeto se limita a um prazo máximo de 104 dias, que se refere ao tempo de abertura e fechamento das disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
