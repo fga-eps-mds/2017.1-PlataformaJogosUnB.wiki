@@ -25,7 +25,6 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 # Tecnologias utilizadas
 
 A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
-<img src="../imagem/tecnologia/python.png" alt="Banana" />
 
 [![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
 [![Django](../imagem/tecnologia/django.png)](https://www.djangoproject.com/)
