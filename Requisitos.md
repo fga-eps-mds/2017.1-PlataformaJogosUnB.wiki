@@ -75,7 +75,7 @@ Histórico de Revisão
 | RF 08 | O usuário deve conseguir ver os jogos separados em um ranking | |
 | RF 09 | Autenticação com Redes sociais e GitHub para poder comentar | |
 | RF 10 | O usuário deve poder relatar um <i>bug</i> que gera issue no repositório do jogo | |
-| RF 11 | O usuário deve ver os premios dados aos jogos poderão ser exibidos | |
+| RF 11 | O usuário deve ver os prêmios dados aos jogos poderão ser exibidos | |
 | RF 12 | O usuário deve conseguir baixar as mídias dos jogos ||
 | RF 13 | O usuário deve saber os colaboradores do repositório do GitHub | |
 | RF 14 | O usuário deve gerar os pacotes de forma automatizada para distribuição |**Esta funcionalidade será implementada por partes interessadas, definidos como colaboradores**|
@@ -104,6 +104,9 @@ Histórico de Revisão
 |UC08|Autenticar com rede externa|Autenticação baseada no consumo de serviços externos fornecidos por outros softwares.|
 |UC09|Baixar jogo|Usuário baixa um jogo que esteja na base de dados do sistema, com verificação de malware por serviços externos.|
 |UC10|Buscar jogo|Usuário pesquisa por um jogo com ou sem filtros.|
+|UC11|Manter categoria|Visualização, criação, atualização e exclusão de categorias dos jogos da plataforma, pode ser via API.|
+|UC12|Gerenciar pacotes|Criação, atualização e exclusão dos pacotes para os jogos da plataforma, pode ser via API.|
+|UC13|Manter mídias|Visualizão, criação, atualização e exclusão de mídias dos jogos da plataforma, pode ser via API.|
 
 ## 6 - Matriz de rastreabilidade
 
@@ -174,3 +177,6 @@ Histórico de Revisão
 |**UC08**| | | | | | | | |X| | | | | | | |
 |**UC09**| |X| | | | | | | | | |X| | |X| |
 |**UC10**| | | | | |X| |X| | | | | | | | |
+|**UC11**| | | | | |X| |X| | | | | | | | |
+|**UC12**| |X| | | | | | | | | | | | | | |
+|**UC13**| | | | | | | | | | | |X| | | | |

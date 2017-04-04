@@ -33,6 +33,7 @@
 * :white_check_mark: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Itera%C3%A7%C3%B5es)
 * :ballot_box_with_check: [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * :white_check_mark: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
+    * :white_check_mark: [Mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Mudança)
 * :arrows_clockwise: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * :white_check_mark: [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
     * :white_check_mark: [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Recursos-Humanos)
