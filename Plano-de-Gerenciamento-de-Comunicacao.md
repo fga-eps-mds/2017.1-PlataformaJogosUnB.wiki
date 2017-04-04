@@ -49,13 +49,13 @@ A escolha das ferramentas de comunicação devem contemplar os seguintes tópico
 
 | | |
 |-|-|
-|Data|em que ocorreu a reunião DD/MM/AAAA|
-|Local|lugar em que a reunião aconteceu oficialmente|
-|Duração|descreve horário de início e termino da reunião HH:MM ~ HH:MM|
-|Participantes|indicar o nome e papel das pessoas presentes|
-|Objetivos|explicita a pauta da reunião|
-|Registros|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|
-|Pendências|lista de atividades que surgiram para fazer a partir da reunião, ou de items que ficaram a se decidir|
+|**Data**|em que ocorreu a reunião DD/MM/AAAA|
+|**Local**|lugar em que a reunião aconteceu oficialmente|
+|**Duração**|descreve horário de início e termino da reunião HH:MM ~ HH:MM|
+|**Participantes**|indicar o nome e papel das pessoas presentes|
+|**Objetivos**|explicita a pauta da reunião|
+|**Registros**|parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas|
+|**Pendências**|lista de atividades que surgiram para fazer a partir da reunião, ou de items que ficaram a se decidir|
 
 ## 6 - Referências
 
