@@ -39,5 +39,5 @@
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
     * :white_check_mark: [Requisitos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Requisitos)
 * :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos)
-    * :arrows_clockwise: [Riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos)
+    * :white_check_mark: [Riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos)
 
