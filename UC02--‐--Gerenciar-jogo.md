@@ -43,12 +43,16 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 ##### [FA02] - Atualizar jogo.
 1. O Usuário seleciona o jogo que irá editar.
 2. O sistema abre a página do jogo com os campos preenchidos.
-3. O Usuário seleciona a opção de atualizar o jogo.
-4. O usuário altera os dados dos jogos. [RN01]
+3. O usuário altera os dados dos jogos. [RN01]
+4. O usuário seleciona a opção para salvar as informações. [FA03] 
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O usuário recebe uma mensagem de confirmação.
 7. O usuário aceita os termos.
 8. O caso de uso é encerrado.
+
+##### [FA03] - Cancelar atualização.
+1. O usuário seleciona a opção para cancelar a edição do jogo.
+2. O caso de uso é encerrado.
 
 #### 4.3 - Fluxo de Exceção
 
@@ -74,15 +78,7 @@ No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os ca
 | Nome                            | Texto com no máximo 100 caracteres     | Sim                  |
 | Descrição                       | Texto com no máximo 1000 caracteres    | Sim                  |
 | Ano de lançamento               | Data selecionada através de calendário | Sim                  |
-| Categoria                       | Texto com no máximo 20 caracteres      | Sim                  |
-| Imagens para download           |                                        | Não                  |
-| Vídeos para download            |                                        | Não                  |
-| Trilha sonora para download     |                                        | Não                  |
-| Imagens                         |                                        | Sim                  |
-| Vídeos                          |                                        | Sim                  |
-| Pacote com instaladores Linux   |                                        | Sim                  |
-| Pacote com instaladores Windows |                                        | Sim                  |
-| Pacote com instaladores MacOS   |                                        | Sim                  |
+| Versão                          | Palavra com no máximo 10 caracteres    | Sim                  |
 | Equipe de desenvolvedores       | Texto com no máximo 1000 caracteres    | Sim                  |
 | Link para o repositório GitHub  | Texto com no máximo 256 caracteres     | Não                  |
 
