@@ -11,13 +11,8 @@
 |**Requerente da mudança**|caso de uso muito grande|
 |**Responsável pela análise**|Marcelo Ferreira|
 |**Motivo**|O caso de uso incluia um grande número de funcionalidades fazendo com que a complexidade de implementação ficasse alta dificultando que várias pessoas desenvolvessem o mesmo caso de uso.|
-|**Impactos nos requisitos**|O impacto ocorrerá somente no nível de caso de uso de forma que serão extraídos outros 3 casos de uso de um deles.<br>
-O gerenciar jogos tornou-se: Gerenciar jogo; Manter categoria; Manter mídias; Gerenciar pacotes;|
-|**Ações necessárias para mudança**|O caso de uso serão estraídos os seguintes atributos de acordo com as Regras de negócio do UC02 e adicionados em um novo caso de uso:<br>
-Manter categoria: Categoria; Prêmios;<br>
-Manter Mídias: Imagens para download; Vídeos para download; Trilha sonora para download; Imagens; Vídeos;<br>
-Gerenciar pacotes: Plataforma dos pacotes; Pacotes;<br><br>
-Após extrair estes casos de uso, deve especificar cada um deles|
+|**Impactos nos requisitos**|O impacto ocorrerá somente no nível de caso de uso de forma que serão extraídos outros 3 casos de uso de um deles.<br> **O gerenciar jogos tornou-se**: Gerenciar jogo; Manter categoria; Manter mídias; Gerenciar pacotes;|
+|**Ações necessárias para mudança**|O caso de uso serão estraídos os seguintes atributos de acordo com as Regras de negócio do UC02 e adicionados em um novo caso de uso:<ul><li>Manter categoria: <ul><li>Categoria; </li><li>Prêmios;</li></ul> </li><li> Manter Mídias: <ul><li>Imagens para download;</li> <li>Vídeos para download;</li> <li>Trilha sonora para download;</li> <li>Imagens; </li><li> Vídeos;</li></ul> </li><li> Gerenciar pacotes: <ul><li>Sistema Operacional dos pacotes;</li> <li> Pacotes;</li></ul> </li></ul> Após extrair estes casos de uso, deve especificar cada um deles|
 |**Tempo estimado**|20h|
 |**Custo estimado**|R$: 306,00|
 |**Prioridade**|urgente|
