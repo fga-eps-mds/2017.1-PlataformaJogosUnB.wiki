@@ -23,24 +23,22 @@ Ao final desse caso de uso, o jogo deverá ter sido devidamente inserido, atuali
 O fluxo principal inicia quando o usuário administrador seleciona a opção de gerenciar jogo.
 </p>
 
-1. O caso de uso não é incluído.
+1. O caso de uso UC03 Logar no sistema é incluído.
 2. O sistema carrega os jogos registrados.
 3. O usuário seleciona adicionar um jogo. [FA01, FA02]
 4. O usuário preenche todos os campos. [RN01]
 5. O usuário clicar no botão salvar.
 6. O sistema valida os dados. [FE01][FE02]
-6. O sistema retorna mensagem de sucesso ao usuário.
-7. Usuário é redirecionado para visualização do jogo.
+7. O sistema retorna mensagem de sucesso ao usuário.
 8. O caso de uso se encerra.
 
 #### 4.2 - Fluxos Alternativos
 ##### [FA01] - Excluir jogo.
 1. O usuário seleciona o jogo que irá excluir.
-2. O sistema abre a página do jogo.
-3. Usuário seleciona a opção de excluir o jogo.
-4. O usuário recebe uma mensagem de confirmação.
-5. O usuário aceita os termos.
-6. O caso de uso é encerrado.
+2. Usuário seleciona a opção de excluir o jogo.
+3. O usuário recebe uma mensagem de confirmação.
+4. O usuário aceita os termos.
+5. O caso de uso é encerrado.
 
 ##### [FA02] - Atualizar jogo.
 1. O Usuário seleciona o jogo que irá editar.
