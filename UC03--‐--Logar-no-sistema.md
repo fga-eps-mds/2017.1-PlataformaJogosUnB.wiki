@@ -21,10 +21,10 @@ O usuário estará logado, possui acesso a todas as áreas do sistema.
 O fluxo principal inicia quando o usuário administrador abre a página do site.
 </p>
 
-1. Usuário clica no botão que o redireciona para a tela de login.
-2. Na tela de login, serão requisitados o _e-mail_ e senha do usuário.
+1. Usuário digita a URL correspondente para acessar a tela de Login.
+2. Na tela de login, serão requisitados o nome de usuário e senha do usuário.
 3. O usuário preenche todos os campos. [RN01][FA01]
-4. O usuário clica o botão de entrar. [FE01]
+4. O usuário clica o botão de entrar. [FE01][FE02]
 5. O sistema redireciona o usuário para a página de gestão da plataforma.[FA02]
 6. O caso de uso é encerrado.
 
@@ -44,16 +44,21 @@ O fluxo principal inicia quando o usuário administrador abre a página do site.
 
 #### 4.3 - Fluxo de Exceção
 
-##### [FE01] - Validação de dados.
+##### [FE01] - Nome de usuário errado.
 <p align="justify">
-No passo 4 do fluxo principal, o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo 3.
+No passo 4 do fluxo principal, o usuário preenche os campos requisitados de maneira incorreta. O sistema retorna ao passo 3.
+</p>
+
+##### [FE02] - Senha incorreta.
+<p align="justify">
+No passo 4 do fluxo principal, o usuário preenche os campos requisitados de maneira incorreta. O usuário insere a senha novamente.
 </p>
 
 ### 5 - Regras de Negócio
 ##### [RN01] - Dados de login
 
 
-| Nome do campo                   | Formato                                           | Obrigatoriedade      |   
-|:-------------------------------:|:-------------------------------------------------:|:--------------------:|
-| Nome de usuário                 | Texto com no máximo 30 caracteres                 | Sim                  |
-| Senha                           | Texto com no mínimo 8 e no máximo 12 caracteres   | Sim                  |
+| Nome do campo  | Formato                | Obrigatoriedade |   
+|:--------------:|:---------------------------------------:|:----:|
+| Nome de usuário| Texto com no máximo 30 caracteres       | Sim  |
+| Senha | Texto com no mínimo 8 caracteres, sequência de caracteres não utilizada usualmente (Ex.: 1234, abcd), deve conter letras e números e não deve ser semelhante a informações pessoais| Sim |
