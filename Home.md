@@ -25,8 +25,8 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 # Tecnologias utilizadas
 
 A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
-
-[ ![Python](../imagem/tecnologia/python.png) ](https://www.python.org/)
+![Python](../imagem/tecnologia/python.png)
+[![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
 [![Django](../imagem/tecnologia/django.png)](https://www.djangoproject.com/)
 [![PostgreSQL](../imagem/tecnologia/postgresql.png)](https://www.postgresql.org/)
 [![Git](../imagem/tecnologia/git.png)](https://git-scm.com/)
@@ -42,7 +42,7 @@ Veja como contribuir:
 # Integrantes
 
 |Nome|Github|
-|---|------|
+|----|------|
 |Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
 |Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 |Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
