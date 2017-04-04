@@ -8,7 +8,7 @@
 |13/03/2017|1.2|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |13/03/2017|1.3|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |14/03/2017|1.4|Melhoria em riscos de alto nível, cronograma de marcos, premissas e restrições | Marcelo Ferreira |
-|30/03/2017|1.4|Melhoria e correções de informações a respeito da proposta do projeto | Eduardo Nunes |
+|30/03/2017|1.5|Melhoria e correções de informações a respeito da proposta do projeto | Eduardo Nunes |
 ## Sumário
 1.  [Introdução](#1---introdu%C3%A7%C3%A3o)
 1.  [Descrição do projeto](#2---descri%C3%A7%C3%A3o-do-projeto)
