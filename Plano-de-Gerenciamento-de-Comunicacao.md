@@ -15,39 +15,37 @@
 1. [Reuniões](#5---reuniões)
 1. [Referências](#6---referências)
 
-PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
-
 ## 1 - Introdução
 
-Este documento define o conjunto de ferramentas e estratégias de comunicação internas e externas a serem utilizadas para a comunicação entre os envolvidos na Plataforma de Jogos UnB Gama.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento define o conjunto de ferramentas e estratégias de comunicação internas e externas a serem utilizadas para a comunicação entre os envolvidos na Plataforma de Jogos UnB.
 
 ## 2 - Objetivo
 
-Este documento possui como principal objetivo definir explicitamente os recursos de comunicação a serem utilizados ao longo do projeto. Com o uso destes recursos, objetiva-se mitigar ao máximo os riscos relacionados à comunicação, de modo a  melhor estabelecer os objetivos e prioridades da equipe, e alinhar os propósitos desta.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento possui como principal objetivo, definir explicitamente os recursos de comunicação a serem utilizados ao longo do projeto. Com o uso destes recursos, objetiva-se mitigar ao máximo os riscos relacionados à comunicação, de modo a  melhor estabelecer os objetivos e prioridades da equipe, e alinhar os propósitos desta.
 
 ## 3 - Ferramentas de comunicação
 
-As ferramentas utilizadas como forma de comunicação da equipe serão determinados pela necessidade de comunicação interna e externa. A comunicação interna é para as equipes de gerenciamento e desenvolvimento do projeto, enquanto a externa é a que será utilizada para comunicação com clientes e demais partes interessadas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As ferramentas utilizadas como forma de comunicação da equipe serão determinados pela necessidade de comunicação interna e externa. A comunicação interna é para as equipes de gerenciamento e desenvolvimento do projeto, enquanto a externa é a que será utilizada para comunicação com clientes e demais partes interessadas.
 
-Deve-se selecionar também uma ferramenta possibilite comunicação com vídeo chamadas para garantir a comunicação interna e externa em casos da necessidade de haver reunições remotas, onde há a dificuldade de reunir todos os interessados em um local físico. A ferramenta deve possibilitar que no mínimo uma das equipes do projeto participe integralmente da reunião.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deve-se selecionar também uma ferramenta possibilite comunicação com vídeo chamadas para garantir a comunicação interna e externa em casos da necessidade de haver reuniões remotas, onde há a dificuldade de reunir todos os interessados em um local físico. A ferramenta deve possibilitar que no mínimo uma das equipes do projeto participe integralmente da reunião.
 
 A escolha das ferramentas de comunicação devem contemplar os seguintes tópicos:
 
-* Formalidade: é necessária uma forma de comunicação mais formal entre as partes interessadas.
-* Rapidez: é preciso uma ferramenta de comunicação rápida no qual seja possível passar informações urgentes a todos os membros.
-* Comunicação durante trabalho: precisa ser provida uma ferramenta que seja capaz de auxiliar o trabalho em grupo.
-* Organização: a ferramenta deve possibilitar a separação da comunicação entre a equipe de gerência, desenvolvimento e as partes interessadas.
+* **Formalidade:** é necessária uma forma de comunicação mais formal entre as partes interessadas.
+* **Rapidez:** é preciso uma ferramenta de comunicação rápida no qual seja possível passar informações urgentes a todos os membros.
+* **Comunicação durante trabalho:** precisa ser provida uma ferramenta que seja capaz de auxiliar o trabalho em grupo.
+* **Organização:** a ferramenta deve possibilitar a separação da comunicação entre a equipe de gerência, desenvolvimento e as partes interessadas.
 
 
 ## 4 - Estratégia de comunicação
 
-As estratégias de comunicação devem garantir que haja a comunicação entre a equipe de desenvolvimento do projeto e as demais partes interessadas. São necessárias reuniões semanais para nivelamento da visão da equipe em relação o projeto e realização de atividades que exijam decisões em grupo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As estratégias de comunicação devem garantir que haja a comunicação entre a equipe de desenvolvimento do projeto e as demais partes interessadas. São necessárias reuniões semanais para nivelamento da visão da equipe em relação o projeto e realização de atividades que exijam decisões em grupo.
 
-É preciso indicar quais ferramentas serão utilizadas em cada estratégia de comunicação facilitando a decisão de qual canal usar na comunicação das partes interessadas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É preciso indicar quais ferramentas serão utilizadas em cada estratégia de comunicação facilitando a decisão de qual canal usar na comunicação das partes interessadas.
 
 ## 5 - Reuniões
 
-Todas as reuniões marcadas deverão ser dumentadas na forma de atas, estas devem ter uma estrutura que seja possível determinar os participantes da reunião, a data em que ocorreu, os objetivos estabelecidos, as decisões tomadas e os trabalhos futuros que foram definidos a partir da reunião.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Todas as reuniões marcadas deverão ser documentadas na forma de atas, estas devem ter uma estrutura que seja possível determinar os participantes da reunião, a data em que ocorreu, os objetivos estabelecidos, as decisões tomadas e os trabalhos futuros que foram definidos a partir da reunião.
 
 | | |
 |-|-|
