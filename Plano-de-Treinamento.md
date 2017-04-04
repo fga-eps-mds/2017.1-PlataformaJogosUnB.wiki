@@ -22,18 +22,18 @@
 
 ## 1 - Introdução
 
-Este documento tem como objetivo de registrar o planejamento dos treinamentos que serão realizados para propiciar que conhecimentos técnicos e boas práticas possam possibilitar uma maior produtividade dos membros na execução do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem como objetivo de registrar o planejamento dos treinamentos que serão realizados para propiciar que conhecimentos técnicos e boas práticas possam possibilitar uma maior produtividade dos membros na execução do projeto.
 
 ## 2 - Objetivos das séries de treinamentos
 
-Será realizado duas séries de treinamentos, para capacitação dos membros da equipe. Por parte da gestão, utilizaremos estes treinamentos para identificar dificuldades e facilidades dos membros de MDS. Com esta medida pretendemos diminuir a curva de aprendizado dos membros, em relação aos temas apresentados nos treinamentos, introduzi-los às tecnologias com mais rapidez e facilitar a identificação de dificuldades da equipe.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Será realizado duas séries de treinamentos, para capacitação dos membros da equipe. Por parte da gestão, utilizaremos estes treinamentos para identificar dificuldades e facilidades dos membros de MDS. Com esta medida pretendemos diminuir a curva de aprendizado dos membros, em relação aos temas apresentados nos treinamentos, introduzi-los às tecnologias com mais rapidez e facilitar a identificação de dificuldades da equipe.
 
 ## 3 - Primeira série de treinamentos - Treino Herói-Mirim
-A primeira série de treinamentos tem como objetivo introduzir os membros de MDS ao desenvolvimento de software. Tratando em seus treinamentos temas como Metodologias de desenvolvimento de software, documentação de software. Juntamente, com essa ideia pretendemos nivelar o conhecimento de certas ferramentas que serão úteis ao longo do desenvolvimento do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A primeira série de treinamentos tem como objetivo introduzir os membros de MDS ao desenvolvimento de software. Tratando em seus treinamentos temas como Metodologias de desenvolvimento de software, documentação de software. Juntamente, com essa ideia pretendemos nivelar o conhecimento de certas ferramentas que serão úteis ao longo do desenvolvimento do projeto.
 
-Determinaremos a série de treinamentos Treino Herói-Mirim obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Determinaremos a série de treinamentos Treino Herói-Mirim obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
 
-Temas relacionados a primeira série de treinamentos:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temas relacionados a primeira série de treinamentos:
 
 * Introdução às metodologias de software e documentação de software
 * Orientação à objetos
@@ -43,29 +43,29 @@ Temas relacionados a primeira série de treinamentos:
 
 ## 4 - Segunda série de treinamentos - Treino de Herói
 
-A segunda série de treinamentos tem como objetivo capacitar, tecnicamente, os membros das equipes de MDS e GPP, à utilizarem as ferramentas necessárias para o desenvolvimento do projeto. Tratando em seus treinamentos, temas relacionados às tecnologias que serão utilizadas na produção da solução de software.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A segunda série de treinamentos tem como objetivo capacitar, tecnicamente, os membros das equipes de MDS e GPP, à utilizarem as ferramentas necessárias para o desenvolvimento do projeto. Tratando em seus treinamentos, temas relacionados às tecnologias que serão utilizadas na produção da solução de software.
 
-Determinaremos a série de treinamentos Treino Herói obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Determinaremos a série de treinamentos Treino Herói obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
 
-Temas relacionados a segunda série de treinamentos:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temas relacionados a segunda série de treinamentos:
 * Python
 * Django, Html e CSS
 
-A segunda série de treinamentos terá tempo total de 8h
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A segunda série de treinamentos terá tempo total de 8h
 
 ## 5 - Estratégia do treinamento
 
-Os treinamentos serão divididos em duas principais vertentes, parte teórica e prática. A parte teórica é caracterizado por introduzir, por meio de palestra, teorias e informações a respeito do conteúdo proposto que será ministrado. A parte prática, para sua execução, será necessário a elaboração de exercícios para fixação do conteúdo, apresentado na parte teórica. Sendo que, para a resolução dos exercícios, serão realizadas dinâmicas, com base na proposta do responsável pelo treinamento, poderá ser individual ou coletiva.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os treinamentos serão divididos em duas principais vertentes, parte teórica e prática. A parte teórica é caracterizado por introduzir, por meio de palestra, teorias e informações a respeito do conteúdo proposto que será ministrado. A parte prática, para sua execução, será necessário a elaboração de exercícios para fixação do conteúdo, apresentado na parte teórica. Sendo que, para a resolução dos exercícios, serão realizadas dinâmicas, com base na proposta do responsável pelo treinamento, poderá ser individual ou coletiva.
 
 ## 6 - Estrutura dos treinamentos
 
-Para a identificação do escopo e a viabilidade dos treinamentos optamos por estruturar um template para a descrição dos treinamentos, utilizando como base a NBR ISO 10015:2001.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a identificação do escopo e a viabilidade dos treinamentos optamos por estruturar um template para a descrição dos treinamentos, utilizando como base a NBR ISO 10015:2001.
 
 ## 7 - Treinamentos
 
 ### 7.1 - Treino Heroi-Mirim
 
-**Tema**: Introdução ao Git - comandos básicos e avançados
+#### 7.1.1 - **Tema**: Introdução ao Git - comandos básicos e avançados
 
 | | |
 |-|-|
@@ -78,7 +78,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h45m|
 |**Responsável pelo treinamento**|Arthur Temporim e Matheus Miranda|
 
-**Tema**: Introdução às Metodologias de Software e a importância dos artefatos de documentação
+#### 7.1.2 - **Tema**: Introdução às Metodologias de Software e a importância dos artefatos de documentação
 
 | | |
 |-|-|
@@ -91,7 +91,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h45m|
 |**Responsável pelo treinamento**|Eduardo Nunes|
 
-**Tema**: Orientação a objetos - uma implementação python
+#### 7.1.3 - **Tema**: Orientação a objetos - uma implementação python
 
 | | |
 |-|-|
@@ -104,7 +104,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|02h00m|
 |**Responsável pelo treinamento**|Marcelo Ferreira|
 
-**Tema**: Vim - Introdução ao uso da ferramenta
+#### 7.1.4 - **Tema**: Vim - Introdução ao uso da ferramenta
 
 | | |
 |-|-|
@@ -117,7 +117,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h00m|
 |**Responsável pelo treinamento**|Artur Bersan|
 
-**Tema**: Bash - Introdução ao uso de comandos Shell no Linux
+#### 7.1.5 - **Tema**: Bash - Introdução ao uso de comandos Shell no Linux
 
 | | |
 |-|-|
@@ -130,7 +130,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|00h00m|
 |**Responsável pelo treinamento**|Artur Temporim e Matheus Miranda|
 
-**Tema**: Javascript - Fundamentos de utilização do Javascript em browsers
+#### 7.1.6 - **Tema**: Javascript - Fundamentos de utilização do Javascript em browsers
 
 | | |
 |-|-|
@@ -145,7 +145,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 
 ### 7.2 - Treino de Heroi
 
-**Tema**: Python e Django
+#### 7.2.1 - **Tema**: Python e Django
 
 | | |
 |-------|--|
@@ -158,7 +158,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|5 dias|
 |**Responsável pelo treinamento**|Membros de MDS|
 
-**Tema**: django-rest
+#### 7.2.2 - **Tema**: django-rest
 
 | | |
 |-------|--|
@@ -171,7 +171,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Tempo realizado**|1h30m|
 |**Responsável pelo treinamento**|Membros de MDS|
 
-**Tema**: React
+#### 7.2.3 - **Tema**: React
 
 | | |
 |-------|--|
@@ -182,8 +182,8 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever códigos na sintaxe do Javascript e entender o seu funcionamento|
 |**Tempo estimado**|5 dias|
 |**Tempo realizado**| |
-
 |**Responsável pelo treinamento**|Membros de MDS|
+
 ## 8 - Referências
 
 [NBR ISO 10015:2001 - Gestão da qualidade - Diretrizes para
