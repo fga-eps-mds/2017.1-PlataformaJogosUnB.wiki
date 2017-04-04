@@ -43,8 +43,7 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 
 ### 3.1 - Chef + Chake + Vagrant + Virtual Box
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e configuração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas Chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para configuração automatizada do ambiente de desenvolvimento foram utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant. Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e configuração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas Chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma vez que, para configuração das ferramentas acima citadas é necessário a instalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
 
@@ -56,12 +55,14 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 
 ### 3.3 - Git / GitHub
 
-O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código, a qual será armazenada na estrutura de uma Wiki.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código, a qual será armazenada na estrutura de uma Wiki.
 Para hospedagem do código fonte, documentações e outros itens do projeto será utilizado um repositório no Github.
 
 ## 4 - Gerenciamento de repositórios de código
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github, o oficial mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software, e o repositório de suporte ao projeto criado dentro da organização "PlataformaJogosUnB", onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem [LINKPARAREPOSITORIO]. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github: 
+* O [Oficial](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
+* O repositório de suporte ao projeto criado dentro da organização [PlataformaJogosUnB](https://github.com/PlataformaJogosUnB), onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem.
 
 ### 4.1 - Política de Commits
 
