@@ -7,6 +7,7 @@
 | 29/03/2017 | 0.2 | Tópicos incrementados ao documento | Arthur Temporim |
 | 30/03/2017 | 1.0 | Primera versão finalizada | Arthur Temporim |
 | 30/03/2017 | 2.0 | Quantificação e Qualificação dos Riscos alterado | Arthur Temporim |
+| 04/04/2017 | 3.0 | Interpretação dos riscos atualizada | Arthur Temporim |
 
 ----------
 ## Sumário
@@ -87,9 +88,10 @@ Os riscos devem ser dividos em 2 grupos de acordo com seu tipo, **positivo** e *
 
 Após o registro dos riscos, eles devem ser organizados na tabela a seguir para melhorar a interpretação relacionando o risco com outros fatores.
 
-| ID | Impacto | Probabilidade | Prioridade | Estratégia | Resposta | Responsável |
-|:--:|:-------:|:-------------:|:----------:|:----------:|:--------:|:-----------:|
-| | | | | | | |
+| ID | Impacto | Probabilidade | Prioridade | Estratégia | Responsável |
+|:--:|:-----:|:-------------:|:----------:|:----------:|:-----------:|
+| Rxn |  |  |  |  |  |
+| **Resposta** <td colspan=5> |
 
 ## 5. Análise qualitativa dos Riscos
 
