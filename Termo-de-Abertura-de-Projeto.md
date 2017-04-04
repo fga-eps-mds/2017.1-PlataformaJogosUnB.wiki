@@ -24,21 +24,21 @@
 
 ## 1 - Introdução
 
-Este documento tem por objetivo introduzir e apresentar as características do projeto de Plataforma de Jogos - UnB gama. Portanto, por meio deste serão apresentadas informações importantes à respeito dos stakeholders, principais objetivos do projeto, riscos que o envolvem, bem como suas características e restrições, e etc.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem por objetivo introduzir e apresentar as características do projeto de Plataforma de Jogos da Universidade de Brasilia. Por meio deste, serão apresentadas informações à respeito dos stakeholders, principais objetivos do projeto, riscos que o envolvem, bem como suas características e restrições.
 
 ## 2 - Descrição do Projeto
 
-A Plataforma de Jogos - UnB gama trata-se de um projeto de desenvolvimento de uma aplicação com infraestrutura para armazenamento, instalação e distribuição de projetos de jogos de código aberto, desenvolvidos pelos alunos das matérias de desenvolvimento de jogos da Universidade de Brasília - Campus Gama.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Plataforma de Jogos - UnB, trata-se de um projeto de desenvolvimento de uma aplicação com infraestrutura para armazenamento, instalação e distribuição de projetos de jogos de código aberto, desenvolvidos pelos alunos da disciplina de Desenvolvimento de Jogos da Universidade de Brasília.
 
 ## 3 - Propósito e justificativa do projeto
 
-Com a oferta das matérias de desenvolvimento de jogos na UnB, diversos projetos de jogos passaram a ser desenvolvidos pelos alunos, com o auxílio dos professores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Atraves das matérias de Desenvolvimento de Jogos da UnB, diversos projetos de jogos passaram a ser desenvolvidos pelos alunos, com o auxílio dos professores e monitores. As principais matérias de desenvolvimentos jogos ofertada no campus da FGA são as matérias de Física para Jogos e Introdução aos Jogos Eletrônicos(IJE).
 
-As principais matérias de desenvolvimentos jogos ofertada no campus da FGA são as matérias de Física para Jogos e Introdução aos Jogos Eletrônicos(IJE). Nos últimos anos, a matéria de Introdução aos Jogos Eletrônicos passou a ser ministradas em conjunto com outras duas matérias dos departamentos de artes e música, também da Universidade de Brasília. Com esse novo tipo de interação das disciplinas, as equipes de criação dos jogos que antes eram formadas apenas por desenvolvedores, passaram a ser compostas também de músicos que compunham a trilha sonora dos jogos e de artistas que desenvolveram a arte e o design dos projetos. Sendo assim, os projetos da disciplina de IJE passaram a ter um elevado nível de qualidade.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos últimos anos, a matéria de Introdução aos Jogos Eletrônicos passou a ser ministradas em conjunto com outras duas matérias dos departamentos de artes e música, também da Universidade de Brasília. Com esse novo tipo de interação das disciplinas, as equipes de criação dos jogos que antes eram formadas apenas por desenvolvedores, passaram a ser compostas também de músicos que compunham a trilha sonora dos jogos e de artistas que desenvolveram a arte e o design dos projetos.
 
-Percebeu-se no entanto, que muitos projetos acabavam se perdendo, uma vez que se perdiam o tracking de quem os realizou e como utilizá-los.  Por não haver uma boa especificação, ou por não se encontrarem em uma forma mais acessível de utilização, ou mesmo por não se saber mais como simplesmente instalar alguns dos jogos, acaba-se desperdiçando assim todo o trabalho e qualidade neles empregados. Devido há falta de um meio de facilitação da distribuição, instalação, utilização e evolução dos jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Muitos dos projetos, finalizados nestas disciplinas, acabavam se perdendo, uma vez que, que nao havia mais o tracking de quem os realizou e como utilizá-los.  Por não haver uma boa especificação, ou por não se encontrarem em uma forma mais acessível de utilização, ou mesmo por não se saber mais como simplesmente instalar alguns dos jogos, acaba-se desperdiçando assim todo o trabalho e qualidade neles empregados. Devido há falta de um meio de facilitação da distribuição, instalação, utilização e evolução dos jogos.
 
-Visto o problema e necessidade acima descritos, torna-se necessário que haja uma Plataforma de Jogos para a UnB, de modo que os jogos possam ser nela encontrados, distribuídos e utilizados de modo muito mais fácil, permitindo que esses trabalhos possam ser cada vez mais valorizados e e melhorados por meio de contribuições.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos problemas e necessidades acima descritos, torna-se necessário que haja uma Plataforma de Jogos para a UnB, de modo que os jogos possam ser facilmente encontrados, distribuídos e utilizados, permitindo que esses trabalhos possam ser cada vez mais valorizados e e melhorados por meio de contribuições.
 
 ## 4 - Objetivo do projeto
 
