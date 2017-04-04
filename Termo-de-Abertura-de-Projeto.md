@@ -8,6 +8,7 @@
 |13/03/2017|1.2|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |13/03/2017|1.3|Justificativa do projeto e objetivo do projeto | Matheus Miranda |
 |14/03/2017|1.4|Melhoria em riscos de alto nível, cronograma de marcos, premissas e restrições | Marcelo Ferreira |
+|30/03/2017|1.4|Melhoria e correções de informações a respeito da proposta do projeto | Eduardo Nunes |
 ## Sumário
 1.  [Introdução](#1---introdu%C3%A7%C3%A3o)
 1.  [Descrição do projeto](#2---descri%C3%A7%C3%A3o-do-projeto)
@@ -24,7 +25,7 @@
 
 ## 1 - Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem por objetivo introduzir e apresentar as características do projeto de Plataforma de Jogos da Universidade de Brasilia. Por meio deste, serão apresentadas informações à respeito dos stakeholders, principais objetivos do projeto, riscos que o envolvem, bem como suas características e restrições.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem por objetivo introduzir e apresentar as características do projeto de Plataforma de Jogos da Universidade de Brasília. Por meio deste, serão apresentadas informações à respeito dos stakeholders, principais objetivos do projeto, riscos que o envolvem, bem como suas características e restrições.
 
 ## 2 - Descrição do Projeto
 
@@ -32,7 +33,7 @@
 
 ## 3 - Propósito e justificativa do projeto
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Atraves das matérias de Desenvolvimento de Jogos da UnB, diversos projetos de jogos passaram a ser desenvolvidos pelos alunos, com o auxílio dos professores e monitores. As principais matérias de desenvolvimentos jogos ofertada no campus da FGA são as matérias de Física para Jogos e Introdução aos Jogos Eletrônicos(IJE).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Através das matérias de Desenvolvimento de Jogos da UnB, diversos projetos de jogos passaram a ser desenvolvidos pelos alunos, com o auxílio dos professores e monitores. As principais matérias de desenvolvimentos jogos ofertada no campus da FGA são as matérias de Física para Jogos e Introdução aos Jogos Eletrônicos(IJE).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos últimos anos, a matéria de Introdução aos Jogos Eletrônicos passou a ser ministradas em conjunto com outras duas matérias dos departamentos de artes e música, também da Universidade de Brasília. Com esse novo tipo de interação das disciplinas, as equipes de criação dos jogos que antes eram formadas apenas por desenvolvedores, passaram a ser compostas também de músicos que compunham a trilha sonora dos jogos e de artistas que desenvolveram a arte e o design dos projetos.
 
@@ -104,13 +105,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Trata-se de alunos que desejam contribuir para o projeto de alguma forma, logo possuem interesse em ajudar na codificação de alguma funcionalidade ou requisito específico.
 
 |Nome|Descrição da contribuição|
+|----|-------------------------|
 |Parley Martins|Estudante da Faculdade do Gama - UnB e irá contribuir com funcionalidades relacionadas ao empacotamento automatizado dos jogos|
 
 ## 7 - Riscos de alto nível
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais riscos identificados para o planejamento deste projeto foram.
 
 |Risco|Nome|Descrição|
-|----|----|---------|
+|-----|----|---------|
 |alto|Desistência de aluno|Algum aluno que compõem as equipes desistir da disciplina que está cursando e consequentemente do projeto|
 |alto|Desinteresse|Equipe pouco motivada a trabalhar e executar o projeto|
 |alto|Problemas com equipamentos|O equipamento de algum membro falhar durante a execução do projeto, pois não há como o projeto prover a manutenção ou aquisição de um novo|
@@ -120,11 +122,11 @@
 ## 8 - Resumo do cronograma de marcos
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este projeto será caracterizado por dois principais pontos de entrega do produto: Release 1 e Release 2.
 
-* (07/03/2017) Abertura do projeto: data em que foi iniciado o projeto.
+* **(07/03/2017)** Abertura do projeto: data em que foi iniciado o projeto.
 
-* (22/04/2017) Release 1: será entregue uma versão já funcional do produto e toda documentação necessária para sua produção.
+* **(22/04/2017)** Release 1: será entregue uma versão já funcional do produto e toda documentação necessária para sua produção.
 
-* (20/06/2017) Release 2 será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
+* **(20/06/2017)** Release 2: será entregue as funcionalidades negociadas com o cliente para o prazo definido, a documentação e a organização do projeto.
 
 ## 9 - Resumo do orçamento
 
@@ -135,7 +137,7 @@
 A tabela abaixo apresenta o custo por hora de um aluno:
 
 |Nome|Valor|Fórmula|
-|-|-|-|
+|----|-----|-------|
 |**Custo Anual**|R$: 11.020,00| - |
 |**Créditos anuais**|48| crédito médio por semestre * 2 |
 |**Crédito por hora**| 15 | Cada crédito é equivalente a 15 horas no semestre |
@@ -158,6 +160,7 @@ A tabela abaixo apresenta o custo por hora de um aluno:
 A partir destas informações foram calculados os seguintes valores do projeto.
 
 |Nome|Valor|
+|----|-----|
 |**Custo aluno**|R$: 2.984,00|
 |**Custo total com recursos humanos**|R$: 38.788,58|
 |**Custo coachs**|R$: 918,33|
