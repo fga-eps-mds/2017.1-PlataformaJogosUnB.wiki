@@ -24,3 +24,6 @@
 <br>
 <br>
 [UC09 - Baixar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC09--‐--Baixar-jogo)
+<br>
+<br>
+[UC11 - Manter categoria](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC11--‐--Manter-categoria)

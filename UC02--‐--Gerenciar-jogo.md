@@ -58,14 +58,14 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção de 
 
 ##### [FE01] - Campo em branco
 <p aling="justify">
-No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os campos requisitados. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
+No passo 6 do fluxo principal ou no passo 5 do [FA02], o usuário preenche os campos requisitados. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
 
 </p>
 
 ##### [FE02] - Dados inválidos
 
 <p aling="justify">
-No passo 8 do fluxo principal ou no passo 6 do [FA02], o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
+No passo 6 do fluxo principal ou no passo 5 do [FA02], o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo de entrada dos dados do respectivo fluxo.
 
 </p>
 
