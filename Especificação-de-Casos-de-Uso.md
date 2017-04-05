@@ -30,3 +30,6 @@
 <br>
 <br>
 [UC12 - Gerenciar pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC12--‐--Gerenciar-pacote)
+<br>
+<br>
+[UC13 - Manter mídia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC13--‐--Manter-mídia)

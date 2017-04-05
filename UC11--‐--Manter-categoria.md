@@ -19,7 +19,7 @@ Ao final desse caso de uso, a categoria deverá ter sido devidamente adicionada,
 ### 4 - Fluxo de Eventos 
 #### 4.1 - Fluxo Principal
 <p align="justify">
-O fluxo principal inicia quando o usuário acessa a opção para manter a categoria.
+O fluxo principal inicia quando o usuário acessa a opção para manter a categoria, por linha de comando ou pela plataforma.
 </p>
 
 1. O caso de uso UC03 Logar no sistema é incluído.
