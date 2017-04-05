@@ -27,3 +27,6 @@
 <br>
 <br>
 [UC11 - Manter categoria](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC11--‐--Manter-categoria)
+<br>
+<br>
+[UC12 - Gerenciar pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC12--‐--Gerenciar-pacote)
