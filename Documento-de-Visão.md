@@ -142,8 +142,8 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 |:----:|---------|
 |Administrador da plataforma|Pessoa que fará o upload dos jogos na Plataforma, divulgando-o e disponibilizando-o para download, e verificará a submissão de novos jogos na plataforma.|
 |Comunidade Acadêmica|Alunos de graduação ou pós-graduação, professores envolvidos nas disciplinas de desenvolvimento de jogos e orientadores de trabalhos acadêmicos, que poderão utilizar a plataforma como ferramenta e/ou as estatísticas geradas por ela.|
-|Jogador|Pessoas que irão realizar o download dos jogos. |
-|Interessado em desenvolvedores e/ou desenvolver| Pessoa física ou jurídica que poderá utilizar a plataforma para contactar os desenvolvedores. Poderão contribuir com os jogos caso desejem, já que o repositório (Git) dos jogos estará disponível.|
+|Jogador|Pessoas que realizarão o download dos jogos. |
+|Interessado em desenvolvedores e/ou  em desenvolver| Pessoa física ou jurídica que poderá utilizar a plataforma para contactar os desenvolvedores. Poderão contribuir com os jogos caso desejem, já que o repositório (GitHub) dos jogos estará disponível.|
 |Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pela correção de falhas nos jogos (“bugs”),  pelo melhoramento desses ao longo do tempo e/ou subsequente requisição para upload.
 
 #### 3.3 Ambiente de Usuário
