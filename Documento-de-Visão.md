@@ -144,7 +144,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 |Comunidade Acadêmica|Alunos de graduação ou pós-graduação, professores envolvidos nas disciplinas de desenvolvimento de jogos e orientadores de trabalhos acadêmicos, que poderão utilizar a plataforma como ferramenta e/ou as estatísticas geradas por ela.|
 |Jogador|Pessoas que realizarão o download dos jogos. |
 |Interessado em desenvolvedores| Pessoa física ou jurídica que poderá utilizar a plataforma para contactar os desenvolvedores.|
-|Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pela correção de falhas nos jogos (“bugs”),  pelo melhoramento desses ao longo do tempo e/ou subsequente requisição para upload.
+|Desenvolvedor e/ou interessado em Jogos eletrônicos|Pessoa responsável pelo desenvolvimento, correção de falhas (“bugs”) e melhoramento dos jogos ao longo do tempo e/ou subsequente requisição para upload.
 
 #### 3.3 Ambiente de Usuário
 
@@ -390,15 +390,15 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Correção de falhas (“bugs”) de um jogo ser aceita pelo administrador<br></td>
+	<td> Ter um jogo hospedado e correção de falhas (“bugs”) de um jogo ser aceita pelo administrador.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Baixo<br></td>
+	<td>Alto<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Possível dificuldade de compreensão do código escrito<br></td>
+	<td>Possível dificuldade de compreensão do código escrito.<br></td>
 </tr>
 </table>
 
