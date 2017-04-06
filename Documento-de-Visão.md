@@ -386,7 +386,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 </tr>
 <tr>
  <th>Responsabilidades</th> 	
-	<td> Reportar falhas (“bugs”) encontradas nos jogos cadastrados na plataforma e realizar requisição para upload da versão melhorada.<br></td>
+	<td> Desenvolver jogos, reportar falhas (“bugs”) encontradas nos jogos cadastrados e realizar requisição para upload da versão melhorada.<br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
