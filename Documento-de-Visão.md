@@ -320,7 +320,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 <tr>
  <th>Tipo</th> 	
 	<td>
-Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos da comunidade acadêmica da UnB.
+Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos da comunidade acadêmica da UnB e contribuidores.
 </td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td> Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos
+	<td> Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos.
 </td>
 </tr>
 <tr>
