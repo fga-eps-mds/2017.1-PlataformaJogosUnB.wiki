@@ -390,7 +390,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td> Ter um jogo hospedado e correção de falhas (“bugs”) de um jogo ser aceita pelo administrador.<br></td>
+	<td> Ter um jogo hospedado, contribuir para o jogo e reportar uma correção de falhas (“bugs”) de um jogo sendo aceita pelo administrador.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
