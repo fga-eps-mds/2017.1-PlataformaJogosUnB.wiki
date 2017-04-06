@@ -252,28 +252,25 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </table>
 
 #### 3.5 Perfis dos Usuários
-##### 3.5.1 Desenvolvedores de jogos da UnB
+##### 3.5.1 Administrador da plataforma
 
 <table>
 <tr>
  <th>Representantes</th> 	
-	<td> Alunos
-</tr>
-<tr>
- <th>Descrição</th> 	
-	<td>Pessoas que desenvolvem jogos na UnB</td>
+	<td> Edson Alvez da Costa Junior ou pessoa designada pelo mesmo.
 </tr>
 <tr>
  <th>Tipo</th> 	
-	<td>Usuário que tem conhecimentos suficientes na área de desenvolvimentos de jogos</td>
+	<td>Usuário que tenha conhecimento para exercer as responsabilidades e permissão para atuar.</td>
 </tr>
 <tr>
  <th>Responsabilidades</th> 	
-	<td> Desenvolver jogos, disponibilizar informações dos jogos para serem adicionados e divulgados na plataforma.<br></td>
+	<td> Hospedar jogos desenvolvidos para download em suas respectivas categorias e exigências da plataforma como contato, descrição, etc.
+  <br></td>
 </tr>
 <tr>
  <th>Critérios de Sucesso</th> 	
-	<td>Ter seus jogos disponibilizados na plataforma<br></td>
+	<td>Ter os jogos disponibilizados na plataforma.<br></td>
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
@@ -281,7 +278,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
-	<td>Falta de um destino final adequado aos jogos produzidos e consequentemente ausência de uma devida divulgação  e distribuição.<br></td>
+	<td>Possível sobrecarga de ativades para o administrador.<br></td>
 </tr>
 </table>
 
@@ -289,13 +286,9 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 <table>
 <tr>
  <th>Representantes</th> 	
-	<td> Professores dos cursos de Engenharia de Software, Ciência da Computação, Engenharia de Computação, de Música e de Desenho Industrial.
+	<td>
+  Alunos de graduação ou pós-graduação, professores envolvidos nas disciplinas de desenvolvimento de jogos e orientadores de trabalhos acadêmicos.
 </tr>
-<tr>
- <th>Descrição</th> 	
-	<td>Visitantes da plataforma interessados na coleta de informações e dados para fins acadêmicos; professores do curso de Música que orientam alunos no desenvolvimento de trilhas sonoras disponibilizadas na plataforma; professores do curso de Desenho Industrial que orientam alunos no desenvolvimento da arte exibida nos jogos. </td>
-</tr>
-<tr>
  <th>Tipo</th> 	
 	<td>Usuários que desejam utilizar os dados gerados para a produção de artigos ou pesquisas científicas.</td>
 </tr>
@@ -317,16 +310,12 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 </table>
 
-##### 3.5.3 Usuários Visitantes da Plataforma
+##### 3.5.3 Jogadores
 
 <table>
 <tr>
  <th>Representantes</th> 	
-	<td> Comunidade de jogadores (gamers)
-</tr>
-<tr>
- <th>Descrição</th> 	
-	<td>Visitantes da plataforma interessados em jogos</td>
+	<td> Comunidade de jogadores (gamers).
 </tr>
 <tr>
  <th>Tipo</th> 	
@@ -352,16 +341,43 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </tr>
 </table>
 
-##### 3.5.4 Usuários Desenvolvedores
+##### 3.5.4 Interessado em desenvolvedores
+
+<table>
+<tr>
+ <th>Representantes</th> 	
+	<td> Comunidade com seus respectivos interesses em desenvolvedores.
+</tr>
+<tr>
+ <th>Tipo</th> 	
+	<td>
+Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas para seus respectivos interesses.
+</td>
+</tr>
+<tr>
+ <th>Responsabilidades</th> 	
+	<td> Contactar desenvolvedor. <br></td>
+</tr>
+<tr>
+ <th>Critérios de Sucesso</th> 	
+	<td>Realizar o contato com o desenvolvedor. <br></td>
+</tr>
+<tr>
+ <th>Envolvimentos</th> 	
+	<td>Alto<br></td>
+</tr>
+<tr>
+ <th>Comentários/problemas</th> 	
+	<td>Possível desuso do contato da parte do desenvolvedor. <br></td>
+</tr>
+</table>
+
+##### 3.5.5 Desenvolvedor e/ou interessado em Jogos eletrônicos
 
 <table>
 <tr>
  <th>Representantes</th> 	
 	<td> Comunidade com conhecimentos de programação.
-</tr>
-<tr>
- <th>Descrição</th> 	
-	<td>Pessoas com conhecimento na área de programação que queiram contribuir com a melhoria de jogos da plataforma</td>
 </tr>
 <tr>
  <th>Tipo</th> 	
@@ -386,7 +402,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 </tr>
 </table>
 
-#### 3.6 Usuários Desenvolvedores
+#### 3.6 Principais necessidades dos Usuários ou dos Envolvidos
 
 |Necessidade |Solução atual| Solução proposta|
 |------------|-------------|-----------------|
@@ -424,7 +440,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 <p align="justify">O sistema irá oferecer uma maneira gratuita para que os alunos da UnB tenham seus jogos disponibilizados na internet. Assim, esperamos oferecer para a comunidade download gratuito de jogos desenvolvidos no ambiente acadêmico da UnB de forma prática e eficiente.
 
-#### 4.2 Resumo dos Recursos
+#### 4.2 Recursos do Produto
 
 | Benefícios para o Cliente | Recurso de Suporte |
 |---------------------------|--------------------|
@@ -433,7 +449,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 | Os usuários podem identificar e reportar bugs | Os bugs encontrados pelos usuários, nos jogos, podem ser reportados através da página do jogo na aplicação, possibilitando uma correção mais eficiente de erros por parte do desenvolvedor. |
 | Possibilidade aos usuários de avaliar e comentar jogos | Os usuários que baixarem os jogos poderão dar um feedback através de comentários e rating, fazendo com que o desenvolvedor tenha noção da aceitação do público. |
 
-### 5. Recursos do Produto
+### 5. Funcionalidades do Produto
 
 <p align="justify">O sistema oferece as seguintes funcionalidades ao usuário:
 
@@ -469,7 +485,7 @@ Usuários que desejam fazer download de jogos grátis desenvolvidos por alunos d
 
 ### 7. Requisitos Não-Funcionais
 
-#### 7.1 Requisitos do Sistema
+#### 7.1 Requisitos de Suportabilidade
 
 * A aplicação deve possibilitar acesso através de navegadores web (Chrome, Firefox, Explorer).
 * A aplicação deve ser utilizada através da internet.
