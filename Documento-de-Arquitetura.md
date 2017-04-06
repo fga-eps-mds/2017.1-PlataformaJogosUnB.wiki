@@ -1,4 +1,4 @@
----
+----------
 ## Histórico  de Revisões
 
 | Data | Versão | Descrição | Autores |
@@ -16,9 +16,10 @@
 | 27/03/2017 | 2.0 | Ajuste revisão do tópico 4.3 | Rafael |
 | 28/03/2017 | 2.1 | Ajuste e revisão dos tópicos 2.2 e 4.1 | Varley |
 | 28/03/2017 | 2.2 | Reelaboração do tópico 7 (tamanho e desempenho) | Ícaro e João |
-| 28/03/2017 | 2.2 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
+| 28/03/2017 | 2.3 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
+| 31/03/2017 | 2.4 | Revisões gerais| Thiago |
+-----------
 
-----------
 ## Sumário
 [1. Introdução](#1-introdução)  
 [2. Representação da Arquitetura](#2-repressentação-da-arquitetura)  
@@ -26,9 +27,9 @@
 [4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
 [5. Visão Lógica](#5-visão-lógica)  
 [6. Visão-de-implementação](#6-visão-de-implementação)  
-[7. Tamanho e Desempenho](#7-tamanho-e-desempenho)
-
+[7. Tamanho e Desempenho](#7-tamanho-e-desempenho)  
 [8. Qualidade](#8-qualidade)
+
 
 ----------
 
@@ -36,11 +37,11 @@
 
 #### 1.1 Finalidade
 
-<p align="justify">Este documento apresenta uma visão geral e abrangente da arquitetura do sistema, além de utilizar uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+<p align="justify">Este documento apresenta uma visão geral e abrangente da arquitetura do sistema, além de utilizar uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema e trazer uma melhor compreensão dos requisitos e forma do projeto.
 
 #### 1.2 Escopo
 
-<p align="justify">A Plataforma de Jogos da UnB  tem como foco solucionar problemas enfrentados pelos alunos e professores da UnB relacionados às disciplinas de desenvolvimento de jogos, os quais são entregues ao final da disciplina. Dentre os problemas atualmente enfrentados, temos a ausência de um local ideal para disponibilização desses jogos e a consequente falta de divulgação dos mesmos. Dessa forma, este documento rege os paradigmas arquiteturais que serão aplicados no software, além de dar uma visão abrangente do comportamento da Plataforma de Jogos da UnB, explorando seus aspectos e peculiaridades e explicitando as tecnologias utilizadas.
+<p align="justify">A Plataforma de Jogos da UnB  tem como foco solucionar problemas enfrentados pelos alunos e professores da UnB relacionados às disciplinas de desenvolvimento de jogos, os quais são entregues ao final da disciplina. Dentre os problemas atualmente enfrentados, temos a ausência de um local ideal para disponibilização desses jogos e a consequente falta de divulgação dos mesmos. Dessa forma, este documento rege os paradigmas arquiteturais que serão aplicados no software, além de dar uma visão abrangente do comportamento da Plataforma de Jogos da UnB, explorando seus aspectos e peculiaridades, explicitando as tecnologias utilizadas e também auxiliará na objetividade do desenvolvimento.
 
 #### 1.3 Definições, acrônimos e abreviações
 
@@ -116,7 +117,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
   </tr>
   <tr>
     <td align="center"><b>Restrições de Arquitetura</b></td>
-    <td align="left">O software será funcional em navegadores que possuem acesso à internet. Será utilizado um ambiente virtual (Virtualenv), com o Python 3 e Django 1.10.6, juntamente com o framework REACT.js, para construção da interface.  Além disso, será adotado como ferramenta para o banco de dados o PostgreSQL e SQLite localmente.</td>
+    <td align="left">O software será funcional em navegadores que possuem acesso à internet. Será utilizado um ambiente virtual (Virtualenv), com o Python 3.5 e Django 1.10.6, juntamente com o framework REACT.js, para construção da interface.  Além disso, será adotado como ferramenta para o banco de dados o PostgreSQL e SQLite localmente.</td>
   </tr>
   </table>
 
@@ -126,12 +127,15 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 | Atores | Descrição |
 |:----:|---------|
 | Jogador | O jogador consumirá os serviços providos pela plataforma e alimentará a plataforma com comentários, avaliações e relatos de bugs dos jogos. |
-| Administrador |  O administrador irá gerenciar os jogos e manter o perfil de administrador dentro da plataforma. Além de poder consumir os serviços da plataforma e poder fazer avaliações e relatos dos bugs dos jogos.|
+| Administrador |  O administrador irá gerenciar os jogos, manterá o perfil de administrador da plataforma, além de poder consumir os serviços da plataforma e poder fazer avaliações e relatos dos bugs dos jogos.|
+| Verificador | O verificador irá inspecionar o jogo baixado e exibir um selo de segurança.|
+| OAoth API |O OAuth autorizará o acesso das informações do jogador os identificando sem requisitar senhas e autenticará o jogador para avaliar e comentar jogos.|
 
 #### 4.2 Diagrama de Casos de Uso
 
 ![Diagrama de Casos de Uso](imagem/diagrama-UC.png)
-<center> <strong>Imagem 2 - </strong> Diagrama de Casos de Uso </center>
+<center> <strong>Imagem 2 - </strong> Diagrama de
+ Casos de Uso </center>
 
 
 
