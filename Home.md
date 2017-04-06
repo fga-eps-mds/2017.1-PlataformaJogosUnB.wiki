@@ -56,4 +56,3 @@ Veja como contribuir:
 |Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
 |Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 |Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-
