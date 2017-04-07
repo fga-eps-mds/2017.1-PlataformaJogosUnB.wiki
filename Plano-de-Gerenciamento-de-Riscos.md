@@ -8,6 +8,7 @@
 | 30/03/2017 | 1.0 | Primera versão finalizada | Arthur Temporim |
 | 30/03/2017 | 2.0 | Quantificação e Qualificação dos Riscos alterado | Arthur Temporim |
 | 04/04/2017 | 3.0 | Interpretação dos riscos atualizada | Arthur Temporim |
+| 04/04/2017 | 3.1 | Atualização das Referências | Arthur Temporim |
 
 ----------
 ## Sumário
@@ -19,6 +20,7 @@
 [6. Análise quantitativa dos Riscos](#6-análise-quantitativa-dos-riscos)  
 [7. Planejamento de Resposta dos Riscos](#7-planejamento-de-resposta-dos-riscos)  
 [8. Controle dos Riscos](#8-controle-dos-riscos)
+[9. Referências](#9-referências)  
 
 ----------
 
@@ -220,3 +222,7 @@ O Controle dos riscos é a implementação da **resposta aos riscos**. Tendo em 
 ### 8.1. Reuniões
 
 Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto. O tempo e atenção devem ser alocados de acordo com o estado de cada risco. A aplicação dessa técnica visa melhorar a gerência de riscos com o monitoramento frequênte dos riscos.
+
+## 5. Referências
+
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
