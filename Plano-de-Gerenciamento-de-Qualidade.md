@@ -19,6 +19,47 @@ O gerênciamento de qualidade serve para garantir que os requisitos do projeto e
 
 Com a execução deste planejamento, uma maior produtividade e menor trabalho, deve ser alnçada, e assim maior custo-benefício.
 
+O Practival Software and Systems Measurement (PSM), será a ferramenta utilizada para identificação e definição de métricas.
+
+
+### 2.1 PSM
+
+O PSM é dividido em 3 camadas:
+
+| Camada | Objeto |
+|:------:|:------:|
+| **Necessidade de Informação** | Informação do Produto |
+| **Conceito Mensurável** | Construção da Medição |
+| **Entidade** | Atributo |
+
+#### 2.1.1 Informação do produto
+
+#### 2.1.1 Construção da Medição
+
+* **Métricas**
+
+Métricas são definidades para gerar informações das necessidades da organização por meio de:
+
+* Identificação dos marcos;
+
+* Relação das métricas entre marcos e entidades;
+
+* Selecionando medições do projeto e processo da organização.
+
+Para encontrar as métricas é necessário definir
+
+* Indicadores
+
+Identificam as métricas nas categorias definidas.
+
+* Métrica Derivada
+
+* Métrica Base
+
+#### 2.1.1 Atributo
+
+### 2.2 Planejamento da Medição
+
 ## 3. Garantia de Qualidade
 
 A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados dos requisitos em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
