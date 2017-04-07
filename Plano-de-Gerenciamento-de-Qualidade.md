@@ -19,8 +19,6 @@ O gerênciamento de qualidade serve para garantir que os requisitos do projeto e
 
 Com a execução deste planejamento, uma maior produtividade e menor trabalho, deve ser alnçada, e assim maior custo-benefício.
 
-(técnicas)
-
 ## 3. Garantia de Qualidade
 
 A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados dos requisitos em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
@@ -40,9 +38,9 @@ definidas.
 
 As inspeções deve ser divida em **Documentos** e **Código**.
 
-### 4.1.1. Documentos
+#### 4.1.1. Documentos
 
-### 4.1.2. Código
+#### 4.1.2. Código
 
 ## 5. Referências
 
