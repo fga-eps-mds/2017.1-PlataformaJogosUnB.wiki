@@ -12,7 +12,7 @@
 * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Teste)
     * :ballot_box_with_check: [Relatório de Testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Testes)
 * :white_check_mark: [Folha de Estilo](https://www.python.org/dev/peps/pep-0008/)
-* :ballot_box_with_check: [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
+* :white_check_mark: [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
 
 ### GPP
 
