@@ -18,26 +18,35 @@ O gerênciamento de qualidade serve para garantir que os requisitos do projeto e
 
 ## 2. Planejamento
 
-Com a execução deste planejamento, uma maior produtividade e menor trabalho, deve ser alnçada, e assim maior custo-benefício.
+Com a execução deste planejamento, uma maior produtividade e menor trabalho deve ser alnçada, e assim maior, custo-benefício.
 
-O Practival Software and Systems Measurement (PSM), será a ferramenta utilizada para identificação e definição de métricas.
-
+O Practival Software and Systems Measurement (PSM), será a o processo de medição utilizado para identificação e definição das métricas.
 
 ### 2.1 PSM
 
-O PSM é dividido em 3 camadas:
+O PSM é um processo de medição dirigido pelos itens críticos dos projetos. Ele utiliza 2 modelos integrados o **Modelo de Processo** e **Modelo de Informação**.
+
+#### 2.1.1 Modelo de Processo
+
+Processo que guia as atividades de medição definidas.
+
+#### 2.1.2 Modelo de Informação
+
+Estrutura que é usada para definição das medidas que serão utilizadas no projeto.
+
+Este modelo é dividido em 3 camadas:
 
 | Camada | Objeto |
 |:------:|:------:|
-| **Necessidade de Informação** | Informação do Produto |
+| **Necessidade de Informação** | Produto de Informação |
 | **Conceito Mensurável** | Construção da Medição |
 | **Entidade** | Atributo |
 
-#### 2.1.1 Informação do produto
+Os seguintes passos devem ser aplicados:
 
+##### 2.1.2.1 Produto de Informação
 
-
-#### 2.1.2 Construção da Medição
+#### 2.1.2.2 Construção Mensurável
 
 Para encontrar as métricas é necessário definir
 
@@ -53,7 +62,9 @@ São as métricas derivadas dos indicadores.
 
 São métricas de um único atributo de um método específico.
 
-#### 2.1.3 Atributo
+##### 2.1.2.3 Atributo
+
+Os atributos das métricas devem ser definidos.
 
 Os atributos de medição são propriedades relevantes para as necessidades de informações.
 
