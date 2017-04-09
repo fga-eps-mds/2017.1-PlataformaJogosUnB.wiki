@@ -1,4 +1,4 @@
-we| Data       | Versão | Modificação | Autor         |
+| Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 03/04/2017 | 0.1    | Estruturando o plano de qualidade    | Marcelo Ferreira  |
 | 06/04/2017 | 0.2    | Atualização dos tópicos do documento. | Arthur Temporim  |
@@ -55,7 +55,7 @@ Este passo deve ser documentado da seguinte forma:
 
 Este passo consiste na identificação das seguintes entidades:
 
-* **Medida Básica**
+* Medida Básica
 
 Medida que inclui um único atributo.
 
@@ -63,7 +63,7 @@ Inclui um atributo mensurável de uma entidade, um método para quantificação 
 
 As medidas básicas devem ser documentadas da seguinte forma:
 
-* **Medida Derivada**
+* Medida Derivada
 
 Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos.
 
@@ -71,7 +71,7 @@ Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemát
 
 As medidas derivadas devem ser documentadas da seguinte forma:
 
-* **Indicadores**
+* Indicadores
 
 Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas.
 
@@ -79,7 +79,7 @@ Inclui valores de medidas básicas ou derivadas, um modelo de análise combinand
 
 Os indicadores devem ser documentadas da seguinte forma:
 
-##### 2.1.2.3 Atributo
+##### 2.1.2.3 Atributos
 
 Os atributos de medição são propriedades relevantes para as necessidades de informações. Um ou mais atributos compõem as métricas definidas.
 
