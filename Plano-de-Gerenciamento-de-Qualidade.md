@@ -1,8 +1,11 @@
-| Data       | Versão | Modificação | Autor         |
+we| Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 03/04/2017 | 0.1    | Estruturando o plano de qualidade    | Marcelo Ferreira  |
 | 06/04/2017 | 0.2    | Atualização dos tópicos do documento. | Arthur Temporim  |
 | 08/04/2017 | 1.0    | Finalização dos tópicos do documento. | Arthur Temporim  |
+| 08/04/2017 | 1.1    | Atualização da descrição do PSM. | Arthur Temporim  |
+| 09/04/2017 | 1.2    | Definição da documentação de métricas. | Arthur Temporim  |
+
 
 ## Sumário
 
@@ -17,8 +20,6 @@
 O gerênciamento de qualidade serve para garantir que os requisitos do projeto e produto sejam validados e cumpridos. A determinação das políticas de qualidade, objetivos e responsabilidades, satisfação das necessidades do projeto são feitas nesse documento de gerenciamento de qualidade.
 
 ## 2. Planejamento
-
-Com a execução deste planejamento, uma maior produtividade e menor trabalho deve ser alnçada, e assim maior, custo-benefício.
 
 O Practival Software and Systems Measurement (PSM), será a o processo de medição utilizado para identificação e definição das métricas.
 
@@ -39,34 +40,50 @@ Este modelo é dividido em 3 camadas:
 | Camada | Objeto |
 |:------:|:------:|
 | **Necessidade de Informação** | Produto de Informação |
-| **Conceito Mensurável** | Construção da Medição |
-| **Entidade** | Atributo |
+| **Conceito Mensurável** | Construção Mensurável |
+| **Entidades** | Atributos|
 
 Os seguintes passos devem ser aplicados:
 
 ##### 2.1.2.1 Produto de Informação
 
+O produto de informação é a coleção de Contruções Mensuráveis com as suas interpretações.
+
+Este passo deve ser documentado da seguinte forma:
+
 #### 2.1.2.2 Construção Mensurável
 
-Para encontrar as métricas é necessário definir
+Este passo consiste na identificação das seguintes entidades:
+
+* **Medida Básica**
+
+Medida que inclui um único atributo.
+
+Inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método.
+
+As medidas básicas devem ser documentadas da seguinte forma:
+
+* **Medida Derivada**
+
+Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos.
+
+Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função.
+
+As medidas derivadas devem ser documentadas da seguinte forma:
 
 * **Indicadores**
 
-Identificam as métricas nas categorias definidas.
+Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas.
 
-* **Métrica Derivada**
+Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador.
 
-São as métricas derivadas dos indicadores.
-
-* **Métrica Base**
-
-São métricas de um único atributo de um método específico.
+Os indicadores devem ser documentadas da seguinte forma:
 
 ##### 2.1.2.3 Atributo
 
-Os atributos das métricas devem ser definidos.
+Os atributos de medição são propriedades relevantes para as necessidades de informações. Um ou mais atributos compõem as métricas definidas.
 
-Os atributos de medição são propriedades relevantes para as necessidades de informações.
+Os atributos das métricas devem ser descritos juntamente com as suas métricas.
 
 ### 2.2 Planejamento da Medição
 
@@ -81,7 +98,7 @@ Esse planejamento utiliza métricas que são definidas para gerar informações 
 
 ## 3. Garantia de Qualidade
 
-A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados dos requisitos em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
+A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
 
 A garantia da qualidade será verificada por meio da aplicação do **PSM**.
 
@@ -89,12 +106,11 @@ A garantia da qualidade será verificada por meio da aplicação do **PSM**.
 
 O controle de qualidade é o processo de monitoramento dos resultados das atividades de qualidade, e assim avaliar o desempenho e executar recomendações necessárias.
 
-A técnica de **Inspeção** deve ser utilizada para o controle de qualidade
+Após as métricas serem coletadas, a técnica de **Inspeção** deve ser utilizada para o controle de qualidade. Buscando verificar se a qualidade que as métricas indicam realmente são verificadas.
 
 ### 4.1. Inspeção
 
-A inspeção consiste no exame do produto para determinar sua conformidade com os padrões definidos. O exame deve ser a verificação das métricas e qualidades esperadas e já
-definidas.
+A inspeção consiste no exame do produto para determinar sua conformidade com os padrões definidos. O exame deve ser a verificação das métricas e qualidades esperadas e já definidas.
 
 As inspeções deve ser divida em **Documentos** e **Código**.
 
@@ -102,11 +118,13 @@ As inspeções deve ser divida em **Documentos** e **Código**.
 
 A inspeção de Documentos será feita por integrantes do grupo de gerência e pelos monitores, uma revisão em busca de possíveis erros e problemas deve ser aplicada para verificar a qualidade desses artefatos.
 
+Um checklist deve ser gerado para a verificação dos documentos e seu resultado deve ser documentado da seguinte forma:
+
 #### 4.1.2. Código
 
 Com a aplicação do **PSM** devem ser definidas métricas, e a partir delas devem ser escolhidas ferramentas que auxiliem essa coleta.
 
-Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas de acordo com os resultados,
+Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas.
 
 ## 5. Referências
 
