@@ -302,7 +302,7 @@ https://www.origin.com/bra/pt-br/store. 21 de Março de 2017 às 19:53.
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Baixo<br></td>
+	<td>Médio<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
@@ -364,7 +364,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 </tr>
 <tr>
  <th>Envolvimentos</th> 	
-	<td>Alto<br></td>
+	<td>Baixo<br></td>
 </tr>
 <tr>
  <th>Comentários/problemas</th> 	
