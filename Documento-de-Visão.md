@@ -460,7 +460,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 - **Buscar jogos**: Essa funcionalidade permite ao usuário filtrar jogos por gênero ou relevância.
 - **Reportar bugs**: Essa funcionalidade permite ao usuário informar aos desenvolvedores a presença de bugs no jogo.
 
-| Recursos | Benefícios |
+| Funcionalidades | Benefícios |
 |----------|------------|
 | Login de usuário | Facilita o procedimento de login do usuário através de uma conta do facebook já existente. |
 | Download do jogo | Com um simples clique na opção de sistema operacional, o usuário poderá baixar o jogo desejado. |
