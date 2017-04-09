@@ -6,6 +6,7 @@
 |23/03/2017|1.1|Melhorando tópicos de Ferramentas, adicionando gerenciamento do controle de versão e do repositório|Matheus Miranda|
 |24/03/2017|1.2|Adicionando itens de configuração, melhorando gerenciamento do controle de versão e do repositório, adicionado gerenciamento de documentos|Marcelo Ferreira|
 |04/04/2017|1.3|Adicionando links aos repositórios, revisando documento e consertando erros ortográficos|Eduardo Nunes|
+|04/04/2017|1.4|Adicionando mapa mental da política de branch |Artur Bersan|
 ## Sumário
 
 1. [Introdução](#1---introdu%C3%A7%C3%A3o)
