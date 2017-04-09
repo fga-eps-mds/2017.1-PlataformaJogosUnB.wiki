@@ -1,0 +1,63 @@
+## Histórico de revisões
+
+| Data      | Versão | Descrição            |  Autores   				        |
+|:---------:|:------:|:--------------------:|:---------------------------------:|
+| 22/03/2017| 1.0    | Versão inicial       | Matheus Miranda |
+
+## Relatório de execução da iteração 1
+
+## Introdução
+
+Neste documento serão descritos os processos e atividades relacionados à execução da iteração 1. Neste objetiva-se então descrever as principais atividades realizadas, além das descrições das abordagem em relação às mudanças e riscos.
+
+## Duração
+
+| Início      | Término |
+|:---------:|:------:|
+| 11/03/2017| 18/03/2017 |
+
+## Macro atividades
+
+#### Abertura de Projeto
+
+- Pendências: Nenhuma;
+- Mudanças: Nenhuma;
+
+#### Comunicação
+
+- Pendências: Estabelecer comunicação com os artistas do campus Darcy Ribeiro, que ficaram responsávei por criar os protótipos de alta fidelidade do sistema;
+- Mudanças: Nenhuma;
+
+#### Planejamento geral do projeto
+
+- Pendências:
+ - Finalizar definição das tecnologias a serem utiliadas;
+ - Validar com os clintes a escolha da tecnologia;
+- Mudanças:
+ - Mudança da estrutura da EAP;
+ - Mudança da estrutura do Cronograma;
+
+#### Treinamento
+
+- Pendências:
+  - Finalizar execução dos treinamentos por parte da equipe de desenvolvimento;
+- Mudanças: Nenhuma;
+
+#### Elicitação de requisitos
+
+- Pendências:
+  - Finalizar construção da árvore de requisitos;
+  - Conseguir prototipação criada pelos artistas do campus Darcy Ribeiro;
+- Mudanças:
+  - Substituição da árvore de rastreabilidade de requisitos por uma matriz de rastreabilidade de requisitos;
+
+#### Organizaçaão dos repositórios GIT
+
+- Pendências: Nenhuma;
+- Mudanças:
+  - Criação e utilização de um repositório de suporte do projeto;
+
+#### Ambientes de desenvolvimento
+
+- Pendências: Nenhuma;
+- Mudanças: Nenhuma;
