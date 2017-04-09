@@ -4,6 +4,7 @@
 | 28/03/2017 | 0.1    | Definindo as saídas e refinando as entradas    | Artur Bersan  |
 | 28/03/2017 | 1.0    | Modularizando o documento    | Artur Bersan  |
 | 01/04/2017 | 1.1    | Refatorando treinamentos e recursos humanos    | Artur Bersan  |
+| 09/04/2017 | 1.2    | Refatorando calculo de reserva    | Artur Bersan  |
 
 ## Sumário
 1. [Entradas](#1-entradas)
@@ -54,11 +55,9 @@ Essa seção irá definir os gastos gerais do projeto. Será analisado o preço 
 ### 1.6 Estimativa de custo de riscos
 Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
-`quantificação do impacto*quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido`
+`quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido`
 
 #### Tendo como um exemplo um risco com os seguintes dados:
-
-quantificação do impacto: `baixo`
 
 quantificação da probabilidade: `baixa`
 
@@ -66,7 +65,7 @@ tempo ou recurso para recuperar o risco ocorrido: `30 horas de trabalho`
 
 ##### Resultado:
 
-`0.2*0.2*(30*15.3) = 18,36`
+`0.2*(30*15.3) = 91,8`
 
 ## 2 Saídas
 Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
