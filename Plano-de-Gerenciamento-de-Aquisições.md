@@ -19,7 +19,7 @@
 ### 2.1 - Condução das aquisições
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A condução das aquisições, se divide em quatro atividades, sendo essas:
 
-#### 2.1.1 - Solicitação da aquisição
+#### 2.1.1 - Solicitação de nova aquisição
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta é a primeira atividade do processo de condução das aquisições. Nessa, qualquer membro da equipe do projeto, que identifique uma ou mais necessidades de aquisição de algum serviço ou produto que seja referente ao desenvolvimento ou manutenção do projeto. Deverá abrir uma solicitação de aquisição obedecendo a estrutura abaixo:
 
 |      |                 |       |            |            |
