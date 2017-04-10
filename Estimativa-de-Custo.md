@@ -9,12 +9,10 @@
 
 1. [Recursos humanos](#1-recursos-humanos)
 2. [Custos gerais](#2-custo-gerais)
-3. [Treinamentos](#3-treinamentos)
-4. [Levantamento de requisitos](#4-levantamento-de-requisitos)
-5. [Definição de arquitetura](#5-defini%C3%A7%C3%A3o-de-arquitetura)
-6. [Gerenciamento](#6-gerenciamento)
-7. [Implementação](#7-implementa%C3%A7%C3%A3o)
-8. [Estimativa de custo de riscos](#8-estimativa-de-custo-de-riscos)
+3. [Primeira iteração](#3-primeira-itera%C3%A7%C3%A3o)
+4. [Segunda iteração](#4-segunda-itera%C3%A7%C3%A3o)
+5. [Terceira iteração](#5-terceira-itera%C3%A7%C3%A3o)
+6. [Estimativa de custo de riscos](#6-estimativa-de-custo-de-riscos)
 
 ### 1. Recursos humanos
 
@@ -35,106 +33,23 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Computador pessoal | Computador pessoal VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
 | Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas. | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
 
-### 3. Treinamentos
+### 3. Primeira iteração
 
-#### Desenvolvimento
+| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
+|-----------|-----------------|-------------|----------------|-----------|
+|Termo de abertura do projeto|||||
+|Comunicação|||||
+|Treino iniciativa vingadores|||||
+|Elicitação de requisitos|||||
+|Organizar repositório GIT|||||
+|Configuração de ambiente |||||
+|Comunicação|||||
 
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Varlei | | | |
-| Ícaro | | | |
-| João | | | |
-| Letícia | | | |
-| Rafael | | | |
-| Thiago | | | |
-| Victor | | | |
-| Vinícius | | | |
 
-#### Gestão
+### 4. Segunda iteração
 
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Artur Bersan | | | |
-| Arthur Temporim | | | |
-| Matheus | | | |
-| Marcelo | | | |
-| Eduardo | | | |
 
-### 4. Levantamento de requisitos
+### 5. Terceira iteração
 
-#### Desenvolvimento
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Varlei | | | |
-| Ícaro | | | |
-| João | | | |
-| Letícia | | | |
-| Rafael | | | |
-| Thiago | | | |
-| Victor | | | |
-| Vinícius | | | |
-
-#### Gestão
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Artur Bersan | | | |
-| Arthur Temporim | | | |
-| Matheus | | | |
-| Marcelo | | | |
-| Eduardo | | | |
-
-### 5. Definição de arquitetura
-
-#### Desenvolvimento
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Varlei | | | |
-| Ícaro | | | |
-| João | | | |
-| Letícia | | | |
-| Rafael | | | |
-| Thiago | | | |
-| Victor | | | |
-| Vinícius | | | |
-
-#### Gestão
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Artur Bersan | | | |
-| Arthur Temporim | | | |
-| Matheus | | | |
-| Marcelo | | | |
-| Eduardo | | | |
-
-### 6. Gerenciamento
-
-#### Desenvolvimento
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Varlei | | | |
-| Ícaro | | | |
-| João | | | |
-| Letícia | | | |
-| Rafael | | | |
-| Thiago | | | |
-| Victor | | | |
-| Vinícius | | | |
-
-#### Gestão
-
-| Integrante | Tempo realizado | Custo/hora | Custo total |
-|------------|-----------------|------------|-------------|
-| Artur Bersan | | | |
-| Arthur Temporim | | | |
-| Matheus | | | |
-| Marcelo | | | |
-| Eduardo | | | |
-
-### 7. Implementação
 
 ### 8. Estimativa de custo de riscos
