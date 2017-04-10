@@ -3,6 +3,7 @@
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
 | 30/03/2017 | 0.3    | Definindo estrutura dos custos de treinamentos | Artur Bersan |
+| 30/03/2017 | 0.3    | Mudando estruturação do documento para recolher custo por iteração | Artur Bersan |
 
 
 ## Sumário
