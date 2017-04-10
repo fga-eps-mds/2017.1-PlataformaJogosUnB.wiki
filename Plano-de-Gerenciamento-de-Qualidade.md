@@ -5,6 +5,7 @@
 | 08/04/2017 | 1.0    | Finalização dos tópicos do documento. | Arthur Temporim  |
 | 08/04/2017 | 1.1    | Atualização da descrição do PSM. | Arthur Temporim  |
 | 09/04/2017 | 1.2    | Definição da documentação de métricas. | Arthur Temporim  |
+| 10/04/2017 | 1.2    | Atualização das tabelas templates e revisão do documento. | Marcelo Ferreira |
 
 
 ## Sumário
@@ -63,6 +64,18 @@ Inclui um atributo mensurável de uma entidade, um método para quantificação 
 
 As medidas básicas devem ser documentadas da seguinte forma:
 
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Tipo de obtenção**|Subjetiva \| Objetiva|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Valores limites**|Indicar os possíveis valores aceitaveis|
+|**Unidade**|Unidade de medida da métrica|
+|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
+|**Local de armazenamento**|Local de armazenamento das medidas|
+
 * Medida Derivada
 
 Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos.
@@ -71,6 +84,19 @@ Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemát
 
 As medidas derivadas devem ser documentadas da seguinte forma:
 
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Medidas básicas Relacionadas**|Indicar quais são as medidas básicas associadas|
+|**Fórmula de obtenção**|Indicar como pode ser calculada ou obtida|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Valores limites**|Indicar os possíveis valores aceitaveis|
+|**Unidade**|Unidade de medida da métrica|
+|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
+|**Local de armazenamento**|Local de armazenamento das medidas|
+
 * Indicadores
 
 Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas.
@@ -78,6 +104,16 @@ Fornece uma estimativa ou avaliação de atributos em relação com as Necessida
 Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador.
 
 Os indicadores devem ser documentadas da seguinte forma:
+
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa o indicador.|
+|**Categorização**|Indicar quais são as métricas associadas|
+|**Local de armazenamento**|Local de acesso às métricas|
+|**Análise do indicador**|Indicar quais são os valores aceitáveis|
+|**Ações recomendadas**|Descreve quais ações são recomendáveis para a análise do indicador|
 
 ##### 2.1.2.3 Atributos
 
@@ -112,7 +148,7 @@ Após as métricas serem coletadas, a técnica de **Inspeção** deve ser utiliz
 
 A inspeção consiste no exame do produto para determinar sua conformidade com os padrões definidos. O exame deve ser a verificação das métricas e qualidades esperadas e já definidas.
 
-As inspeções deve ser divida em **Documentos** e **Código**.
+As inspeções deve ser divida em **Documentos**, **Código** e **Recursos Humanos**
 
 #### 4.1.1. Documentos
 
@@ -125,6 +161,12 @@ Um checklist deve ser gerado para a verificação dos documentos e seu resultado
 Com a aplicação do **PSM** devem ser definidas métricas, e a partir delas devem ser escolhidas ferramentas que auxiliem essa coleta.
 
 Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas.
+
+### 4.1.3. Recursos Humanos
+
+Com a aplicação do **PSM** devem ser definidas métricas e indicadores para que auxiliem na verificação e acompanhamento da equipe na capacitação técnica e a produtividade individual.
+
+Após a definição e identificação destas métricas, devem ser calculados e observados os indicadores para que a equipe de gerência possa tomar as devidas ações garantindo a qualidade do projeto mantendo os recursos humanos produtivos.
 
 ## 5. Referências
 
