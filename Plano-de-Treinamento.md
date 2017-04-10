@@ -5,7 +5,6 @@
 |12/03/2017|1.0|Criação da estrutura base|Eduardo Nunes|
 |13/03/2017|1.1|Adicionando estrutura dos treinamentos|Matheus Miranda|
 |13/03/2017|1.2|Adicionados treinamentos de Orientação a Objetos em python; Django/python|Marcelo Ferreira|
-|14/03/2017|1.3|Adicionados treinamentos de Vim e Bash|Matheus Miranda|
 
 ## Sumário
 
