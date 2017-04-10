@@ -61,5 +61,11 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 5. Terceira iteração
 
+| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
+|-----------|-----------------|-------------|----------------|-----------|
+|Evolução dos artefatos|||||
+|Teste|||||
+|Medição|||||
+|Entrega contínua|||||
 
-### 8. Estimativa de custo de riscos
+### 6. Estimativa de custo de riscos
