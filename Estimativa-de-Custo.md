@@ -49,6 +49,9 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 | Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
 |-----------|-----------------|-------------|----------------|-----------|
+|Evoluir cronograma|||||
+|Elaborar visão|||||
+|Evoluir protótipo de baixa fidelidade|||||
 |Arquitetura do software|||||
 |Revisar documentos|||||
 |Riscos|||||
@@ -64,6 +67,8 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
 |-----------|-----------------|-------------|----------------|-----------|
 |Evolução dos artefatos|||||
+|Especificar caso de uso|||||
+|Escrever código|||||
 |Teste|||||
 |Medição|||||
 |Entrega contínua|||||
