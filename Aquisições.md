@@ -18,4 +18,4 @@
 | Nome do produto | Descrição | Marca | Quantidade | Fornecedor | Preço unitário | Preço total |
 | Notebook pessoal | Intel Core I3 4GB RAM HD 1TB Fit 15F 15.6. | VAIO | 13 | Wallmart | R$ 1.999,00 | R$ 25.987 |
 | Internet |           |       |            |            |                |             |
-| Local para trabalhar |           |       |            |            |                |             |
+| Ambiente de reuniões |           |       |            |            |                |             |
