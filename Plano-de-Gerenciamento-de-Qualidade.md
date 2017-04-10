@@ -5,9 +5,9 @@
 | 08/04/2017 | 1.0    | Finalização dos tópicos do documento. | Arthur Temporim  |
 | 08/04/2017 | 1.1    | Atualização da descrição do PSM. | Arthur Temporim  |
 | 09/04/2017 | 1.2    | Definição da documentação de métricas. | Arthur Temporim  |
-| 10/04/2017 | 1.3    | Atualização das tabelas templates e revisão do documento. | Marcelo Ferreira |
-| 10/04/2017 | 1.4    | Adição do processo básico de medição. | Marcelo Ferreira |
-
+| 09/04/2017 | 1.3    | Definição da Inspeção de Documentos. | Arthur Temporim  |
+| 10/04/2017 | 1.4    | Atualização das tabelas templates e revisão do documento. | Marcelo Ferreira |
+| 10/04/2017 | 1.5    | Adição do processo básico de medição. | Marcelo Ferreira |
 
 ## Sumário
 
@@ -74,6 +74,10 @@ Os seguintes passos devem ser aplicados:
 O produto de informação é a coleção de Contruções Mensuráveis com as suas interpretações.
 
 Este passo deve ser documentado da seguinte forma:
+
+| Necessidade de Informação | Categoria de Informação | Razões |
+|:-------------------------:|:-----------------------:|:------:|
+| | | | |
 
 #### 2.1.2.2 Construção Mensurável
 
@@ -180,6 +184,31 @@ As inspeções deve ser divida em **Documentos**, **Código** e **Recursos Human
 A inspeção de Documentos será feita por integrantes do grupo de gerência e pelos monitores, uma revisão em busca de possíveis erros e problemas deve ser aplicada para verificar a qualidade desses artefatos.
 
 Um checklist deve ser gerado para a verificação dos documentos e seu resultado deve ser documentado da seguinte forma:
+
+| Item | Aceito | Negado | Comentário |
+|:----:|:------:|:------:|:----------:|
+| Organização | | | |
+| Gramática | | | |
+| Coerência | | | |
+| Referências | | | | |
+
+Segue abaixo a descrição de cada item utilizado:
+
+* Organização
+
+Este item deve verificar a organização do documento, índice, itens, subitens, disposição de tabelas, disposição de imagens e outros fatores referêntes à organização do documento.
+
+* Gramática
+
+Este item deve levar em consideração erros gramaticais no documento.
+
+* Coerência
+
+Este item deve verificar se o texto do documento está coerente com todo o documento e com os outros documentos do projeto, verificando se existem informações que não estão coerentes com o projeto.
+
+* Referências
+
+Este item deve verificar se o documento possui referências bibliográficas e se as mesmas são suficientes e relevantes de acordo com seu conteúdo.
 
 #### 4.1.2. Código
 
