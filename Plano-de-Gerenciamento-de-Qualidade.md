@@ -11,11 +11,11 @@
 
 ## Sumário
 
-[1. Introdução](#1-introdução)  
-[2. Planejamento](#2-planejamento)  
-[3. Garantia de Qualidade](#3-garantia-de-qualidade)  
-[4. Controle de Qualidade](#4-controle-de-qualidade)  
-[5. Referências](#5-referências)  
+1. [Introdução](#1-introdução)  
+1. [Planejamento](#2-planejamento)  
+1. [Garantia de Qualidade](#3-garantia-de-qualidade)  
+1. [Controle de Qualidade](#4-controle-de-qualidade)  
+1. [Referências](#5-referências)  
 
 ## 1 - Introdução
 
@@ -40,6 +40,8 @@ As atividades desenpenhadas para a garantia da qualidade serão baseadas no proc
 ##### 2.1.1.1. Estabelecer e sustentar compromisso
 
 Esta atividade do **PSM** é para a manutenção e garantia que ele será utilizado e que ele entrega qualidade para o projeto de software.
+
+Nesta etapa do processo se identifica quais são as necessidades de informação da organização.
 
 ##### 2.1.1.2. Planejamento da medição
 
@@ -90,6 +92,7 @@ As medidas básicas devem ser documentadas da seguinte forma:
 |**Nome**|Nome da medida básica coletada|
 |**Descrição**|Descreve brevemente a métrica|
 |**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Atributos**|Indicar quais são os atributos associados|
 |**Tipo de obtenção**|Subjetiva \| Objetiva|
 |**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
 |**Valores limites**|Indicar os possíveis valores aceitaveis|
@@ -110,6 +113,7 @@ As medidas derivadas devem ser documentadas da seguinte forma:
 |**Nome**|Nome da medida básica coletada|
 |**Descrição**|Descreve brevemente a métrica|
 |**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Atributos**|Indicar quais são os atributos associados|
 |**Medidas básicas Relacionadas**|Indicar quais são as medidas básicas associadas|
 |**Fórmula de obtenção**|Indicar como pode ser calculada ou obtida|
 |**Tipo de escala**|Nominal \| Ordinal \| Intervalo|

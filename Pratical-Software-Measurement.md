@@ -5,78 +5,161 @@
 
 ## Sumário
 
-[1. Introdução](#1-introdução)
-[2. Planejamento](#2-planejamento)
-[3. Garantia de Qualidade](#3-garantia-de-qualidade)
-[4. Controle de Qualidade](#4-controle-de-qualidade)
-[5. Referências](#5-referências)
+1. [Introdução](#1---Introdução)
+1. [Planejamento](#2---Necessidade-de-informação)
+1. [Referências](#5-referências)
 
 ## 1 - Introdução
 
 Este documento tem como objetivo documentar o planejamento de métricas e garantia da qualidade do projeto determinando as medidas básicas, derivadas e os indicadores.
 
-## 2. Planejamento
+## 2 - Necessidade de informações
 
+### 2.1 - Objetivos
 
-### 2.1 PSM
+Como objetivos deste projeto foi identificado dois principais:
 
-O PSM é um processo de medição dirigido pelos itens críticos dos projetos. Ele utiliza 2 modelos integrados o **Modelo de Processo** e **Modelo de Informação**.
+* **Capacitação**: os integrantes da equipe são estudantes de Engenharia de Software e de diferentes semestres do curso. Por conta deste fato e que o projeto está inserido num contexto do ambiente acadêmico, tem-se como objetivos identificados no projeto a objetivação de aperfeiçoar os conhecimentos técnicos, inter-pessoais e desenvolvimento das habilidades de aprendizado.
 
-#### 2.1.1 Modelo de Processo
+* **Qualidade do produto**: apesar de estar inserido no contexto acadêmico este é um projeto real que será levado a produção ao seu término e portanto deve-se prezar pela qualidade do produto e garantia que atenderá as demandas que o originaram.
 
-Processo que guia as atividades de medição definidas.
+### 2.2 - Necessidades de informação
 
-#### 2.1.2 Modelo de Informação
+A necessidade de informação foi baseada nos principais objetivos do projeto e como é possível garantir que estes objetivos sejam alcançados.
 
-Estrutura que é usada para definição das medidas que serão utilizadas no projeto.
+* **Conhecimento técnico dos integrantes**: é preciso saber quais são os conhecimentos técnicos que a equipe tem e o quanto cada um sabe sobre ele. Deseja-se também saber qual a maturidade dos integrantes no desenvolvimento do software.
 
-Este modelo é dividido em 3 camadas:
+* **Qualidade do código**: a qualidade no código reflete a qualidade final do produto no aspecto da performance, estabilidade, confiabilidade entre outros requisitos não funcionais, portanto é preciso saber se o código possui a qualidade de acordo com as medidas a serem definidas.
 
-| Camada | Objeto |
-|:------:|:------:|
-| **Necessidade de Informação** | Produto de Informação |
-| **Conceito Mensurável** | Construção Mensurável |
-| **Entidades** | Atributos|
+* **Participação dos integrantes**: deseja-se saber qual a quantidade de contribuição na construção do produto que um integrante fez.
 
-Os seguintes passos devem ser aplicados:
+## 3 - Medidas
 
-##### 2.1.2.1 Produto de Informação
+As medidas identificadas foram os conceitos mensuráveis.
 
-O produto de informação é a coleção de Contruções Mensuráveis com as suas interpretações.
+### 3.1 - Medidas básicas
 
-Este passo deve ser documentado da seguinte forma:
+#### 3.1.1 - Quantidade de commits
 
-#### 2.1.2.2 Construção Mensurável
-
-Este passo consiste na identificação das seguintes entidades:
-
-* Medida Básica
-
-Medida que inclui um único atributo.
-
-Inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método.
-
-As medidas básicas devem ser documentadas da seguinte forma:
-
-|Campo|Descrição|
+| | |
 |-|-|
-|**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
-|**Categoria**|Categoria ao qual se encaixa a métrica.|
-|**Tipo de obtenção**|Subjetiva \| Objetiva|
-|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
-|**Valores limites**|Indicar os possíveis valores aceitaveis|
-|**Unidade**|Unidade de medida da métrica|
-|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
-|**Local de armazenamento**|Local de armazenamento das medidas|
+|**Nome**|quantidade de <i>commits</i>|
+|**Descrição**|total de <i>commits</i> feito por um colaborador no repositório oficial do projeto|
+|**Categoria**|Performance do Processo|
+|**Atributos**|commit|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|commit unitário|
+|**Método ou procedimento para coleta**|deve-se realizar uma requisição à [api do GitHub](https://developer.github.com/v3/repos/statistics/) e obter o número de commits|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.2 - Quantidade de linhas adicionadas
+
+| | |
+|-|-|
+|**Nome**|quantidade de linhas adicionadas|
+|**Descrição**|total de linhas adicionadas por um colaborador no repositório oficial do projeto em cada semana|
+|**Categoria**|Performance do Processo|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|número de linhas por semana|
+|**Método ou procedimento para coleta**|deve-se realizar uma requisição à [api do GitHub](https://developer.github.com/v3/repos/statistics/) e obter o número de linhas adicionadas|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.3 - Quantidade de linhas removidas
+
+| | |
+|-|-|
+|**Nome**|quantidade de linhas removidas|
+|**Descrição**|total de linhas removidas por um colaborador no repositório oficial do projeto em cada semana|
+|**Categoria**|Performance do Processo|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|número de linhas por semana|
+|**Método ou procedimento para coleta**|deve-se realizar uma requisição à [api do GitHub](https://developer.github.com/v3/repos/statistics/) e obter o número de linhas removidas|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.4 - Complexidade ciclomática do código
+
+| | |
+|-|-|
+|**Nome**|complexidade ciclomática do código|
+|**Descrição**|Realiza a contagem da complexidade ciclomática do código avaliando as funções, métodos e classes|
+|**Categoria**|Qualidade do Produto|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: 1; superior: infinito|
+|**Unidade**|cc|
+|**Método ou procedimento para coleta**|deve-se utilizar a ferramenta [radon](http://radon.readthedocs.io/en/latest/commandline.html) para obter estas informações utilizando o seguinte comando: `radon cc .`|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.5 - Linhas executadas em testes
+
+| | |
+|-|-|
+|**Nome**|linhas executadas em testes|
+|**Descrição**|Realiza a contagem da quantidade de linhas executadas nos testes, ou seja, não verifica as chamadas de função nos testes apenas as execuções das linhas|
+|**Categoria**|Qualidade do Produto|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|linhas testadas|
+|**Método ou procedimento para coleta**|deve-se utilizar a ferramenta [pytest-coverage](https://pytest-cov.readthedocs.io/en/latest/) para obter estas informações utilizando o seguinte comando: `pytest --cov-report term-missing .`|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.6 - Erro na folha de estilo
+
+| | |
+|-|-|
+|**Nome**|erro na folha de estilo|
+|**Descrição**|contagem da quantidade total de erros no código que estão em desacordo com a folha de estilo estabelecida|
+|**Categoria**|Qualidade do Produto|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Nominal|
+|**Valores limites**|inferior: infinito; superior: 0|
+|**Unidade**|pep8 erro|
+|**Método ou procedimento para coleta**|deve-se executar o comando do flake8 utilizando a flag --count e obter o resultado final `flake8 --count .`|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.7 - Contagem de builds quebradas
+
+| | |
+|-|-|
+|**Nome**|contagem de builds quebradas|
+|**Descrição**|contagem da quantidade total de erros na geração das builds pela integração contínua nas branches de desenvolvimento e a estável|
+|**Categoria**|Tamanho e Estabilidade do Produto|
+|**Atributos**|build|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|builds|
+|**Método ou procedimento para coleta**|acessar a página da ferramenta de integração contínua ([travis-CI](https://travis-ci.org/fga-gpp-mds/2017.1-PlataformaJogosUnB/branches)) e realizar a contagem de builds falhas|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.1.8 - Número total de builds
+
+| | |
+|-|-|
+|**Nome**|número total de builds|
+|**Descrição**|contagem da quantidade total de builds geradas pela integração contínua nas branches de desenvolvimento e a estável|
+|**Categoria**|Tamanho e Estabilidade do Produto|
+|**Atributos**|build|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|builds|
+|**Método ou procedimento para coleta**|acessar a página da ferramenta de integração contínua ([travis-CI](https://travis-ci.org/fga-gpp-mds/2017.1-PlataformaJogosUnB/branches)) e anotar a quantidade de builds exibidas pela ferramenta.|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
 
 * Medida Derivada
-
-Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos.
-
-Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função.
-
-As medidas derivadas devem ser documentadas da seguinte forma:
 
 |Campo|Descrição|
 |-|-|
@@ -93,12 +176,6 @@ As medidas derivadas devem ser documentadas da seguinte forma:
 
 * Indicadores
 
-Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas.
-
-Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador.
-
-Os indicadores devem ser documentadas da seguinte forma:
-
 |Campo|Descrição|
 |-|-|
 |**Nome**|Nome da medida básica coletada|
@@ -108,59 +185,6 @@ Os indicadores devem ser documentadas da seguinte forma:
 |**Local de armazenamento**|Local de acesso às métricas|
 |**Análise do indicador**|Indicar quais são os valores aceitáveis|
 |**Ações recomendadas**|Descreve quais ações são recomendáveis para a análise do indicador|
-
-##### 2.1.2.3 Atributos
-
-Os atributos de medição são propriedades relevantes para as necessidades de informações. Um ou mais atributos compõem as métricas definidas.
-
-Os atributos das métricas devem ser descritos juntamente com as suas métricas.
-
-### 2.2 Planejamento da Medição
-
-Esse planejamento utiliza métricas que são definidas para gerar informações das necessidades da organização por meio de:
-
-* Identificação dos marcos;
-
-* Relação das métricas entre marcos e entidades;
-
-* Selecionando medições do projeto e processo da organização.
-
-
-## 3. Garantia de Qualidade
-
-A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
-
-A garantia da qualidade será verificada por meio da aplicação do **PSM**.
-
-## 4. Controle de Qualidade
-
-O controle de qualidade é o processo de monitoramento dos resultados das atividades de qualidade, e assim avaliar o desempenho e executar recomendações necessárias.
-
-Após as métricas serem coletadas, a técnica de **Inspeção** deve ser utilizada para o controle de qualidade. Buscando verificar se a qualidade que as métricas indicam realmente são verificadas.
-
-### 4.1. Inspeção
-
-A inspeção consiste no exame do produto para determinar sua conformidade com os padrões definidos. O exame deve ser a verificação das métricas e qualidades esperadas e já definidas.
-
-As inspeções deve ser divida em **Documentos**, **Código** e **Recursos Humanos**
-
-#### 4.1.1. Documentos
-
-A inspeção de Documentos será feita por integrantes do grupo de gerência e pelos monitores, uma revisão em busca de possíveis erros e problemas deve ser aplicada para verificar a qualidade desses artefatos.
-
-Um checklist deve ser gerado para a verificação dos documentos e seu resultado deve ser documentado da seguinte forma:
-
-#### 4.1.2. Código
-
-Com a aplicação do **PSM** devem ser definidas métricas, e a partir delas devem ser escolhidas ferramentas que auxiliem essa coleta.
-
-Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas.
-
-#### 4.1.3. Recursos Humanos
-
-Com a aplicação do **PSM** devem ser definidas métricas e indicadores para que auxiliem na verificação e acompanhamento da equipe na capacitação técnica e a produtividade individual.
-
-Após a definição e identificação destas métricas, devem ser calculados e observados os indicadores para que a equipe de gerência possa tomar as devidas ações garantindo a qualidade do projeto mantendo os recursos humanos produtivos.
 
 ## 5. Referências
 
