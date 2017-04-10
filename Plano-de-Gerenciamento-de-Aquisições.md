@@ -43,10 +43,10 @@
 #### 2.1.4 Efetuação da compra do produto ou serviço
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta é a quarta e última atividade do processo de condução das aquisições. Após a seleção dos fornecedores, será feita a solicitação do produto ou serviço. No caso do produto deverá ter as seguintes especificações: 
 
-|      |                 |       |            |            |                |             |
-|:----:|:---------------:|:-----:|:----------:|:----------:|:--------------:|:-----------:|
-| **Dado** | Nome do produto | Marca | Quantidade | Fornecedor | Preço unitário | Preço total |
-| **Tipo de dado** | Texto | Texto | Número | Texto | Número | Número | 
+|      |                 |           |       |            |            |                |             |
+|:----:|:---------------:|:---------:|:-----:|:----------:|:----------:|:--------------:|:-----------:|
+| **Dado** | Nome do produto | Descrição | Marca | Quantidade | Fornecedor | Preço unitário | Preço total |
+| **Tipo de dado** | Texto |Texto | Texto | Número | Texto | Número | Número | 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No caso de serviço deverá ser elaborado um Contrato de Preço Fixo Garantido (PFG) com a empresa selecionada. Após esses, finalmente, deverá ser feita a compra ou contratação do serviço.  
 
