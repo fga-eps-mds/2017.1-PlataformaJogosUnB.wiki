@@ -43,10 +43,20 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Elicitação de requisitos|||||
 |Organizar repositório GIT|||||
 |Configuração de ambiente |||||
-|Comunicação|||||
 
 
 ### 4. Segunda iteração
+
+| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
+|-----------|-----------------|-------------|----------------|-----------|
+|Arquitetura do software|||||
+|Revisar documentos|||||
+|Riscos|||||
+|Definir gerenciamento do cronograma|||||
+|Planejar gerenciamento de GCS|||||
+|Qualidade de software|||||
+|Planejar gerenciamento de aquisições|||||
+|Planejar gerenciamento de custo|||||
 
 
 ### 5. Terceira iteração
