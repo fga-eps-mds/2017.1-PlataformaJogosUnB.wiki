@@ -1,0 +1,169 @@
+| Data       | Versão | Modificação | Autor         |
+|------------|--------|-------------|---------------|
+| 10/04/2017 | 0.1    | Definindo medidas básicas. | Marcelo Ferreira |
+
+
+## Sumário
+
+[1. Introdução](#1-introdução)
+[2. Planejamento](#2-planejamento)
+[3. Garantia de Qualidade](#3-garantia-de-qualidade)
+[4. Controle de Qualidade](#4-controle-de-qualidade)
+[5. Referências](#5-referências)
+
+## 1 - Introdução
+
+Este documento tem como objetivo documentar o planejamento de métricas e garantia da qualidade do projeto determinando as medidas básicas, derivadas e os indicadores.
+
+## 2. Planejamento
+
+
+### 2.1 PSM
+
+O PSM é um processo de medição dirigido pelos itens críticos dos projetos. Ele utiliza 2 modelos integrados o **Modelo de Processo** e **Modelo de Informação**.
+
+#### 2.1.1 Modelo de Processo
+
+Processo que guia as atividades de medição definidas.
+
+#### 2.1.2 Modelo de Informação
+
+Estrutura que é usada para definição das medidas que serão utilizadas no projeto.
+
+Este modelo é dividido em 3 camadas:
+
+| Camada | Objeto |
+|:------:|:------:|
+| **Necessidade de Informação** | Produto de Informação |
+| **Conceito Mensurável** | Construção Mensurável |
+| **Entidades** | Atributos|
+
+Os seguintes passos devem ser aplicados:
+
+##### 2.1.2.1 Produto de Informação
+
+O produto de informação é a coleção de Contruções Mensuráveis com as suas interpretações.
+
+Este passo deve ser documentado da seguinte forma:
+
+#### 2.1.2.2 Construção Mensurável
+
+Este passo consiste na identificação das seguintes entidades:
+
+* Medida Básica
+
+Medida que inclui um único atributo.
+
+Inclui um atributo mensurável de uma entidade, um método para quantificação do atributo e um valor resultante da aplicação do método.
+
+As medidas básicas devem ser documentadas da seguinte forma:
+
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Tipo de obtenção**|Subjetiva \| Objetiva|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Valores limites**|Indicar os possíveis valores aceitaveis|
+|**Unidade**|Unidade de medida da métrica|
+|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
+|**Local de armazenamento**|Local de armazenamento das medidas|
+
+* Medida Derivada
+
+Medida que incorpora observações de um atributo, ou informação de 2 ou mais atributos.
+
+Inclui 2 ou mais valores de medidas básicas ou derivadas, uma função matemática de combinação de valores e um valor resultante da função.
+
+As medidas derivadas devem ser documentadas da seguinte forma:
+
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Medidas básicas Relacionadas**|Indicar quais são as medidas básicas associadas|
+|**Fórmula de obtenção**|Indicar como pode ser calculada ou obtida|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Valores limites**|Indicar os possíveis valores aceitaveis|
+|**Unidade**|Unidade de medida da métrica|
+|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
+|**Local de armazenamento**|Local de armazenamento das medidas|
+
+* Indicadores
+
+Fornece uma estimativa ou avaliação de atributos em relação com as Necessidades de Informação definidas.
+
+Inclui valores de medidas básicas ou derivadas, um modelo de análise combinando os valores, um valor resultante da aplicação do modelo e um critério de decisão utilizado para avaliar o valor do indicador.
+
+Os indicadores devem ser documentadas da seguinte forma:
+
+|Campo|Descrição|
+|-|-|
+|**Nome**|Nome da medida básica coletada|
+|**Descrição**|Descreve brevemente a métrica|
+|**Categoria**|Categoria ao qual se encaixa o indicador.|
+|**Categorização**|Indicar quais são as métricas associadas|
+|**Local de armazenamento**|Local de acesso às métricas|
+|**Análise do indicador**|Indicar quais são os valores aceitáveis|
+|**Ações recomendadas**|Descreve quais ações são recomendáveis para a análise do indicador|
+
+##### 2.1.2.3 Atributos
+
+Os atributos de medição são propriedades relevantes para as necessidades de informações. Um ou mais atributos compõem as métricas definidas.
+
+Os atributos das métricas devem ser descritos juntamente com as suas métricas.
+
+### 2.2 Planejamento da Medição
+
+Esse planejamento utiliza métricas que são definidas para gerar informações das necessidades da organização por meio de:
+
+* Identificação dos marcos;
+
+* Relação das métricas entre marcos e entidades;
+
+* Selecionando medições do projeto e processo da organização.
+
+
+## 3. Garantia de Qualidade
+
+A garantia da qualidade é alcançada por meio da verificação da qualidade dos resultados em medições. Com a execução desse processo, é possível chegar ao aprimoramento dos pressos de qualidade.
+
+A garantia da qualidade será verificada por meio da aplicação do **PSM**.
+
+## 4. Controle de Qualidade
+
+O controle de qualidade é o processo de monitoramento dos resultados das atividades de qualidade, e assim avaliar o desempenho e executar recomendações necessárias.
+
+Após as métricas serem coletadas, a técnica de **Inspeção** deve ser utilizada para o controle de qualidade. Buscando verificar se a qualidade que as métricas indicam realmente são verificadas.
+
+### 4.1. Inspeção
+
+A inspeção consiste no exame do produto para determinar sua conformidade com os padrões definidos. O exame deve ser a verificação das métricas e qualidades esperadas e já definidas.
+
+As inspeções deve ser divida em **Documentos**, **Código** e **Recursos Humanos**
+
+#### 4.1.1. Documentos
+
+A inspeção de Documentos será feita por integrantes do grupo de gerência e pelos monitores, uma revisão em busca de possíveis erros e problemas deve ser aplicada para verificar a qualidade desses artefatos.
+
+Um checklist deve ser gerado para a verificação dos documentos e seu resultado deve ser documentado da seguinte forma:
+
+#### 4.1.2. Código
+
+Com a aplicação do **PSM** devem ser definidas métricas, e a partir delas devem ser escolhidas ferramentas que auxiliem essa coleta.
+
+Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas.
+
+#### 4.1.3. Recursos Humanos
+
+Com a aplicação do **PSM** devem ser definidas métricas e indicadores para que auxiliem na verificação e acompanhamento da equipe na capacitação técnica e a produtividade individual.
+
+Após a definição e identificação destas métricas, devem ser calculados e observados os indicadores para que a equipe de gerência possa tomar as devidas ações garantindo a qualidade do projeto mantendo os recursos humanos produtivos.
+
+## 5. Referências
+
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+[PSM](http://www.psmsc.com/Prod_MeasurementRelated.asp). Measures for Success: Lessons Learned from Applying PSM. EUA: Department of Defense US Army, 2004.

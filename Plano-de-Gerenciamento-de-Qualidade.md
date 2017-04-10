@@ -5,7 +5,8 @@
 | 08/04/2017 | 1.0    | Finalização dos tópicos do documento. | Arthur Temporim  |
 | 08/04/2017 | 1.1    | Atualização da descrição do PSM. | Arthur Temporim  |
 | 09/04/2017 | 1.2    | Definição da documentação de métricas. | Arthur Temporim  |
-| 10/04/2017 | 1.2    | Atualização das tabelas templates e revisão do documento. | Marcelo Ferreira |
+| 10/04/2017 | 1.3    | Atualização das tabelas templates e revisão do documento. | Marcelo Ferreira |
+| 10/04/2017 | 1.4    | Adição do processo básico de medição. | Marcelo Ferreira |
 
 
 ## Sumário
@@ -30,7 +31,27 @@ O PSM é um processo de medição dirigido pelos itens críticos dos projetos. E
 
 #### 2.1.1 Modelo de Processo
 
-Processo que guia as atividades de medição definidas.
+As atividades desenpenhadas para a garantia da qualidade serão baseadas no processo básico de medição do <i>Pratical Software & Systems Measurement</i> que pode ser visto na imagem abaixo.
+
+![PSM](imagem/psm_process.png)
+
+<center>Figura 1: Processo básico de medição</center>
+
+##### 2.1.1.1. Estabelecer e sustentar compromisso
+
+Esta atividade do **PSM** é para a manutenção e garantia que ele será utilizado e que ele entrega qualidade para o projeto de software.
+
+##### 2.1.1.2. Planejamento da medição
+
+Este planejamento define quais métricas serão coletadas, como serão coletadas e analisadas, reponsáveis pelas coletas de métricas e identificação de quais são as necessidades de informações.
+
+##### 2.1.1.3. Medir
+
+Esta atividade trata da execução do plano de medição executando a coleta das medidas e calculando as medidas derivadas. Também possui a geração dos indicadores o que pode transforma-se em necessidade de novas informações.
+
+##### 2.1.1.4. Verificar e processar medição
+
+Trata-se da análise das medidas observadas e dos indicadores calculados. É nesta etapa em que se deve realizar a criação de possíveis ações de melhoria para garantir que o a qualidade mantenha-se ou cresça.
 
 #### 2.1.2 Modelo de Informação
 
@@ -162,7 +183,7 @@ Com a aplicação do **PSM** devem ser definidas métricas, e a partir delas dev
 
 Após essa fase de definições, as métricas devem ser coletadas e seus valores interpretados para que as devidas atitudes sejam tomadas.
 
-### 4.1.3. Recursos Humanos
+#### 4.1.3. Recursos Humanos
 
 Com a aplicação do **PSM** devem ser definidas métricas e indicadores para que auxiliem na verificação e acompanhamento da equipe na capacitação técnica e a produtividade individual.
 
