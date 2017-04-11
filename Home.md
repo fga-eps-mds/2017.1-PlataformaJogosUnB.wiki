@@ -26,17 +26,17 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 
 A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
 
-[![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
-[![Django](imagem/tecnologia/django.png)](https://www.djangoproject.com/)
-[![PostgreSQL](imagem/tecnologia/postgresql.png)](https://www.postgresql.org/)
-[![Git](imagem/tecnologia/git.png)](https://git-scm.com/)
-[![React](imagem/tecnologia/react.png)](https://facebook.github.io/react/)
-[![Vagrant](imagem/tecnologia/vagrant.png)](https://www.vagrantup.com/)
-[![Django-Rest](imagem/tecnologia/djangorest.png)](http://www.django-rest-framework.org/)
-[![Cheff](imagem/tecnologia/chef.png)](https://www.chef.io/chef/)
-[![Coveralls](imagem/tecnologia/coveralls.png)](https://coveralls.io/)
-[![Code Climate](imagem/tecnologia/code_climate.png)](https://codeclimate.com)
-[![Travis CI](imagem/tecnologia/travis_ci.png)](https://travis-ci.org/)
+<a href="https://www.python.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/python.png" width=150 height=100></img></a>
+<a href="https://www.djangoproject.com/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/django.png" width=150 height=100></img></a>
+<a href="https://www.postgresql.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/postgresql.png" width=150 height=100></img></a>
+<a href="https://git-scm.com/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/git.png" width=150 height=100></img></a>
+<a href="https://facebook.github.io/react/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/react.png" width=150 height=100></img></a>
+<a href="https://www.vagrantup.com/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/vagrant.png" width=150 height=100></img></a>
+<a href="http://www.django-rest-framework.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/djangorest.png" width=150 height=100></img></a>
+<a href="https://www.chef.io/chef/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/chef.png" width=150 height=100></img></a>
+<a href="https://coveralls.io/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/coveralls.png" width=150 height=100></img></a>
+<a href="https://codeclimate.com"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/code_climate.png" width=150 height=100></img></a>
+<a href="https://travis-ci.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/travis_ci.png" width=150 height=100></img></a>
 
 # Contribir
 
