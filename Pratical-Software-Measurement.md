@@ -120,10 +120,10 @@ As medidas identificadas foram os conceitos mensuráveis.
 |**Atributos**|código|
 |**Tipo de obtenção**|Objetiva|
 |**Tipo de escala**|Nominal|
-|**Valores limites**|inferior: 1; superior: infinito|
+|**Valores limites**|inferior: 1; superior: infinito;<br> A complexidade será vista da seguinte forma nos ranks:<br> <ul><li>A(1 - 5)</li> <li>B(6 - 10)</li> <li> C(11 - 20)</li> <li>D(21 - 30)</li> <li>E(31 - 40)</li> <li>F(41+)</li></ul>|
 |**Unidade**|cc|
-|**Método ou procedimento para coleta**|deve-se utilizar a ferramenta [radon](http://radon.readthedocs.io/en/latest/commandline.html) para obter estas informações utilizando o seguinte comando: `radon cc .`|
-|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+|**Método ou procedimento para coleta**|a contagem é realizada de forma automática pela ferramenta [radon](http://radon.readthedocs.io/en/latest/intro.html#cyclomatic-complexity) quando se utiliza o comando `radon cc .`|
+|**Local de armazenamento**|O resultado não será armazenado|
 
 #### 3.1.5 - Linhas executadas em testes
 
