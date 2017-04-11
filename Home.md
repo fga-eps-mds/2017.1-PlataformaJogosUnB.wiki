@@ -6,27 +6,27 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 
 # Principais funcionalidades
 
-:ballot_box_with_check: Manter os jogos na plataforma;
+- [ ] Manter os jogos na plataforma;
 
-:ballot_box_with_check: Visualizar pagina dos jogos com informações e descrições.
+- [ ] Visualizar pagina dos jogos com informações e descrições.
 
-:ballot_box_with_check: Baixar jogos;
+- [ ] Baixar jogos;
 
-:ballot_box_with_check: Buscar jogos;
+- [ ] Buscar jogos;
 
-:ballot_box_with_check: Avaliar jogos;
+- [ ] Avaliar jogos;
 
-:ballot_box_with_check: Comentar jogos;
+- [ ] Comentar jogos;
 
-:ballot_box_with_check: Relatar bugs;
+- [ ] Relatar bugs;
 
-:ballot_box_with_check: Ranking de jogos;
+- [ ] Ranking de jogos;
 
 # Tecnologias utilizadas
 
 A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manutenção.
 
-[![Python](imagem/tecnologia/python.png)](https://www.python.org/)
+[![Python](../imagem/tecnologia/python.png)](https://www.python.org/)
 [![Django](imagem/tecnologia/django.png)](https://www.djangoproject.com/)
 [![PostgreSQL](imagem/tecnologia/postgresql.png)](https://www.postgresql.org/)
 [![Git](imagem/tecnologia/git.png)](https://git-scm.com/)
