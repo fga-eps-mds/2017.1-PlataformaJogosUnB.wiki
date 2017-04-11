@@ -34,6 +34,9 @@ A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manu
 [![Vagrant](imagem/tecnologia/vagrant.png)](https://www.vagrantup.com/)
 [![Django-Rest](imagem/tecnologia/djangorest.png)](http://www.django-rest-framework.org/)
 [![Cheff](imagem/tecnologia/chef.png)](https://www.chef.io/chef/)
+[![Coveralls](imagem/tecnologia/coveralls.png)](https://coveralls.io/)
+[![Code Climate](imagem/tecnologia/code_climate.png)](https://codeclimate.com)
+[![Travis CI](imagem/tecnologia/travis_ci.png)](https://travis-ci.org/)
 
 # Contribir
 
