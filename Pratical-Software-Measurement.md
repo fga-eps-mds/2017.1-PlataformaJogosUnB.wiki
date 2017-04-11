@@ -340,7 +340,7 @@ As medidas identificadas foram os conceitos mensuráveis.
 |**Categorização**|Porcentagem de build quebradas, Erro na folha de estilo|
 |**Local de armazenamento**|planilha com as medições|
 |**Análise do indicador**|Define-se como critérios para a build que os erros da folha de estilo deve ser 0. É esperado que a porcentagem de builds quebradas seja inferior a 10%.|
-|**Ações recomendadas**|para coberturas de testes abaixo de 90% deve-se adicionar os testes necessários para garantir a cobertura de 90% na próxima iteração.|
+|**Ações recomendadas**|para quando a porcentagem de builds quebradas nas principais branches (master e development) estiver acima de 10%, deve-se investir em mais treinamentos para evitar mais ocorrências.|
 
 ## 5. Referências
 
