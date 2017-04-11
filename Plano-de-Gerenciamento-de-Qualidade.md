@@ -45,7 +45,7 @@ Nesta etapa do processo se identifica quais são as necessidades de informação
 
 ##### 2.1.1.2. Planejamento da medição
 
-Este planejamento define quais métricas serão coletadas, como serão coletadas e analisadas, reponsáveis pelas coletas de métricas e identificação de quais são as necessidades de informações.
+Este planejamento define quais medidas serão coletadas, como serão coletadas e analisadas, reponsáveis pelas coletas de métricas e identificação de quais são as necessidades de informações.
 
 ##### 2.1.1.3. Medir
 
@@ -94,11 +94,11 @@ As medidas básicas devem ser documentadas da seguinte forma:
 |Campo|Descrição|
 |-|-|
 |**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
-|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Descrição**|Descreve brevemente a medida|
+|**Categoria**|Categoria ao qual se encaixa a medida.|
 |**Atributos**|Indicar quais são os atributos associados|
 |**Tipo de obtenção**|Subjetiva \| Objetiva|
-|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo \| Razão|
 |**Valores limites**|Indicar os possíveis valores aceitaveis|
 |**Unidade**|Unidade de medida da métrica|
 |**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
@@ -114,13 +114,13 @@ As medidas derivadas devem ser documentadas da seguinte forma:
 
 |Campo|Descrição|
 |-|-|
-|**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
-|**Categoria**|Categoria ao qual se encaixa a métrica.|
+|**Nome**|Nome da medida derivada coletada|
+|**Descrição**|Descreve brevemente a medida|
+|**Categoria**|Categoria ao qual se encaixa a medida.|
 |**Atributos**|Indicar quais são os atributos associados|
 |**Medidas básicas Relacionadas**|Indicar quais são as medidas básicas associadas|
 |**Fórmula de obtenção**|Indicar como pode ser calculada ou obtida|
-|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
+|**Tipo de escala**|Nominal \| Ordinal \| Intervalo \| Razão|
 |**Valores limites**|Indicar os possíveis valores aceitaveis|
 |**Unidade**|Unidade de medida da métrica|
 |**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
@@ -136,11 +136,11 @@ Os indicadores devem ser documentadas da seguinte forma:
 
 |Campo|Descrição|
 |-|-|
-|**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
+|**Nome**|Nome do indicador|
+|**Descrição**|Descreve brevemente o indicador|
 |**Categoria**|Categoria ao qual se encaixa o indicador.|
-|**Categorização**|Indicar quais são as métricas associadas|
-|**Local de armazenamento**|Local de acesso às métricas|
+|**Categorização**|Indicar quais são as medidas associadas|
+|**Local de armazenamento**|Local de acesso ao indicador|
 |**Análise do indicador**|Indicar quais são os valores aceitáveis|
 |**Ações recomendadas**|Descreve quais ações são recomendáveis para a análise do indicador|
 

@@ -1,13 +1,39 @@
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 10/04/2017 | 0.1    | Definindo medidas básicas. | Marcelo Ferreira |
+| 10/04/2017 | 1.0    | Definindo medidas derivadas e indices. | Marcelo Ferreira |
 
 
 ## Sumário
 
 1. [Introdução](#1---Introdução)
-1. [Planejamento](#2---Necessidade-de-informação)
-1. [Referências](#5-referências)
+1. [Necessidade de informações](#2---Necessidade-de-informações)
+    1. [Objetivos](#21---Objetivos)
+    1. [Necessidades de informação](#22---Necessidades-de-informação)
+1. [Medidas](#3---Medidas)
+    1. [Medidas básicas](#31---Medidas-básicas)
+        1. [Quantidade de commits](#311---Quantidade-de-commits)
+        1. [Quantidade de linhas adicionadas](#312---Quantidade-de-linhas-adicionadas)
+        1. [Quantidade de linhas removidas](#313---Quantidade-de-linhas-removidas)
+        1. [Complexidade ciclomática do código](#314---Complexidade-ciclomática-do-código)
+        1. [Linhas executadas em testes](#315---Linhas-executadas-em-testes)
+        1. [Erro na folha de estilo](#316---Erro-na-folha-de-estilo)
+        1. [Contagem de builds quebradas](#317---Contagem-de-builds-quebradas)
+        1. [Número total de builds](#318---Número-total-de-builds)
+        1. [Número total de linhas](#319---Número-total-de-linhas)
+    1. [Medida Derivada](#32---Medida-Derivada)
+        1. [Razão de alteração de código](#321---Razão-de-alteração-de-código)
+        1. [Razão de colaboração](#322---Razão-de-colaboração)
+        1. [Cobertura de testes](#323---Cobertura-de-testes)
+        1. [Duplicação de código](#324---Duplicação-de-código)
+        1. [Alteração de arquivos](#325---Alteração-de-arquivos)
+        1. [Porcentagem de builds quebradas](#326---Porcentagem-de-builds-quebradas)
+    1. [Indicadores](#33---Indicadores)
+        1. [GPA](#331---GPA)
+        1. [Colaboração do membro](#332---Colaboração-do-membro)
+        1. [Garantia do funcionamento](#333---Garantia-do-funcionamento)
+        1. [Maturidade de desenvolvimento](#334---Maturidade-de-desenvolvimento)
+1. [Referências](#5---Referências)
 
 ## 1 - Introdução
 
@@ -111,8 +137,8 @@ As medidas identificadas foram os conceitos mensuráveis.
 |**Tipo de escala**|Nominal|
 |**Valores limites**|inferior: 0; superior: infinito|
 |**Unidade**|linhas testadas|
-|**Método ou procedimento para coleta**|deve-se utilizar a ferramenta [pytest-coverage](https://pytest-cov.readthedocs.io/en/latest/) para obter estas informações utilizando o seguinte comando: `pytest --cov-report term-missing .`|
-|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+|**Método ou procedimento para coleta**|essa medida é coletada pela ferramenta Coveralls, mas pode utilizar a ferramenta [pytest-coverage](https://pytest-cov.readthedocs.io/en/latest/) para obter estas informações utilizando o seguinte comando: `pytest --cov-report term-missing .`|
+|**Local de armazenamento**|Ficaram armazenadas na ferramenta do Coveralls|
 
 #### 3.1.6 - Erro na folha de estilo
 
@@ -159,32 +185,162 @@ As medidas identificadas foram os conceitos mensuráveis.
 |**Método ou procedimento para coleta**|acessar a página da ferramenta de integração contínua ([travis-CI](https://travis-ci.org/fga-gpp-mds/2017.1-PlataformaJogosUnB/branches)) e anotar a quantidade de builds exibidas pela ferramenta.|
 |**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
 
-* Medida Derivada
+#### 3.1.9 - Número total de linhas
 
-|Campo|Descrição|
+| | |
 |-|-|
-|**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
-|**Categoria**|Categoria ao qual se encaixa a métrica.|
-|**Medidas básicas Relacionadas**|Indicar quais são as medidas básicas associadas|
-|**Fórmula de obtenção**|Indicar como pode ser calculada ou obtida|
-|**Tipo de escala**|Nominal \| Ordinal \| Intervalo|
-|**Valores limites**|Indicar os possíveis valores aceitaveis|
-|**Unidade**|Unidade de medida da métrica|
-|**Método ou procedimento para coleta**|Procedimentos coleta dos dados|
-|**Local de armazenamento**|Local de armazenamento das medidas|
+|**Nome**|número total de linhas|
+|**Descrição**|contagem da quantidade total de linhas do software|
+|**Categoria**|Tamanho e Estabilidade do Produto|
+|**Atributos**|código|
+|**Tipo de obtenção**|Objetiva|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|linha de código|
+|**Método ou procedimento para coleta**|Essa medida é obtida automaticamente por outras ferramentas como o [Radon](http://radon.readthedocs.io/en/latest/commandline.html) ou o [pytest-coverage](https://pytest-cov.readthedocs.io/en/latest/)|
+|**Local de armazenamento**|Essa medida será armazenada na plataforma do Codeclimate e Coveralls|
 
-* Indicadores
+### 3.2 - Medida Derivada
 
-|Campo|Descrição|
+#### 3.2.1 - Razão de alteração de código
+
+| | |
 |-|-|
-|**Nome**|Nome da medida básica coletada|
-|**Descrição**|Descreve brevemente a métrica|
-|**Categoria**|Categoria ao qual se encaixa o indicador.|
-|**Categorização**|Indicar quais são as métricas associadas|
-|**Local de armazenamento**|Local de acesso às métricas|
-|**Análise do indicador**|Indicar quais são os valores aceitáveis|
-|**Ações recomendadas**|Descreve quais ações são recomendáveis para a análise do indicador|
+|**Nome**|razão de alteração de código|
+|**Descrição**|descreve o índice de adições e remoções que um integrante fez|
+|**Categoria**|Performance do progresso|
+|**Medidas básicas Relacionadas**|Quantidade de linhas adicionadas, Quantidade de linhas removidas|
+|**Fórmula de obtenção**|Linhas adicionadas/Linhas removidas|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; médio: 1.0; superior: infinito|
+|**Unidade**|razão de alteração|
+|**Método ou procedimento para coleta**|Obter as medidas básicas e aplicar a fórmula|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.2.2 - Razão de colaboração
+
+| | |
+|-|-|
+|**Nome**|razão de colaboração|
+|**Descrição**|descreve a razão entre a soma de mudanças no código e o número de commits.|
+|**Categoria**|Performance do progresso|
+|**Medidas básicas Relacionadas**|Quantidade de linhas adicionadas, Quantidade de linhas removidas, Quantidade de commits|
+|**Fórmula de obtenção**|(Linhas adicionadas+Linhas removidas)/commits|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|razão de alteração por commit|
+|**Método ou procedimento para coleta**|Obter as medidas básicas e aplicar a fórmula|
+|**Local de armazenamento**|As medidas devem ser armazenadas na planilha do drive|
+
+#### 3.2.3 - Cobertura de testes
+
+| | |
+|-|-|
+|**Nome**|cobertura de testes|
+|**Descrição**|porcentagem de cobertura de testes do código|
+|**Categoria**|Qualidade do Produto|
+|**Medidas básicas Relacionadas**|Linhas executadas em testes, Quantidade total de linhas|
+|**Fórmula de obtenção**|(Linhas executadas em testes)/Total de linhas de código|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: 100|
+|**Unidade**|porcentagem de cobertura|
+|**Método ou procedimento para coleta**|Essas informações são providas pela ferramenta [Coveralls](https://coveralls.io/github/fga-gpp-mds/2017.1-PlataformaJogosUnB).|
+|**Local de armazenamento**|serão armazenados na própria plataforma de coleta|
+
+#### 3.2.4 - Duplicação de código
+
+| | |
+|-|-|
+|**Nome**|código duplicado|
+|**Descrição**|analisa a quantidade de códigos duplicados|
+|**Categoria**|Qualidade do Produto|
+|**Medidas básicas Relacionadas**|Não se aplica|
+|**Fórmula de obtenção**|Não se aplica|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: infinito; superior: 0|
+|**Unidade**|código duplicado|
+|**Método ou procedimento para coleta**|essa informação é provida pelo [Codeclimate](https://coveralls.io/github/fga-gpp-mds/2017.1-PlataformaJogosUnB).|
+|**Local de armazenamento**|serão armazenados na própria plataforma de coleta|
+
+#### 3.2.5 - Alteração de arquivos
+
+| | |
+|-|-|
+|**Nome**|arquivos alterados|
+|**Descrição**|quantidade de vezes que o arquivo foi alterado nos ultimos 90 dias|
+|**Categoria**|Qualidade do Produto|
+|**Medidas básicas Relacionadas**|Linhas adicionadas, Linhas removidas|
+|**Fórmula de obtenção**|Linhas adicionadas + Linhas removidas|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 0; superior: infinito|
+|**Unidade**|alteração no arquivo|
+|**Método ou procedimento para coleta**|essa informação é provida pelo [Codeclimate](https://coveralls.io/github/fga-gpp-mds/2017.1-PlataformaJogosUnB).|
+|**Local de armazenamento**|serão armazenados na própria plataforma de coleta|
+
+#### 3.2.6 - Porcentagem de builds quebradas
+
+| | |
+|-|-|
+|**Nome**|porcentagem de builds quebradas|
+|**Descrição**|avalia a quantidade de builds quebradas em relação ao total de builds das branches principais|
+|**Categoria**|Tamanho e Estabilidade do Produto|
+|**Medidas básicas Relacionadas**|Quantidade de builds falhas, Número total de builds|
+|**Fórmula de obtenção**|Builds falhas / total de builds|
+|**Tipo de escala**|Razão|
+|**Valores limites**|inferior: 1; superior: 0|
+|**Unidade**|alteração no arquivo|
+|**Método ou procedimento para coleta**|coletar as duas medidas no repositório das métricas e realizar a conta.|
+|**Local de armazenamento**|serão armazenados na própria plataforma de coleta|
+
+### 3.3 - Indicadores
+
+#### 3.3.1 - GPA
+
+| | |
+|-|-|
+|**Nome**|GPA|
+|**Descrição**|é um indicador para a qualidade do código com a duplicação, alterações nos arquivos e complexidade ciclomática|
+|**Categoria**|Qualidade do Produto|
+|**Categorização**|Complexidade ciclomática, Duplicação de código, Alteração de arquivos|
+|**Local de armazenamento**|É armazenado na ferramenta online do Codeclimate|
+|**Análise do indicador**|**GPA < 3**: o código está com uma qualidade péssima. <br> **3 <= GPA < 3.5**: valor não aceitável do código com qualidade baixa. <br> **3.5 <= GPA < 3.8**: valor aceitável da medida com qualidade do código média. <br> **3.8 <= GPA**: código com boa qualidade|
+|**Ações recomendadas**|**Qualidade péssima**: exige refatoração urgente. <br> **Qualidade baixa**: exige refatoração, mas não urgente. <br> **Qualidade aceitável**: deve-se refatorar na medida que for identificadas oportunidades de melhoria do código. <br> **Qualidade boa**: não exige nenhuma ação.|
+
+#### 3.3.2 - Colaboração do membro
+
+| | |
+|-|-|
+|**Nome**|Colaboração do membro|
+|**Descrição**|é um indicador que utiliza a razão entre adições e remoções com a contribuição em alterações no código|
+|**Categoria**|Performance do progresso|
+|**Categorização**|Razão de alteração de código, Razão de colaboração, Quantidade de commits|
+|**Local de armazenamento**|armazenado em uma planilha do drive|
+|**Análise do indicador**|A razão de alteração de código deve ser maior que 1, o contrário pode indicar que a refatoração está muito alto, ou seja, há código ruim sendo produzido. <br> A relação entre Razão de colaboração (RC) e Quantidade de commits (QC) é: <ul><li> RC alto e QC alto: alto índice de contribuição. </li><li>RC alto e QC baixo: contribuição aceitável. </li><li> RC baixo e QC alto: contribuição aceitável </li><li>RC baixo e QC baixo: contribuição abaixo do esperado. </li></ul> A relação com a razão de alteração é:<ul><li>colaboração aceitável, com alto índice de colaboração e razão de código maior que 1: o colaborador contribui com novas funcionalidades.</li><li>colaboração aceitável, com alto índice de colaboração e razão de código menor que 1: o colaborador contribui com melhoria da qualidade do código. </li><li>Outros casos: contribuição não aceitável.</li></ul>|
+|**Ações recomendadas**|**Contribuição não aceitável**: conversa com membro identificando os motivos da dificuldade e procurando resolver os impedimentos se possível.|
+
+#### 3.3.3 - Garantia do funcionamento
+
+| | |
+|-|-|
+|**Nome**|garantia das funcionalidades|
+|**Descrição**|é analizada a garantia da correta execução das funcionalidades através dos testes|
+|**Categoria**|Quantidade do Produto|
+|**Categorização**|Cobertura de testes|
+|**Local de armazenamento**|armazenado no Coveralls|
+|**Análise do indicador**|é esperado que a cobertura de testes seja superior a 90%. <br>Valores abaixo de 90% não são aceitáveis.|
+|**Ações recomendadas**|para coberturas de testes abaixo de 90% deve-se adicionar os testes necessários para garantir a cobertura de 90% na próxima iteração.|
+
+#### 3.3.4 - Maturidade de desenvolvimento
+
+| | |
+|-|-|
+|**Nome**|maturidade de desenvolvimento|
+|**Descrição**|baseada nas builds do projeto definir se a equipe possui maturidade para garantir que o código esteja em acordância com os critérios definidos durante a build|
+|**Categoria**|Performance do Processo|
+|**Categorização**|Porcentagem de build quebradas, Erro na folha de estilo|
+|**Local de armazenamento**|planilha com as medições|
+|**Análise do indicador**|Define-se como critérios para a build que os erros da folha de estilo deve ser 0. É esperado que a porcentagem de builds quebradas seja inferior a 10%.|
+|**Ações recomendadas**|para coberturas de testes abaixo de 90% deve-se adicionar os testes necessários para garantir a cobertura de 90% na próxima iteração.|
 
 ## 5. Referências
 
