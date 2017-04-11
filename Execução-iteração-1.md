@@ -2,13 +2,13 @@
 
 | Data      | Versão | Descrição            |  Autores   				        |
 |:---------:|:------:|:--------------------:|:---------------------------------:|
-| 22/03/2017| 1.0    | Versão inicial       | Matheus Miranda |
+| 22/03/2017| 1.0    | Criação das Macro atividade da iteração 1 | Matheus Miranda |
 
 ## Relatório de execução da iteração 1
 
 ## Introdução
 
-Neste documento serão descritos os processos e atividades relacionados à execução da iteração 1. Neste objetiva-se então descrever as principais atividades realizadas, além das descrições das abordagem em relação às mudanças e riscos.
+Neste documento serão descritos os processos e atividades relacionados à execução da iteração 1. Neste objetiva-se então descrever as principais atividades realizadas neste período, além das descrições das abordagem em relação às mudanças e riscos.
 
 ## Duração
 
@@ -60,4 +60,4 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 #### Ambientes de desenvolvimento
 
 - Pendências: Nenhuma;
-- Mudanças: Nenhuma;
+- Mudanças: Alteração das receitas de configuração de ambientes;
