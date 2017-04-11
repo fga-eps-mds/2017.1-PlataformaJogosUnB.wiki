@@ -165,7 +165,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-![Diagrama de Pacotes](imagem/pkg-diagram.png)
+![Diagrama de Pacotes](imagem/class_diagram.png)
 <center><strong>Imagem 4 - </strong> Diagrama de pacotes </center>
 
 ### 6. Visão de Implementação
