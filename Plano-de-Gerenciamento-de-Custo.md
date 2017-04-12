@@ -12,10 +12,10 @@
 2. [Saídas](#2-sa%C3%ADdas)
 
 ## 1 - Introdução
-Este documento tem como objetivo estabelecer como os custos do projeto serão estimados, determinados e controlados. Servindo assim, como guia para a equipe durante todo o projeto para as questões relacionadas a custos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem como objetivo estabelecer como os custos do projeto serão estimados, determinados e controlados. Servindo assim, como guia para a equipe durante todo o projeto para as questões relacionadas a custos.
 
 ## 2 - Processo para gerenciamento dos custos do Projeto
-O PMBOK(Referência link) define três processos para o gerenciamento de custos de um projeto, sendo esses: Estimar os custos; Definir orçamentos; Controlar custos;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O PMBOK® Guide - Fifth Edition, define três processos para o gerenciamento de custos de um projeto, sendo esses: Estimar os custos; Definir orçamentos; Controlar custos;
 ### 2.1 - Estimar os custos  
 Este processo é necessário para fazer a estimativa dos custos dos recursos necessários para executar as atividades do projeto. Para estimar os custos utilizaremos as técnicas de:
 * Estimativa análoga: será tomado como base, projetos anteriores para obter a projeção da quantidade de horas gastas e custo do projeto. Para a seleção desses projetos será utilizado os seguintes parâmetros: 
@@ -33,7 +33,7 @@ Caso o número de projetos que se encaixem nos parâmetros estabelecidos seja ma
 * Opinião especializada: será consultado desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript, para determinar estimativa sobre atividades estabelecidas;
 
 ### 2.2 - Definir orçamento
-Para definir o orçamento do projeto será utilizados como base: a Estrutura Analítica do Projeto(EAP), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
+Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
 
 #### 2.2.1 - Mão de obra:
 Para o custo da mão de obra no projeto deverá ser estabelecido um valor para cada hora trabalhada de cada membro da equipe. Esse valor multiplicado a estimativa de horas que o projeto levará para ser finalizado, resultará no valor planejado do custo da mão de obra do projeto, o qual chamaremos de M.
@@ -52,7 +52,6 @@ Portanto, definimos orçamento como:
     
 A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
-
 ### 2.3 - Controlar custos
 Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
 
@@ -63,18 +62,18 @@ As variáveis analisadas serão:
 
 ## 3 - Regras de medições 
 
-### Variação
+### 3.1 - Variação
 
-#### Variação de Custo
+#### 3.1.1 - Variação de Custo
 A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
 EXPLICAR O QUE É ESPERADO DO PLANEJAMENTO / O QUE É BOM? RUIM? ESPERADO?
 VC = VA - CR
 
-#### Variação de Prazo 
+#### 3.1.2 - Variação de Prazo 
 A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
 VPr = VA - VP 
 
-### Índices de Desempenho
+### 3.2 - Índices de Desempenho
 Definidos no plano de gerenciamento de tempo(link)
 
 ## 4 - Unidades de medidas
@@ -83,3 +82,8 @@ Definidos no plano de gerenciamento de tempo(link)
 |:---:|:---:|:---:|:---:|
 | Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos|
 | Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos |
+
+
+## 5. Referências
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a. ed.  –  EUA: Project Management Institute, 2013.
