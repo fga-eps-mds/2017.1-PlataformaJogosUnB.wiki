@@ -55,7 +55,7 @@ Portanto, definimos orçamento como:
 A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
 
-### Controlar custos
+### 2.3 - Controlar custos
 Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
 
 As variáveis analisadas serão:
@@ -64,27 +64,25 @@ As variáveis analisadas serão:
 
 * O custo real (CR): representa quanto foi gasto para a finalização de determinado artefato. O valor das horas gastas, coletada pela planilha de horas trabalhadas, multiplicada pelo preço da hora de cada um resulta no CR do projeto.
 
+## 3 - Regras de medições 
 
-### 1.6 Estimativa de custo de riscos
+### Variação
 
-#### Tendo como um exemplo um risco com os seguintes dados:
+#### Variação de Custo
+A variação do custo representa a direferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
+EXPLICAR O QUE É ESPERADO DO PLANEJAMENTO / O QUE É BOM? RUIM? ESPERADO?
+VC = VA - CR
 
-quantificação da probabilidade: `baixa`
+#### Variação de Prazo 
+A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
+VPr = VA - VP 
 
-tempo ou recurso para recuperar o risco ocorrido: `30 horas de trabalho`
+### Índices de Desempenho
+Definidos no plano de gerenciamento de tempo(link)
 
-##### Resultado:
-
-`0.2*(30*15.3) = 91,8`
-
-## 2 Saídas
-Essa secção irá definir como as entradas serão analisadas para ser definido o custo final do projeto.
-### 2.1 Unidades de medidas
+### 4 - Unidades de medidas
 
 | Recurso | Unidade de Medida | Cálculo | Precisão
 |:---:|:---:|:---:|:---:|
 | Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos|
 | Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos |
-
-### 2.2 Nível de exatidão
-Para horas de trabalhos já trabalhadas, a exatidão dependerá do correto preenchimento da planilhas de horas da equipe, já para horas de trabalho prevista, dependerá da correta exatidão por parte da equipe em estimar as horas gastas para desenvolver cada funcionalidade.
