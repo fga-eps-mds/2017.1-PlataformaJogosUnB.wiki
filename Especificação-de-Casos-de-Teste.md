@@ -23,3 +23,6 @@
 <br>
 <br>
 [TC-UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC03--‐--Logar-no-sistema)
+<br>
+<br>
+[TC-UC05 - Visualizar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC05--‐--Visualizar-jogo)
