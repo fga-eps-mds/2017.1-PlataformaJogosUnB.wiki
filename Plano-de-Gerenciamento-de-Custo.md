@@ -66,15 +66,18 @@ As variáveis analisadas serão:
 
 #### 3.1.1 - Variação de Custo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
-EXPLICAR O QUE É ESPERADO DO PLANEJAMENTO / O QUE É BOM? RUIM? ESPERADO?
     
      VC = VA - CR
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É esperado que a variação de custos tenha um valor nulo. Para valores de *VC* menor que zero, demonstra que esta se gastando mais do que o esperado, o que acaba por elevar o custo do projeto. Para valores de *VC* maior que zero, demonstra que esta se gastando menos do que o esperado, o que mostra que o custo esta dentro do orçamentado.
+
 #### 3.1.2 - Variação de Prazo 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
+  Sendo assim representado pela seguinte equação:
 
      VPr = VA - VP 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É esperado que a variação de prazo tenha um valor nulo. Para valores de *VPr* menor que zero, demonstra que esta se levando mais tempo para a execução de determinada atividade, o que ocasiona no atraso do projeto. Para valores de *VPr* maior que zero, demonstra que esta se gastando menos tempo do que o esperado, ou seja, a equipe esta cumprindo os prazos.
 ### 3.2 - Índices de Desempenho
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definidos no [plano de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
 
