@@ -33,27 +33,27 @@ Caso o número de projetos que se encaixem nos parâmetros estabelecidos seja ma
 * Opinião especializada: será consultado desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript, para determinar estimativa sobre atividades estabelecidas;
 
 ### 2.2 - Definir orçamento
-Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
 
 #### 2.2.1 - Mão de obra:
-Para o custo da mão de obra no projeto deverá ser estabelecido um valor para cada hora trabalhada de cada membro da equipe. Esse valor multiplicado a estimativa de horas que o projeto levará para ser finalizado, resultará no valor planejado do custo da mão de obra do projeto, o qual chamaremos de M.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para o custo da mão de obra no projeto deverá ser estabelecido um valor para cada hora trabalhada de cada membro da equipe. Esse valor multiplicado a estimativa de horas que o projeto levará para ser finalizado, resultará no valor planejado do custo da mão de obra do projeto, o qual chamaremos de ***M***.
 
 #### 2.2.2 - Aquisições
-Utilizando os valores da [execução do plano de aquisição](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de A;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizando os valores da [execução do plano de aquisição](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de ***A***;
 
 #### 2.2.3 - Risco 
-Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
     R = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
 
-Portanto, definimos orçamento como:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, definimos orçamento como:
 
-    Orçamento = M + A + R;
+    Orçamento = M + A + R
     
-A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
 ### 2.3 - Controlar custos
-Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
 
 As variáveis analisadas serão:
 * **O valor planejado(VP)**: representa o valor em horas estimado pela gerência do projeto em relação a atividades necessárias para a execução do projeto, na qual os resultados desta estão na planilha de estimativa(LINK).
@@ -65,16 +65,18 @@ As variáveis analisadas serão:
 ### 3.1 - Variação
 
 #### 3.1.1 - Variação de Custo
-A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
 EXPLICAR O QUE É ESPERADO DO PLANEJAMENTO / O QUE É BOM? RUIM? ESPERADO?
-VC = VA - CR
+    
+     VC = VA - CR
 
 #### 3.1.2 - Variação de Prazo 
-A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
-VPr = VA - VP 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
+
+     VPr = VA - VP 
 
 ### 3.2 - Índices de Desempenho
-Definidos no plano de gerenciamento de tempo(link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definidos no [plano de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
 
 ## 4 - Unidades de medidas
 
