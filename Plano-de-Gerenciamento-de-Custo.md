@@ -44,9 +44,9 @@ Para o custo da mão de obra no projeto deverá ser estabelecido um valor para c
 Utilizando os valores da execução do plano de aquisição(LINK), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de A;
 
 #### 2.2.3 Risco 
-Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica análise de reservas. Essa técnica terá como arquivo de entrada o documento riscos do projeto avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no plano de gerenciamento de riscos, seguindo a formula a seguir:
+Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
-    R = quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido
+    R = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
 
 Portanto, definimos orçamento como:
 
@@ -55,22 +55,17 @@ Portanto, definimos orçamento como:
 A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
 
+### Controlar custos
+Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
 
-#### Recursos humanos
-O preço da mão de obra gasta no projeto será calculada com base no custo anual de cada aluno da UnB e feito uma relação entre a quantidade de crédito necessário para se terminar o curso e a quantidade de horas gasta por crédito em aula. 
+As variáveis analisadas serão:
+     * O valor planejado (VP): representa o valor em horas estimado pela gerência do projeto em relação a atividades necessárias para a execução do projeto, na qual os resultados desta estão na planilha de estimativa(LINK).
+* O valor agregado (VA): representa o valor do artefato finalizado. Durante cada iteração, uma porcentagem é estimada do quanto foi realizado em relação ao que planejado para a iteração. O valor desta porcentagem multiplicado pelo valor planejado para a iteração resulta no valor agregado do projeto.
 
-### 1.4 Técnicas mais utilizadas
-Essa seção será para estimar o custo da implementação, da definição de arquitetura, levantamento de requisitos e gerenciamento.
+* O custo real (CR): representa quanto foi gasto para a finalização de determinado artefato. O valor das horas gastas, coletada pela planilha de horas trabalhadas, multiplicada pelo preço da hora de cada um resulta no CR do projeto.
 
-As técnicas utilizadas para estimar o custo total serão a estimativa paramétrica representada pela coleta de horas trabalhadas, Bottom-Up representada pelo cálculo do custo de pacotes individuais de atividades para que possa ser somado e calculado o componente maior de trabalho(treinamentos ou implementação ou definição de arquitetura ou levantamento de requisitos ou gerenciamento), utilizando um software de gerenciamento de projetos(planilhas)para o recolhimento de horas.
-
-### 1.5 Informações gerais
-Essa seção irá definir os gastos gerais do projeto. Será analisado o preço por se adquirir um computador pessoal com configurações necessárias para desenvolver o projeto e gastos com transporte. Gasto com rede de internet e a hospedagem do projeto em um servidor não serão analisadas por serem gastos que serão disponibilizados pela UnB e a infra do Lappis.
 
 ### 1.6 Estimativa de custo de riscos
-Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
-
-`quantificação da probabilidade*tempo ou recurso para recuperar o risco ocorrido`
 
 #### Tendo como um exemplo um risco com os seguintes dados:
 
