@@ -11,6 +11,8 @@
 | 30/03/2017| 1.5    | Suíte de excluir o jogo do UC02               | João Robson/Vinicius |
 | 30/03/2017| 1.6    | Versão inicial do UC03                        | João Robson/Vinicius |
 | 30/03/2017| 1.7    | TC01 ao TC06 do UC03                          | João Robson/Vinicius |
+| 11/04/2017| 1.8    | Casos de teste do UC05                        | Vinicius/Rafael/Varley |
+| 12/04/2017| 1.9    | Casos de teste do UC09                        | Vinicius/Rafael/Varley |
 
 
 ## Introdução
@@ -26,3 +28,6 @@
 <br>
 <br>
 [TC-UC05 - Visualizar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC05--‐--Visualizar-jogo)
+<br>
+<br>
+[TC-UC09 - Baixar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC09--‐--Baixar-jogo)
