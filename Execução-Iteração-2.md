@@ -39,7 +39,10 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 #### Desenvolvimento
 
 - Pendências: Nenhuma;
-- Mudanças: Fragmentação de Caso de Uso;
+- Mudanças:
+  - Fragmentação de Caso de Uso;
+  - Mudança na arquitetura a ser entregue na release 1;
+  - Mudança na divisão das frentes de trabalho(Definição da frente de prototipação);
 
 #### Testes
 
@@ -80,7 +83,7 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 #### Prototipação
 
 - Pendências: Nenhuma;
-- Mudanças: Nenhuma;
+- Mudanças: Alteração de elementos do Protótipo de alta fidelidade;
 
 #### Entrega Contínua
 
