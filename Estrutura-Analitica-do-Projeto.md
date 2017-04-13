@@ -7,7 +7,7 @@
 |23/03/2017|2.0|EAP do projeto atualizada|Arthur Temporim|
 |13/04/2017|3.0|EAP do projeto atualizada|Arthur Temporim|
 
-## Estrutura Analítica do Projeto V2.0
+## Estrutura Analítica do Projeto V3.0
 ![EAPV3.0](imagem/EAPV3.0.png)
 
 ## Estrutura Analítica do Projeto V2.0
