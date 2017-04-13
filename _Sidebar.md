@@ -31,6 +31,8 @@
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
     * :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
 * :white_check_mark: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Itera%C3%A7%C3%B5es)
+    * :arrows_clockwise: [Execução da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Execução-iteração-1)
+    * :arrows_clockwise: [Execução da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Execução-Iteração-2)
 * :ballot_box_with_check: [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * :white_check_mark: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
     * :white_check_mark: [Mudanças](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Mudança)
