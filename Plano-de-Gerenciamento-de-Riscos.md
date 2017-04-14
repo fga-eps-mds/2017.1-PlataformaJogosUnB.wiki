@@ -112,13 +112,13 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
     <td></td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td> **Monitoramento** </td>
     <td colspan=5>
 
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td> **Resposta** </td>
     <td colspan=5>
 
     </td>
