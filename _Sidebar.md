@@ -34,7 +34,6 @@
 * :white_check_mark: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Itera%C3%A7%C3%B5es)
     * :arrows_clockwise: [Relatório de execução da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Execução-iteração-1)
     * :arrows_clockwise: [Relatório de execução da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Execução-Iteração-2)
-* :ballot_box_with_check: [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * :white_check_mark: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
     * :arrows_clockwise: [Relatório de mudanças iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Mudanças-Iteração-1)
     * :arrows_clockwise: [Relatório de mudanças iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Mudanças-Iteração-2)
