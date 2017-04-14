@@ -11,10 +11,10 @@
 
 
 ## Estrutura Analítica do Projeto V3.2
-![EAPV3.1](imagem/EAP3.2.png)
+![EAPV3.1](imagem/eap3.2.png)
 
 ## Estrutura Analítica do Projeto V3.1
-![EAPV3.1](imagem/EAP3.1.png)
+![EAPV3.1](imagem/eap3.1.png)
 
 ## Estrutura Analítica do Projeto V3.0
 ![EAPV3.0](imagem/EAPV3.0.png)
