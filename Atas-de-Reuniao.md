@@ -15,7 +15,7 @@ Trata das reuniões estabelecidas no [plano de comunicações](https://github.co
 
 #### Quadro de presença
 
-|Nome|18/03/2017|25/03/2017|28/03/2017|28/03/2017|
+|Nome|18/03/2017|25/03/2017|28/03/2017|01/04/2017|
 |-----|----------|---------|----------|----------|
 |GPP-Arthur Temporim|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |GPP-Artur Bersan|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|
