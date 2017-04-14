@@ -5,7 +5,8 @@
 | 28/03/2017 | 1.0    | Modularizando o documento    | Artur Bersan  |
 | 01/04/2017 | 1.1    | Refatorando treinamentos e recursos humanos    | Artur Bersan  |
 | 09/04/2017 | 1.2    | Refatorando calculo de reserva    | Artur Bersan  |
-| 11/04/2017 | 1.2    | Refatorando documento | Eduardo Nunes  |
+| 11/04/2017 | 1.3    | Refatorando documento | Eduardo Nunes  |
+| 11/04/2017 | 1.4    | Atualizando plano de estimativa | Eduardo Nunes  |
 
 ## Sumário
 1. [Entradas](#1-entradas)
