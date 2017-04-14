@@ -17,20 +17,24 @@
 ## 2 - Processo para gerenciamento dos custos do Projeto
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O PMBOK® Guide - Fifth Edition, define três processos para o gerenciamento de custos de um projeto, sendo esses: Estimar os custos; Definir orçamentos; Controlar custos;
 ### 2.1 - Estimar os custos  
+
 Este processo é necessário para fazer a estimativa dos custos dos recursos necessários para executar as atividades do projeto. Para estimar os custos utilizaremos as técnicas de:
-* Estimativa análoga: será tomado como base, projetos anteriores para obter a projeção da quantidade de horas gastas e custo do projeto. Para a seleção desses projetos será utilizado os seguintes parâmetros: 
-* Projeto desenvolvido em Django/Python;
-* Utilização de algum framework Javascript;
-* Projeto das disciplinas de Gestão de Portfólio e Projeto / Métodos de Desenvolvimento de Software da Faculdade UnB Gama;
 
-Caso o número de projetos que se encaixem nos parâmetros estabelecidos seja maior que 1(um), passará para a técnica de Três pontos, na qual, pretende se dar maior precisão à estimativa. Caso o número dos projetos seja inferior a 1(um) será utilizada a técnica de opinião especializada para fornecer dados suficientes para utilizar a técnica dos Três pontos. 
-* Três pontos: com base nos valores obtidos através da estimativa análoga, será calculado utilizando os seguintes pesos: 
-* Mais provável (cM) = 3
-* Otimista (cO) = 1
-* Pessimista (cP) = 2          
-* Calculo final: ((cM*3) + c0 + (cP*2)) / 5
+* Opinião especializada: será obtida dos desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript. 
 
-* Opinião especializada: será consultado desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript, para determinar estimativa sobre atividades estabelecidas;
+* Três pontos: com base nos valores obtidos através da opnião especializada, será calculado utilizando os seguintes pesos: 
+	* Mais provável (cM) = 4
+	* Otimista (cO) = 1
+	* Pessimista (cP) = 1          
+	* Calculo pelos Três pontos: ((cM * 4) + c0 + cP) / 6
+
+Com base no valor obtido do calculo dos três pontos, será obtido o valor da estimativa do tempo. Para o calculo do preço/hora de cada aluno deverá ser utilizado a seguinte fórmula::
+
+	Preço/hora de cada aluno = ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
+
+Portanto, o calculo da estimativa de custo será dado, pela multiplicação do preço/hora de cada aluno e do valor do calculo dos três pontos. Assim, sendo representado pela seguinte fórmula:  
+
+	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 *  ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
 
 ### 2.2 - Definir orçamento
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
@@ -62,24 +66,23 @@ As variáveis analisadas serão:
 
 ## 3 - Regras de medições 
 
-### 3.1 - Variação
-
-#### 3.1.1 - Variação de Custo
+### 3.1 - Variação de Custo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
     
      VC = VA - CR
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É esperado que a variação de custos tenha um valor nulo. Para valores de *VC* menor que zero, demonstra que esta se gastando mais do que o esperado, o que acaba por elevar o custo do projeto. Para valores de *VC* maior que zero, demonstra que esta se gastando menos do que o esperado, o que mostra que o custo esta dentro do orçamentado.
 
-#### 3.1.2 - Variação de Prazo 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação de prazo representa a diferença entre o valor agregado e o valor planejado. Sendo assim representado pela seguinte equação:
-  Sendo assim representado pela seguinte equação:
-
-     VPr = VA - VP 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É esperado que a variação de prazo tenha um valor nulo. Para valores de *VPr* menor que zero, demonstra que esta se levando mais tempo para a execução de determinada atividade, o que ocasiona no atraso do projeto. Para valores de *VPr* maior que zero, demonstra que esta se gastando menos tempo do que o esperado, ou seja, a equipe esta cumprindo os prazos.
 ### 3.2 - Índices de Desempenho
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definidos no [plano de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deve-se avaliar o índice de desempenho de custos (IDC) que é uma medida da eficiência de custos.
+
+* IDC<1.0: excesso de custo no trabalho realizado.
+* IDC>1.0: desempenho de custo abaixo do esperado.
+* IDC=1.0: o valor agregado é igual aos custos planejados.
+
+Sendo o IDC calculado através da equação:
+
+```IDC = ValorAgregado/CustoReal```
 
 ## 4 - Unidades de medidas
 
