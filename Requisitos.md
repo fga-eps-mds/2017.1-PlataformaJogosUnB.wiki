@@ -101,7 +101,7 @@ Histórico de Revisão
 |UC05|Visualizar jogo|Usuário visualiza os jogos que estão armazenados e disponibilizados para download na plataforma.|
 |UC06|Avaliar jogo|Usuário avalia os jogos disponíveis na base de dados de acordo com uma escala definida.|
 |UC07|Comentar jogo|Usuário comenta os jogos que estão na base de dados do sistema para auxiliar na melhoria dos jogos.|
-|UC08|Autenticar com rede externa|Autenticação baseada no consumo de serviços externos fornecidos por outros softwares.|
+|UC08|Autenticar com sistema externo|Autenticação baseada no consumo de serviços externos fornecidos por outros softwares.|
 |UC09|Baixar jogo|Usuário baixa um jogo que esteja na base de dados do sistema, com verificação de malware por serviços externos.|
 |UC10|Buscar jogo|Usuário pesquisa por um jogo com ou sem filtros.|
 |UC11|Manter categoria|Visualização, criação, atualização e exclusão de categorias dos jogos da plataforma, pode ser via API.|
