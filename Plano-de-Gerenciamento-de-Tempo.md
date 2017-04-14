@@ -61,20 +61,24 @@ Para casos de antecipação, deve-se verificar no cronograma qual a próxima ati
 
 Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não compremeter o prazo final estabelecido.
 
-A medida de eficiência do projeto e indicador de quando deve acontecer alguma intervenção da equipe de gerência no planejamento para garantir que seja entregue o planejado, no tempo previsto. O índice a ser utilizado deve ser o índice de desempenho de prazos (IDP) que é uma medida de eficiência em relação aos valores agregados para o cliente e valores planejados. Também deve-se avaliar o índice de desempenho de custos (IDC) que é uma medida da eficiência de custos.
+A medida de eficiência do projeto é indicador de quando deve acontecer alguma intervenção da equipe de gerência no planejamento para garantir que seja entregue o planejado, no tempo previsto. O índice a ser utilizado deve ser o índice de desempenho de prazos (IDP) que é uma medida de eficiência em relação aos valores agregados para o cliente e valores planejados. 
 
 * IDP<1.0: menos trabalho executado do que o planejado.
 * IDP>1.0: mais trabalho foi executado além do planejado.
-* IDP=1.0: o trabalho planejado foi igual ao executado.
-* IDC<1.0: excesso de custo no trabalho realizado.
-* IDC>1.0: desempenho de custo abaixo do esperado.
-* IDC=1.0: o valor agregado é igual aos custos planejados.
+* IDP=1.0: o trabalho planejado foi igual ao executado, sendo este o esperado pela equipe de gerência.
 
 Equação:
 
-```IDC = ValorAgregado/CustoReal```
-
 ```IDP = ValorAgregado/ValorPlanejado```
+ 
+A variação de prazo representa a diferença entre o valor agregado e o valor planejado.
+
+* VPr<0: demonstra que esta se levando mais tempo para a execução de determinada atividade, o que ocasiona no atraso do projeto. 
+* VPr>0: demonstra que esta se gastando menos tempo do que o esperado, ou seja, a equipe esta cumprindo os prazos.
+* VPr=0: o prazo planejado foi igual ao executado, sendo este o esperado pela equipe de gerência.
+
+Sendo assim representado pela seguinte equação:
+     VPr = VA - VP
 
 ## 8 - Referências
 
