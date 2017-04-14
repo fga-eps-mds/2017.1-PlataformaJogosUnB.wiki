@@ -3,7 +3,7 @@
 * **Data**: 24/03/2017
 * **Início**: 15:00
 * **Fim**: 15:15
-* **Local**: Sala 10 - UAC, Faculdade Gama - UnB
+* **Local**: Sala 1 - UED, Faculdade Gama - UnB
 # Participantes
 
 |Parte Interessada|Nome|Presença|
@@ -25,7 +25,7 @@
 
 # Pauta
 
-* Priorizar requisitos funcionais 
+* Priorizar requisitos funcionais
 * Confirmar escopo com cliente
 * Discutir escolhas tecnológicas
 

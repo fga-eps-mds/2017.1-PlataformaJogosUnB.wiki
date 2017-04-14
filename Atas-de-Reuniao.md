@@ -41,6 +41,8 @@ Reuniões necessárias com clientes de acordo com o [plano de comunicações](ht
 * [Reunião 1 15/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao1)
 * [Reunião 2 16/03/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao2)
 * [Reunião 3 24/04/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao3)
+* [Reunião 4 05/04/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao4)
+* [Reunião 5 06/04/2017](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cliente_reuniao5)
 
 #### Quadro de presença
 |Nome|15/03/2017|16/03/2017|24/03/2017|
