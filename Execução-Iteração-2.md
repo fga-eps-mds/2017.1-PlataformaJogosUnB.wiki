@@ -2,9 +2,9 @@
 
 | Data      | Versão | Descrição            |  Autores   				        |
 |:---------:|:------:|:--------------------:|:---------------------------------:|
-| 06/04/2017| 1.0    | Criação das Macro atividade da iteração 2 e adicionando sua respectivas pendências e mudanças | Matheus Miranda |
+| 06/04/2017 | 1.0    | Criação das Macro atividade da iteração 2 e adicionando suas respectivas pendências e mudanças | Matheus Miranda |
 
-## Relatório de execução da iteração 1
+## Relatório de execução da iteração 2
 
 ## Introdução
 
@@ -38,15 +38,16 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 
 #### Desenvolvimento
 
-- Pendências: Nenhuma;
+- Pendências: Nenhum dos Casos de Uso criados a partir da fragmentação do Gerenciar Jogo foi finalizado durante a iteração 2, que era para quando sua implementação estava planejada. Logo terão que ser finalizados durante a iteração 3;
 - Mudanças:
   - Fragmentação de Caso de Uso;
   - Mudança na arquitetura a ser entregue na release 1;
   - Mudança na divisão das frentes de trabalho(Definição da frente de prototipação);
+  - Caso de Uso Manter Perfil de Administrador já implementado;
 
 #### Testes
 
-- Pendências: Nenhuma;
+- Pendências: Devido às pendências de desenvolvimento dos Casos de Uso criados a partir da fragmentação do Caso de Uso Gerenciar Jogo nçao foram implementados, as atividades destinadas à testá-los também não foram realizadas;
 - Mudanças: Nenhuma;
 
 #### Evolução de documentos
@@ -82,10 +83,10 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 
 #### Prototipação
 
-- Pendências: Nenhuma;
+- Pendências: Divulgar para os membros do Departamento de Arte o protótipo construído pelos membros de GPP e MDS, de forma a inserí-los mais no contexto do projeto;
 - Mudanças: Alteração de elementos do Protótipo de alta fidelidade;
 
 #### Entrega Contínua
 
 - Pendências: Construir Deploy Contínuo do software;
-- Mudanças: Nenhuma;
+- Mudanças: Adiamento da entrega do Deploy Contínuo da aplicação;

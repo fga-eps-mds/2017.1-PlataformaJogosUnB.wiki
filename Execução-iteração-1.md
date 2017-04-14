@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição            |  Autores   				        |
 |:---------:|:------:|:--------------------:|:---------------------------------:|
-| 22/03/2017| 1.0    | Criação das Macro atividade da iteração 1 | Matheus Miranda |
+| 22/03/2017| 1.0    | Criação das Macro atividade da iteração 1 e adicionando suas respectivas pendências e mudanças| Matheus Miranda |
 
 ## Relatório de execução da iteração 1
 
@@ -51,7 +51,7 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 - Mudanças:
   - Substituição da árvore de rastreabilidade de requisitos por uma matriz de rastreabilidade de requisitos;
 
-#### Organizaçaão dos repositórios GIT
+#### Organização dos repositórios GIT
 
 - Pendências: Nenhuma;
 - Mudanças:

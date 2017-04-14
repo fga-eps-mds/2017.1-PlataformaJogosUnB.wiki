@@ -18,12 +18,10 @@ Relatório de Mudanças da Iteração 1
 |**Impactos principais**|O impacto ocorrerá no desenvolvimento do cronograma do projeto, uma vez que sua macroatividades serão definidas com base na construção do projeto definida na EAP;|
 |**Ações necessárias para mudança**|Retirar da EAP os artefatos que não agregavam valor direto para o cliente e retirar do planejamento a iteração de construção|
 |**Tempo estimado**|2h|
-|**Custo estimado**|R$:|
+|**Custo estimado**|30,60 R$|
 |**Prioridade**|urgente|
 
-
 ## 2 - Mudança da estrutura do Cronograma
-
 
 | | |
 |--|---|
@@ -34,7 +32,7 @@ Relatório de Mudanças da Iteração 1
 |**Impactos principais**|O impacto ocorrerá no gerenciamento do tempo do projeto, sendo que as alterações no cronograma alteram o processo de execução das atividades;|
 |**Ações necessárias para mudança**|De acordo com as modificações na EAP, alterar o momento de execução das macro atividades e suas relações de dependências|
 |**Tempo estimado**|8h|
-|**Custo estimado**|R$:|
+|**Custo estimado**|122,40 R$|
 |**Prioridade**|urgente|
 
 
@@ -49,7 +47,7 @@ Relatório de Mudanças da Iteração 1
 |**Impactos principais**|O impacto ocorrerá principalmente na visualização da rastreabilidade dos requisitos do projeto;|
 |**Ações necessárias para mudança**|Criar matrizes de rastreabilidade que relacionam os requisitos à cada nível de rastrebibilidade definido pela equipe, sendo eles: Problemas X Necessidades, Necessidades X Características, Características X Requisitos Funcionais e Não funcionais , Requisitos X Casos de Uso |
 |**Tempo estimado**|8h|
-|**Custo estimado**|R$:|
+|**Custo estimado**|122,40 R$|
 |**Prioridade**|média|
 
 ## 4 - Criação e utilização de um repositório de suporte do projeto
@@ -63,5 +61,5 @@ Relatório de Mudanças da Iteração 1
 |**Impactos principais**|O impacto ocorrerá principalmente na visualização dos fatores acima citados no projeto, uma vez que os artefatos serão mantidos em dois repositórios diferentes, ao invés de apenas um;|
 |**Ações necessárias para mudança**|Criar outra organização no GitHub, e criar dentro dela os repositórios correspondentes ao artefados a serem mantidos neste|
 |**Tempo estimado**|1h|
-|**Custo estimado**|R$:|
+|**Custo estimado**|15,30 R$|
 |**Prioridade**|baixa|
