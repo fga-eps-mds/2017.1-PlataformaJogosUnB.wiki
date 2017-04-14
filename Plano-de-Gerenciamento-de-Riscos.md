@@ -84,16 +84,12 @@ Os riscos devem ser dividos em 2 grupos de acordo com seu tipo, **positivo** e *
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
-| | | | | |
+| | | | | | |
 
 ### 4.2 Interpretação dos Riscos
 
 Após o registro dos riscos, eles devem ser organizados na tabela a seguir para melhorar a interpretação relacionando o risco com outros fatores.
 
-| ID | Impacto | Probabilidade | Prioridade | Estratégia | Responsável |
-|:--:|:-----:|:-------------:|:----------:|:----------:|:-----------:|
-| Rxn |  |  |  |  |  |
-| **Resposta** <td colspan=5> |
 <table>
  	<tr>                                                                             
     <th>ID</th>
@@ -112,13 +108,17 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
     <td></td>
   </tr>
   <tr>
-    <td> **Monitoramento** </td>
+    <td>
+    **Monitoramento**
+    </td>
     <td colspan=5>
 
     </td>    
   </tr>
   <tr>
-    <td> **Resposta** </td>
+    <td>
+    **Resposta**
+    </td>
     <td colspan=5>
 
     </td>
