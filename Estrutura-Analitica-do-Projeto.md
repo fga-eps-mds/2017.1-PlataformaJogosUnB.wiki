@@ -6,6 +6,10 @@
 |12/03/2017|1.0|Distribuição dos entregáveis junto ao cronograma|Marcelo Ferreira|
 |23/03/2017|2.0|EAP do projeto atualizada|Arthur Temporim|
 |13/04/2017|3.0|EAP do projeto atualizada|Arthur Temporim|
+|14/04/2017|3.0|EAP do projeto atualizada|Arthur Temporim|
+
+## Estrutura Analítica do Projeto V3.1
+![EAPV3.1](imagem/EAPV3.1.png)
 
 ## Estrutura Analítica do Projeto V3.0
 ![EAPV3.0](imagem/EAPV3.0.png)
