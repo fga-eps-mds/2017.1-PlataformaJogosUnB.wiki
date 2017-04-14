@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |29/03/2017|1.0|Criação do documento|Marcelo Ferreira|
-
+|12/04/2017|1.1|Atualizando informações dos IDP e variação de prazo|Eduardo Nunes|
 ## Sumário
 
 1. [Introdução](#1---Introdução)
@@ -27,7 +27,7 @@ As atividades no cronograma podem ser agrupadas por grandes marcos ou fases do p
 
 ## 3 - Sequenciamento das atividades
 
-Para a elaboração adequada do cronograma, deve-se ordenar as atividades definidas o tópico de Definição de atividades e identificar qual é a dependência entre elas. Dessa forma é possível identificar qual o caminho crítico do projeto, ou seja, as atividades que são necessáriamente encadeadas e que não podem ser desenvolvidas em paralelo (PMI, 2013).
+Para a elaboração adequada do cronograma, deve-se ordenar as atividades definidas o tópico de Definição de atividades e identificar qual é a dependência entre elas. Dessa forma é possível identificar qual o caminho crítico do projeto, ou seja, as atividades que são necessariamente encadeadas e que não podem ser desenvolvidas em paralelo (PMI, 2013).
 
 ## 4 - Estimativa de recursos para as atividades
 
@@ -35,11 +35,11 @@ Deve-se estimar quais recursos financeiros, humanos, materiais, energéticos ser
 
 ## 5 - Estimativa de duração  das  atividades
 
-A determinação da duração de cada atividade deve basear-se na estimativa de três principais estimativas: otimitas, pessimitas, estimado. Com este método é possível calcular a quantidade de tempo que deve ser gasta em cada atividade, considerando o pior e melhor caso, mas dando maior foco no caso em que ocorre igual ao previsto.
+A determinação da duração de cada atividade deve basear-se na estimativa de três principais estimativas: otimistas, pessimistas, estimado. Com este método é possível calcular a quantidade de tempo que deve ser gasta em cada atividade, considerando o pior e melhor caso, mas dando maior foco no caso em que ocorre igual ao previsto.
 
-Através da fórmula abaixo é possível estimar a duação da atividade chamada de **Distribuição Beta** (PMI, 2013):
+Através da fórmula abaixo é possível estimar a duração da atividade chamada de **Distribuição Beta** (PMI, 2013):
 
-  ```Prazo estimado = (Otimista + 4xMais provável + Pessimista) / 6```
+  ```Prazo estimado = (Otimista + 4 x Mais provável + Pessimista) / 6```
 
 ## 6 - Método de desenvolvimento do cronograma
 
@@ -59,7 +59,7 @@ O cronograma precisar ter uma forna de controle de atividades, de forma que seja
 
 Para casos de antecipação, deve-se verificar no cronograma qual a próxima atividade direcionada à responsabilidade do membro, caso ela esteja em dependência com outra atividade não concluida o membro deve procurar estudar, revisar, auxiliar nas demais atividades.
 
-Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não compremeter o prazo final estabelecido.
+Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não comprometer o prazo final estabelecido.
 
 A medida de eficiência do projeto é indicador de quando deve acontecer alguma intervenção da equipe de gerência no planejamento para garantir que seja entregue o planejado, no tempo previsto. O índice a ser utilizado deve ser o índice de desempenho de prazos (IDP) que é uma medida de eficiência em relação aos valores agregados para o cliente e valores planejados. 
 
@@ -78,7 +78,7 @@ A variação de prazo representa a diferença entre o valor agregado e o valor p
 * VPr=0: o prazo planejado foi igual ao executado, sendo este o esperado pela equipe de gerência.
 
 Sendo assim representado pela seguinte equação:
-     VPr = VA - VP
+     ```VPr = VA - VP```
 
 ## 8 - Referências
 
