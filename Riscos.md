@@ -8,6 +8,7 @@ Este documento contém os Riscos levantados no projeto.
 | 30/03/2017 | 0.1 | Criação dos Riscos | Arthur Temporim / Artur Bersan / Matheus Miranda/ Marcelo Herton |
 | 02/04/2017 | 1.0 | SWOT e EAR adicionados | Arthur Temporim |
 | 04/04/2017 | 2.0 | Interpretação dos Riscos adicionado | Arthur Temporim |
+| 14/04/2017 | 2.1 | Atualização do documento | Arthur Temporim |
 
 ## 1. Riscos Negativos
 
@@ -30,32 +31,264 @@ Este documento contém os Riscos levantados no projeto.
 
 ### 1.2 Interpretação
 
-| ID | Impacto | Probabilidade | Prioridade | Estratégia | Responsável |
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
-| RN01 | Muito Alto | Média | Média | Prevenir | Matheus |
-| **Resposta** <td colspan=5> Dar treinamento e coletar  métricas para garantir que o nível de qualidade é statisfatório. |
-| RN02 | Baixo | Alta | Baixa | Mitigar | Eudardo |
-| **Resposta** <td colspan=5> GPP deve agir para diminuir ao máximo erros de planejamento. |
-| RN03 | Alto | Média | Média | Aceitar | Artur |
-| **Resposta** <td colspan=5> A equipe deve estar pronta para agir, porém não tem como eliminar esse risco. |
-| RN04 | Médio | Muito Alta | Média | Previnir | Marcelo |
-| **Resposta** <td colspan=5> GPP deve planejar e gerênciar a comunicação ao longo de todo o projeto. |
-| RN05 | Baixo | Alta | Baixa | Pevenir| Arthur |
-| **Resposta** <td colspan=5> O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade. Também deve alocar o esforço da equipe de acordo com o planejamento. |
-| RN06 | Alto | Alta| Alta| Mitigar | Marcelo |
-| **Resposta** <td colspan=5> Aplicação do plano de mudança levando em conta um menbro a menos na equipe. |
-| RN07 | Médio | Muito Alta | Média | Mitigar | Arthur |
-| **Resposta** <td colspan=5> Deve-se acompanhar os membros de forma que seja avisado com a maior antecedência possível sua ausência. |
-| RN08 | Muito Alto | Média | Média | Aceitar | Artur |
-| **Resposta** <td colspan=5> Não existem atitudes para evitar esse risco, porém todo o planejamento de mudanças deve ser aplicado para diminuir ao máximo o impacto do risco. |
-| RN09 | Alto | Alta | Alta | Prevenir | Matheus |
-| **Resposta** <td colspan=5> A aplicação do cronograma e acompanhamento da equipe deve ser feito para garantir que todas as atividades serão entregues nos prazos devidos. |
-| RN10 | Alto | Média | Média | Mitigar | Matheus |
-| **Resposta** <td colspan=5> Aproveitar a característe de boa absorção de conhecimento dos desenvolvedores e direcionar os treinamentos. |
-| RN11 | Muito Alto | Média | Média | Prevenir | Eduardo |
-| **Resposta** <td colspan=5> Treinamentos e aulas devem ser fornecidas aos desenvolvedores visando garantir a total compreensão da arquitetura. |
-| RN12 | Alto | Média | Média| Prevenir | Artur |
-| **Resposta** <td colspan=5> Meios de transporte e Reuniões diárias devem ser priorizadas para garantir a segurança dos integrantes. |
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Impacto</th>
+    <th>Probabilidade</th>
+    <th>Prioridade</th>
+    <th>Estratégia</th>
+    <th>Responsável</th>
+  </tr>
+
+  <tr>
+    <td>RN01</td>
+    <td>Muito Alto</td>
+    <td>Média</td>
+    <td>Alta</td>
+    <td>Prevenir</td>
+    <td>Matheus</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>  </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>Dar treinamento e coletar métricas para garantir que o nível de qualidade é statisfatório.</td>
+  </tr>
+
+  <tr>
+    <td>RN02</td>
+    <td>Baixo</td>
+    <td>Alta</td>
+    <td>Baixa</td>
+    <td>Mitigar</td>
+    <td>Eduardo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+    GPP deve agir para diminuir ao máximo erros de planejamento.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN03</td>
+    <td>Alto</td>
+    <td>Média</td>
+    <td>Média</td>
+    <td>Aceitar</td>
+    <td>Artur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+    A equipe deve estar pronta para agir, porém não tem como eliminar esse risco.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN04</td>
+    <td>Médio</td>
+    <td>Muito Alta</td>
+    <td>Alta</td>
+    <td>Prevenir</td>
+    <td>Marcelo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+    GPP deve planejar e gerênciar a comunicação ao longo de todo o projeto.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN05</td>
+    <td>Baixo</td>
+    <td>Alta</td>
+    <td>Baixa</td>
+    <td>Prevenir</td>
+    <td>Arthur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade. Também deve alocar o esforço da equipe de acordo com o planejamento.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN06</td>
+    <td>Alto</td>
+    <td>Alta</td>
+    <td>Alta</td>
+    <td>Mitigar</td>
+    <td>Marcelo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Aplicação do plano de mudança levando em conta um menbro a menos na equipe.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN07</td>
+    <td>Médio</td>
+    <td>Muito Alta</td>
+    <td>Alta</td>
+    <td>Mitigar</td>
+    <td>Arthur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Deve-se acompanhar os membros de forma que seja avisado com a maior antecedência possível sua ausência.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN08</td>
+    <td>Muito Alto</td>
+    <td>Média</td>
+    <td>Média</td>
+    <td>Aceitar</td>
+    <td>Artur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Não existem atitudes para evitar esse risco, porém todo o planejamento de mudanças deve ser aplicado para diminuir ao máximo o impacto do risco.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN09</td>
+    <td>Alto</td>
+    <td>Alta</td>
+    <td>Alta</td>
+    <td>Prevenir</td>
+    <td>Matheus</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		A aplicação do cronograma e acompanhamento da equipe deve ser feito para garantir que todas as atividades serão entregues nos prazos devidos.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN10</td>
+    <td>Alto</td>
+    <td>Alta</td>
+    <td>Média</td>
+    <td>Mitigar</td>
+    <td>Matheus</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Aproveitar a característe de boa absorção de conhecimento dos desenvolvedores e direcionar os treinamentos.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN11</td>
+    <td>Muito Alto</td>
+    <td>Média</td>
+    <td>Alta</td>
+    <td>Prevenir</td>
+    <td>Eduardo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Treinamentos e aulas devem ser fornecidas aos desenvolvedores visando garantir a total compreensão da arquitetura.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RN12</td>
+    <td>Alto</td>
+    <td>Média</td>
+    <td>Média</td>
+    <td>Prevenir</td>
+    <td>Artur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Meios de transporte e Reuniões diárias devem ser priorizadas para garantir a segurança dos integrantes.
+    </td>
+  </tr>
+</table>
 
 ## 2. Riscos Positivos
 
@@ -70,18 +303,100 @@ Este documento contém os Riscos levantados no projeto.
 
 ### 2.2 Interpretação
 
-| ID | Impacto | Probabilidade | Prioridade | Estratégia | Responsável |
-|:--:|:-------:|:-------------:|:----------:|:----------:|:-----------:|
-| RP01 | Alto | Média | Média | Explorar | Eduardo |
-| **Resposta** <td colspan=5>  O integrante com maior conhecimento de design deve gerênciar a interface do sistema. |
-| RP02 | Alto | Muito Alta | Alta | Explorar | Matheus |
-| **Resposta** <td colspan=5>  A comunicação e planejamento da relação entre a equipe e o LAPPIS deve ser feito de forma a garantir que essa oportunidade se torne realidade. |
-| RP03 | Muito Alto | Média | Média | Melhorar | Marcelo |
-| **Resposta** <td colspan=5>  Treinamentos e aulas sobre qualidade e manutenibilidade devem ser fornecidas aos desenvolvedores. |
-| RP04 | Médio | Muito Alta | Média | Melhorar | Eduardo |
-| **Resposta** <td colspan=5>  Se a contribuição se concretizar os artefatos de colaboração devem ser usados e evoluidos visando agregar valor ao sistema. |
-| RP05 | Alto | Baixa | Baixa | Compartilhar | Arthur |
-| **Resposta** <td colspan=5>  Deve-se analisar o financiamento e compartilhar com a universidade de acordo com a inteção dos clientes e professores relacionados ao sistema. |
+<table>
+	<tr>
+		<th>ID</th>
+		<th>Impacto</th>
+		<th>Probabilidade</th>
+		<th>Prioridade</th>
+		<th>Estratégia</th>
+		<th>Responsável</th>
+	</tr> 
+
+  <tr>
+    <td>RP01</td>
+    <td>Alto</td>
+    <td>Média</td>
+    <td>Média</td>
+    <td>Explorar</td>
+    <td>Eduardo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		O integrante com maior conhecimento de design deve gerênciar a interface do sistema.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RP02</td>
+    <td>Alto</td>
+    <td>Muito Alta</td>
+    <td>Muto Alta</td>
+    <td>Explorar</td>
+    <td>Matheus</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		A comunicação e planejamento da relação entre a equipe e o LAPPIS deve ser feito de forma a garantir que essa oportunidade se torne realidade.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RP03</td>
+    <td>Médio</td>
+    <td>Muito Alta</td>
+    <td>Alta</td>
+    <td>Melhorar</td>
+    <td>Eduardo</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Se a contribuição se concretizar os artefatos de colaboração devem ser usados e evoluidos visando agregar valor ao sistema.
+    </td>
+  </tr>
+
+  <tr>
+    <td>RP04</td>
+    <td>Alto</td>
+    <td>Baixa</td>
+    <td>Baixa</td>
+    <td>Compartilhar</td>
+    <td>Arthur</td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+		Deve-se analisar o financiamento e compartilhar com a universidade de acordo com a inteção dos clientes e professores relacionados ao sistema.
+    </td>
+  </tr>
+</table>
 
 ## 3. EAR
 

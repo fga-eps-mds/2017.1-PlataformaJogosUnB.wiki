@@ -94,6 +94,38 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
 |:--:|:-----:|:-------------:|:----------:|:----------:|:-----------:|
 | Rxn |  |  |  |  |  |
 | **Resposta** <td colspan=5> |
+<table>
+ 	<tr>                                                                             
+    <th>ID</th>
+    <th>Impacto</th>
+    <th>Probabilidade</th>
+    <th>Prioridade</th>
+    <th>Estratégia</th>
+    <th>Responsável</th>
+  </tr>
+  <tr>
+    <td>Rxn</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>**Monitoramento**</td>
+    <td colspan=5>
+
+    </td>    
+  </tr>
+  <tr>
+    <td>**Resposta**</td>
+    <td colspan=5>
+
+    </td>
+  </tr>
+</table>
+
+O **Monitoramento** e **Resposta** estão com linhas completas pois o seus conteúdos são bem mais extensos que os conteúdos das outras colunas. A divisão entre os Riscos se dá com o preenchimento do campo ID.
 
 ## 5. Análise qualitativa dos Riscos
 
@@ -159,11 +191,11 @@ A prioridade dos riscos deve ser definida pela equipe de gerência de acordo com
 
 | Prioridade | Intervalo |
 |:-------------:|:---------:|
-| **Muito Baixa** | 1 ~ 5 |
-| **Baixa** | 6 ~ 10 |
-| **Média** | 11 ~ 15 |
-| **Alta** | 16 ~ 20 |
-| **Muito Alta** | 21 ~ 25 |
+| **Muito Baixa** | 1 ~ 4 |
+| **Baixa** | 5 ~ 9 |
+| **Média** | 10 ~ 14 |
+| **Alta** | 15 ~ 19 |
+| **Muito Alta** | 20 ~ 25 |
 
 ## 7. Planejamento de Resposta dos Riscos
 
