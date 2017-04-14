@@ -69,7 +69,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -90,7 +90,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -111,7 +111,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -132,7 +132,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -153,7 +153,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -174,7 +174,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -195,7 +195,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -216,7 +216,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -237,7 +237,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -258,7 +258,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -279,7 +279,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -311,7 +311,7 @@ Este documento contém os Riscos levantados no projeto.
 		<th>Prioridade</th>
 		<th>Estratégia</th>
 		<th>Responsável</th>
-	</tr> 
+	</tr>
 
   <tr>
     <td>RP01</td>
@@ -324,7 +324,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -345,7 +345,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -366,7 +366,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
@@ -387,7 +387,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>**Monitoramento**</td>
     <td colspan=5>
-
+      _
     </td>    
   </tr>
   <tr>
