@@ -18,14 +18,14 @@ Este documento contém os Riscos levantados no projeto.
 |:--:|:--:|:---------:|:--------------:|:-------------:|
 | RN01 | o cliente não aprovar a qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. | 2.3.Cliente |
 | RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | 4.1.Estimativa |
-| RN03 | o tempo para o projeto diminuir | de definição da disciplina | o replanejamento do projeto.  | 4.3.planejamento |
+| RN03 | o prazo do projeto for reduzido | de definição da disciplina | o replanejamento do projeto.  | 4.3.planejamento |
 | RN04 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerênciamento. | 4.4.Comunicação |
 | RN05 | o escopo for muito pequeno | da equipe ser numerosa | terminar o projeto antes do prazo. | 1.4.Desempenhos e Confiabilidade |
-| RN06 | um membro da equipe sair | de motivos diversos | enfraquecimento do desempenho da equipe. | 3.2.Recursos |
+| RN06 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | 3.2.Recursos |
 | RN07 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. |  3.2.Recursos |
-| RN08 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | 4.4 |
+| RN08 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | 4.4.Comunicação |
 | RN09 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. | 4.1 Estimativas |
-| RN10 | a equipe de gerência não tiver domínio do código | da falta de experiência | baixa produtividade. |  4.3.Controle |
+| RN10 | a equipe de gerência não tiver domínio do código | da falta de experiência com a tecnologia | baixa produtividade. |  4.3.Controle |
 | RN11 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | 4.3.planejamento |
 | RN12 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto. | 2.4.Segurança |
 
@@ -51,11 +51,15 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
-    <td colspan=5>  </td>    
+    <td colspan=5>
+      A coleta de métricas de qualidade de código deve ser feita. De acordo com seu resultado, medidas para melhorar o código ou resolver problemas devem ser tomadas.
+    </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
-    <td colspan=5>Dar treinamento e coletar métricas para garantir que o nível de qualidade é statisfatório.</td>
+    <td colspan=5>
+      Dar treinamento e coletar métricas para garantir que o nível de qualidade é statisfatório.
+    </td>
   </tr>
 
   <tr>
@@ -69,7 +73,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se as atividades são feitas antes do previsto.
     </td>    
   </tr>
   <tr>
@@ -90,13 +94,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar com a professora se ocorreram ou vão ocorrer mudanças no calendário da disciplina.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-    A equipe deve estar pronta para agir, porém não tem como eliminar esse risco.
+    A equipe deve estar pronta para agir, aplicando o plano de mudanças. Porém não tem como eliminar esse risco.
     </td>
   </tr>
 
@@ -111,7 +115,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Assegurar que todos os integrantes estão nos canais de comunicação.
     </td>    
   </tr>
   <tr>
@@ -132,13 +136,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se os UCs dividos entre as iterações foram entregues. Caso a entrega seja finalizada antes do previsto, é um indicativo que a equipe pode suportar mais casos de uso por iteração e assim finalizar o projeto antes do prazo.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade. Também deve alocar o esforço da equipe de acordo com o planejamento.
+		O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade, assim aumentando o escopo de acordo com o necessário. Também deve alocar o esforço da equipe de acordo com o planejamento.
     </td>
   </tr>
 
@@ -153,13 +157,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Todos os integrantes foram informardos para avisar caso desistam da disciplina. O monitoramento será a verificação se algum membro informa a sua desistência.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		Aplicação do plano de mudança levando em conta um menbro a menos na equipe.
+		  Rotacionar o conhecimento dos integrantes de forma a minimizar o impacto da perda de um integrante.
     </td>
   </tr>
 
@@ -174,7 +178,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Todos os mebros foram avisados para informar com a maior antecedência possível se tiverem viagens, problemas de saúde ou qualquer outro impedimento que não permita a contribuição temporária ao projeto. O monitoramento será acompanhar o aviso de ausência dos integrantes.
     </td>    
   </tr>
   <tr>
@@ -195,13 +199,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Confirmar o escopo atual do projeto em todas as reuniões com cliente, afim de verificar se existem mudanças que podem impactar o projeto.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		Não existem atitudes para evitar esse risco, porém todo o planejamento de mudanças deve ser aplicado para diminuir ao máximo o impacto do risco.
+		Não existem atitudes para eliminar esse risco, tendo em vista que as definições do cliente deve ser acatadas. Porém todo o planejamento de mudanças deve ser aplicado para diminuir ao máximo o impacto do risco.
     </td>
   </tr>
 
@@ -216,13 +220,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se as atividades estão sendo entregues dentro do prazo determidado no cronograma.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		A aplicação do cronograma e acompanhamento da equipe deve ser feito para garantir que todas as atividades serão entregues nos prazos devidos.
+		  Reorganizar cronograma caso alguma atividade seja finalizada antes ou depois do prazo. Porém os deadlines das disciplinas devem ser levados em conta.
     </td>
   </tr>
 
@@ -237,13 +241,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verficar se as atividades de implementação em que envolvem integrantes de GPP são entregues no prazo.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		Aproveitar a característe de boa absorção de conhecimento dos desenvolvedores e direcionar os treinamentos.
+		  Rotacionar conhecimento entre os integrantes de forma que os mais experiêntes possam ajudar os menos experiêntes.
     </td>
   </tr>
 
@@ -258,7 +262,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se o software está de acordo com a arquitetura planejada e documentada acessando classes, pastas e organização do framework.
     </td>    
   </tr>
   <tr>
@@ -279,13 +283,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Os integrantes que tiverem seus equipamentos de desenvolvimento roubados ou estraviados devem informar a equipe de GPP.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		Meios de transporte e Reuniões diárias devem ser priorizadas para garantir a segurança dos integrantes.
+		Caronas e Reuniões diárias devem ser priorizadas para garantir a segurança dos integrantes. Reuniões noturnas devem ser evitadas.
     </td>
   </tr>
 </table>
@@ -295,11 +299,10 @@ Este documento contém os Riscos levantados no projeto.
 ### 2.1. Documentação
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
-| RP01 | o design ficar com ótima usabilidade | da experiência em design de um integrante | maior qualidade na interface de usuário | 1.3.Complexidade e interfaces |
-| RP02 | o software for hospedado na infraestrutura do lappis | de haver disponibilidade | economia de recursos | 2.1.Terceiros |
-| RP03 | o software ficar com muita qualidade | da equipe ser numerosa | boa manutenibilidade do software | 1.5.Qualidade |
-| RP04 | a equipe de design quiser colaborar com o projeto | de motivos acadêmicos e profissionais | maior qualidade na interface de usuário | 2.1.Terceiros |
-| RP05 | terceiros se interessarem com o projeto | da visibilidade da plataforma | financiamento do software | 3.3.Financiamento |
+| RP01 | o design for implementado com boa usabilidade | da experiência em design de um integrante | qualidade na interface de usuário | 1.3.Complexidade e interfaces |
+| RP02 | o software for hospedado na infraestrutura do lappis | de haver integrantes com conhecimento de implatação que fazem parte do LAPPIS e possuem a permissão para implantar o sistema | economia de recursos | 2.1.Terceiros |
+| RP03 | a equipe de design quiser colaborar com o projeto | de motivos acadêmicos e profissionais | maior qualidade na interface de usuário | 2.1.Terceiros |
+| RP04 | terceiros se interessarem com o projeto | da visibilidade da plataforma | financiamento do software | 3.3.Financiamento |
 
 ### 2.2 Interpretação
 
@@ -324,13 +327,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se o integrante com mais experiência está com carga de atividades reduzidas para investir mais tempo em auxílio para equipe de desenvolvimento.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		O integrante com maior conhecimento de design deve gerênciar a interface do sistema.
+		O integrante com maior conhecimento de design deve gerênciar a implementação da interface do sistema.
     </td>
   </tr>
 
@@ -345,7 +348,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar se a estrutura do LAPPIS e as permissões para implantar o software nos servidores deles ainda existe por meio de comunicação com os reponsáveis pelo laboratório.
     </td>    
   </tr>
   <tr>
@@ -366,7 +369,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Verificar os artefatos e as mensagens de colaboração de designers com integrantes do projeto.
     </td>    
   </tr>
   <tr>
@@ -387,13 +390,13 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td><b>Monitoramento</b></td>
     <td colspan=5>
-      _
+      Checar os meios de comunicação e se mensagens aos integrantes da equipe possuem oportunidades de financiamento.
     </td>    
   </tr>
   <tr>
     <td><b>Resposta</b></td>
     <td colspan=5>
-		Deve-se analisar o financiamento e compartilhar com a universidade de acordo com a inteção dos clientes e professores relacionados ao sistema.
+		Deve-se analisar o financiamento e compartilhar o capital com a universidade de acordo com a inteção dos clientes e professores relacionados ao projeto.
     </td>
   </tr>
 </table>
