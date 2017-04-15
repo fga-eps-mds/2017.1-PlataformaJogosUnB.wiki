@@ -50,11 +50,11 @@ Este documento contém os Riscos levantados no projeto.
     <td>Matheus</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>  </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>Dar treinamento e coletar métricas para garantir que o nível de qualidade é statisfatório.</td>
   </tr>
 
@@ -67,13 +67,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Eduardo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
     GPP deve agir para diminuir ao máximo erros de planejamento.
     </td>
@@ -88,13 +88,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Artur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
     A equipe deve estar pronta para agir, porém não tem como eliminar esse risco.
     </td>
@@ -109,13 +109,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Marcelo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
     GPP deve planejar e gerênciar a comunicação ao longo de todo o projeto.
     </td>
@@ -130,13 +130,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Arthur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade. Também deve alocar o esforço da equipe de acordo com o planejamento.
     </td>
@@ -151,13 +151,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Marcelo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Aplicação do plano de mudança levando em conta um menbro a menos na equipe.
     </td>
@@ -172,13 +172,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Arthur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Deve-se acompanhar os membros de forma que seja avisado com a maior antecedência possível sua ausência.
     </td>
@@ -193,13 +193,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Artur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Não existem atitudes para evitar esse risco, porém todo o planejamento de mudanças deve ser aplicado para diminuir ao máximo o impacto do risco.
     </td>
@@ -214,13 +214,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Matheus</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		A aplicação do cronograma e acompanhamento da equipe deve ser feito para garantir que todas as atividades serão entregues nos prazos devidos.
     </td>
@@ -235,13 +235,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Matheus</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Aproveitar a característe de boa absorção de conhecimento dos desenvolvedores e direcionar os treinamentos.
     </td>
@@ -256,13 +256,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Eduardo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Treinamentos e aulas devem ser fornecidas aos desenvolvedores visando garantir a total compreensão da arquitetura.
     </td>
@@ -277,13 +277,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Artur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Meios de transporte e Reuniões diárias devem ser priorizadas para garantir a segurança dos integrantes.
     </td>
@@ -322,13 +322,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Eduardo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		O integrante com maior conhecimento de design deve gerênciar a interface do sistema.
     </td>
@@ -343,13 +343,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Matheus</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		A comunicação e planejamento da relação entre a equipe e o LAPPIS deve ser feito de forma a garantir que essa oportunidade se torne realidade.
     </td>
@@ -364,13 +364,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Eduardo</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Se a contribuição se concretizar os artefatos de colaboração devem ser usados e evoluidos visando agregar valor ao sistema.
     </td>
@@ -385,13 +385,13 @@ Este documento contém os Riscos levantados no projeto.
     <td>Arthur</td>
   </tr>
   <tr>
-    <td>**Monitoramento**</td>
+    <td><b>Monitoramento</b></td>
     <td colspan=5>
       _
     </td>    
   </tr>
   <tr>
-    <td>**Resposta**</td>
+    <td><b>Resposta</b></td>
     <td colspan=5>
 		Deve-se analisar o financiamento e compartilhar com a universidade de acordo com a inteção dos clientes e professores relacionados ao sistema.
     </td>
