@@ -22,7 +22,7 @@
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
     * :arrows_clockwise: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Atas-de-Reuniao)
     * :white_check_mark: [Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunicação)
-* :arrows_clockwise: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
+* :white_check_mark: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
    * :white_check_mark: [Configuração de ambientes de desenvolvimento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Configuração_de_ambientes_de_desenvolvimento)
 * :white_check_mark: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)
     * :white_check_mark: [Atividades e estimativas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Tempo-e-Atividades)
