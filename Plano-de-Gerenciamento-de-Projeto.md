@@ -67,7 +67,7 @@ O projeto será encerrado seguindo as metodologia ágil, com pequenas entregas c
 ## 3 - Plano de gerenciamento de mudanças
 O projeto está sujeito às mudanças em qualquer momento de sua elaboração e execução. Como o ciclo de vida do projeto está separado em duas principais metodologias. Em cada uma delas haverá uma forma diferenciada lidar com as mudanças de escopo e recursos, visto que não é possível haver mudanças de tempo.
 
-Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a [árvore de requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Arvore-de-Requisitos).
+Na primeira fase do projeto, as mudanças serão avaliadas pela equipe de gerenciamento. Será considerada os impactos sobre o custo, o esforço da equipe necessário para atendimento desta mudança e o impacto sobre a matriz de requisitos.
 A execução destas atividades deve ter como resultado a elaboração de um relatório técnico de mudança adaptado de Brasil (2013):
 
 | | |
