@@ -51,3 +51,7 @@ No projeto serão tratados 2 casos excepcionais relacionados a finalização de 
 * Para casos de antecipação, deve-se verificar no cronograma qual a próxima atividade direcionada à responsabilidade do membro, caso ela esteja em dependência com outra atividade não concluída o membro deve procurar estudar, revisar, auxiliar nas demais atividades.
 
 * Para os casos de atraso na entrega, a tarefa em questão deverá ser replanejada no cronograma de forma que cause o menor impacto possível no prazo final de entrega, ou em algum caminho crítico. Nos casos em que o atraso é justamente em um destes caminhos, deve-se alocar maior quantidade de recursos para a execução da tarefa de forma a não comprometer o prazo final estabelecido.
+
+## 5 - Referências
+
+PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
