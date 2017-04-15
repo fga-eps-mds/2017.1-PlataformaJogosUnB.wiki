@@ -98,7 +98,7 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 
 1. Estrutura Analítica do Projeto
 
-![EAP](imagem/EAPV1.0.png)
+![EAP](imagem/eap3.2.png)
 
 ## 6 - Linha de base do cronograma
 
@@ -118,7 +118,6 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 * [Plano de gerenciamento de custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
 * [Plano de gerenciamento de escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de gerenciamento de iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Iteracoes)
-* [Plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Plano de gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
