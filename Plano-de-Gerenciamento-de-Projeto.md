@@ -90,7 +90,7 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 
 * Escopo, para que tenha se controle, que o desenvolvimento do projeto não esteja fugindo do escopo acordado com o cliente, haverá verificações e validações dos artefatos desenvolvidos com o mesmo. E para garantir que não haja esforços que fujam do escopo do projeto será avaliado a partir da rastreabilidade dos requisitos a necessidade de certa ação. Caso o cliente deseje fazer fazer alguma mudança no escopo do projeto, será acionado o [plano de gerenciamento de mudança](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Projeto#3---plano-de-gerenciamento-de-mudan%C3%A7as), sendo avaliado o impacto de tal mudança no projeto, caso o cliente queira assumir os riscos será implementado a mudança. Caso contrário, nada será feito.
 
-* O cronograma, será avaliado se as atividades planejadas estão sendo executadas dentro do tempo determinado, referentes ao [plano de cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Cronograma).
+* O cronograma, será avaliado se as atividades planejadas estão sendo executadas dentro do tempo determinado, referentes ao [cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/cronograma).
 
 * O custo, será gerenciado com medições feitas através de planilhas que registram o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
