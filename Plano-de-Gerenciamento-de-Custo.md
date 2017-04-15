@@ -23,7 +23,7 @@ Este processo é necessário para fazer a estimativa dos custos dos recursos nec
 
 * Opinião especializada: será obtida dos desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript. 
 
-* Três pontos: com base nos valores obtidos através da opnião especializada, será calculado utilizando os seguintes pesos: 
+* Três pontos: com base nos valores obtidos através da opinião especializada, será calculado utilizando os seguintes pesos: 
 	* Mais provável (cM) = 4
 	* Otimista (cO) = 1
 	* Pessimista (cP) = 1          
@@ -31,11 +31,11 @@ Este processo é necessário para fazer a estimativa dos custos dos recursos nec
 
 Com base no valor obtido do calculo dos três pontos, será obtido o valor da estimativa do tempo. Para o calculo do preço/hora de cada aluno deverá ser utilizado a seguinte fórmula::
 
-	Preço/hora de cada aluno = ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
+	Preço/hora de cada aluno = (custo anual por aluno)÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
 
 Portanto, o calculo da estimativa de custo será dado, pela multiplicação do preço/hora de cada aluno e do valor do calculo dos três pontos. Assim, sendo representado pela seguinte fórmula:  
 
-	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 *  ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
+	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 * ((custo anual por aluno)÷(Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
 
 ### 2.2 - Definir orçamento
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
