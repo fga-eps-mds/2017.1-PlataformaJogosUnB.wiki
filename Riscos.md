@@ -9,6 +9,7 @@ Este documento contém os Riscos levantados no projeto.
 | 02/04/2017 | 1.0 | SWOT e EAR adicionados | Arthur Temporim |
 | 04/04/2017 | 2.0 | Interpretação dos Riscos adicionado | Arthur Temporim |
 | 14/04/2017 | 2.1 | Atualização do documento | Arthur Temporim |
+| 15/04/2017 | 3.0 | Atualização do documento | Arthur Temporim |
 
 ## 1. Riscos Negativos
 
