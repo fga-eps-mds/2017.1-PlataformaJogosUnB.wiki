@@ -9,8 +9,11 @@
 | 11/04/2017 | 1.4    | Atualizando plano de estimativa | Eduardo Nunes  |
 
 ## Sumário
-1. [Entradas](#1-entradas)
-2. [Saídas](#2-sa%C3%ADdas)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+2. [Processo para gerenciamento dos custos do Projeto](#2---processo-para-gerenciamento-dos-custos-do-projeto)
+3. [Regras de medições](#3---regras-de-medi%C3%A7%C3%B5es)
+4. [Unidades de medidas](#4---unidades-de-medidas)
+5. [Referências](#5-refer%C3%AAncias)
 
 ## 1 - Introdução
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem como objetivo estabelecer como os custos do projeto serão estimados, determinados e controlados. Servindo assim, como guia para a equipe durante todo o projeto para as questões relacionadas a custos.
