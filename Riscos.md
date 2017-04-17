@@ -40,6 +40,7 @@ Este documento contém os Riscos levantados no projeto.
     <th>Prioridade</th>
     <th>Estratégia</th>
     <th>Responsável</th>
+    <th>Hora estimada</th>
   </tr>
 
   <tr>
@@ -49,6 +50,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Prevenir</td>
     <td>Matheus</td>
+    <td>253,5 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -70,6 +72,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Baixa</td>
     <td>Mitigar</td>
     <td>Eduardo</td>
+    <td>0 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -91,6 +94,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Média</td>
     <td>Aceitar</td>
     <td>Artur</td>
+    <td>82 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -112,6 +116,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Prevenir</td>
     <td>Marcelo</td>
+    <td>169 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -133,6 +138,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Baixa</td>
     <td>Prevenir</td>
     <td>Arthur</td>
+    <td>0 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -154,6 +160,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Mitigar</td>
     <td>Marcelo</td>
+    <td>169 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -175,6 +182,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Mitigar</td>
     <td>Arthur</td>
+    <td>100 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -196,6 +204,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Média</td>
     <td>Aceitar</td>
     <td>Artur</td>
+    <td>338 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -217,6 +226,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Prevenir</td>
     <td>Matheus</td>
+    <td>169 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -238,6 +248,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Média</td>
     <td>Mitigar</td>
     <td>Matheus</td>
+    <td>200 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -259,6 +270,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Alta</td>
     <td>Prevenir</td>
     <td>Eduardo</td>
+    <td>507 horas</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
@@ -280,6 +292,7 @@ Este documento contém os Riscos levantados no projeto.
     <td>Média</td>
     <td>Prevenir</td>
     <td>Artur</td>
+    <td>R$ 1.999,00</td>
   </tr>
   <tr>
     <td><b>Monitoramento</b></td>
