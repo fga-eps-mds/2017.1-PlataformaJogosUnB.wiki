@@ -3,21 +3,37 @@
 |:----:|:------:|:---------:|:-------:|
 | 06/04/2017 | 0.1 | Abertura do Documento | Varley Silva |
 | 06/04/2017 | 0.2 | Adição das Interfaces | Varley Silva |
+| 17/04/2017 | 0.3 | Revisão do Documento | Rafael Bragança |
 
 ### Protótipo
 
-O protótipo foi feito através foi produzido através do Adobe Photoshop. Foi elaborado a index do site e o a visualização do jogo (descrição do jogo, download e afins).
+O protótipo de alta fidelidade foi produzido em django. Foram elaboradas as páginas de visualização principal da aplicação, de visualização da lista de jogos, de visualização das informações específicas de um jogo e a página que contém informações sobre a aplicação. Foi utilizado html/css, a linguagem python, e outras bibliotecas para o desenvolvimento desse protótipo. Nele, o usuário pode navegar entre as páginas, visualizar jogos e ao clicar neles, obter informações mais detalhadas sobre cada jogo.
 
 ### Telas
 
 #### Index
 
-Nesta tela o usuário poderá ver um carrossel com alguns jogos, e ao lado do carrossel jogos fixos que são os jogos em destaque e na barra de navegação poderá pesquisar pelo jogo desejado. Logo abaixo conterá uma lista dos jogos disponíveis no site, e poderá filtrar os tipos dos jogos.
+Essa é a tela principal da aplicação. Nela o usuário terá acesso a uma barra superior de navegação, onde poderá acessar outras áreas, a um carrossel com imagens de alguns jogos em destaque e a uma lista reduzida de jogos que a aplicação contém.
 
 ![Index](imagem/index.png)
 
-#### Visualizar Jogo
+#### Visualizar Lista de Jogos
 
-Nesta tela o usuário poderá as informações específicas de um jogo como: descrição, data de lançamento, tamanho, equipe de desenvolvimento, genêro e prêmios que o jogo ganhou. E em destaque de funcionalidade o usuário poderá baixar, comentar, baixar imagens/trilha sonora e reportar bug do jogo.
+Essa tela mostra e permite ao usuário acesso a todos os jogos que a aplicação contém em sua base de dados. Ela permite uma navegação mais fácil, pois apresenta uma maior quantidade de jogos do que a tela inicial da aplicação e permite navegação por todos os jogos. Ela é acessada ao se clicar em 'Jogos', na barra superior.
 
-![Show](imagem/show.png)
+![Show](imagem/jogos.png)
+
+#### Visualizar Detalhes de Jogo
+
+Nesta tela o usuário poderá visualizar as informações específicas de um jogo como: descrição, data de lançamento, tamanho, equipe de desenvolvimento, gênero e prêmios que o jogo ganhou. O usuario tambem podera comentar,baixar o jogo, baixar imagens/trilha sonora e reportar bug do jogo através de botões de fácil acesso e de forma intuitiva. Ela é acessada ao se clicar na foto de um jogo.
+
+#### Visualizar Informações da aplicação
+
+Essa tela mostra ao usuário algumas informações à respeito da equipe de desenvolvimento e da aplicação. O usuário pode acessar essa tela clicando no botão 'Sobre', na barra superior.
+
+![Show](imagem/sobre.png)
+
+#### Referências
+
+Como referências para o desenvolvimento deste protótipo, foram utilizados sites como o gog (https://www.gog.com/), a steam (http://store.steampowered.com/) e o proprio github (https://github.com/https://github.com/). Estes foram utilizados para inspirar a equipe de desenvolvimento, a pedido do cliente, a fim de produzir uma aplicação que atendesse
+à suas expectativas.
