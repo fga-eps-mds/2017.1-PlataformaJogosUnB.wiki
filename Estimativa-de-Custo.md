@@ -10,10 +10,8 @@
 
 1. [Recursos humanos](#1-recursos-humanos)
 2. [Custos gerais](#2-custo-gerais)
-3. [Primeira iteração](#3-primeira-itera%C3%A7%C3%A3o)
-4. [Segunda iteração](#4-segunda-itera%C3%A7%C3%A3o)
-5. [Terceira iteração](#5-terceira-itera%C3%A7%C3%A3o)
-6. [Estimativa de custo de riscos](#6-estimativa-de-custo-de-riscos)
+3. [Custo dos riscos](#3-custo-dos-riscos)
+4. [Custo por iteração](#4-custo-por-itera%C3%A7%C3%A3o)
 
 ### 1. Recursos humanos
 
@@ -34,7 +32,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 | Computador pessoal | Computador pessoal VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
 | Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas. | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
 
-### 3. Primeira iteração
+### 3. Custo dos riscos
 
 | Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
 |-----------|-----------------|-------------|----------------|-----------|
@@ -46,7 +44,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Configuração de ambiente |||||
 
 
-### 4. Segunda iteração
+### 4. Custo por iteração
 
 | Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
 |-----------|-----------------|-------------|----------------|-----------|
@@ -61,17 +59,3 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Qualidade de software|||||
 |Planejar gerenciamento de aquisições|||||
 |Planejar gerenciamento de custo|||||
-
-
-### 5. Terceira iteração
-
-| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
-|-----------|-----------------|-------------|----------------|-----------|
-|Evolução dos artefatos|||||
-|Especificar caso de uso|||||
-|Escrever código|||||
-|Teste|||||
-|Medição|||||
-|Entrega contínua|||||
-
-### 6. Estimativa de custo de riscos
