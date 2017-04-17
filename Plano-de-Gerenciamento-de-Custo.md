@@ -55,7 +55,7 @@ Portanto, o calculo da estimativa de custo será dado, pela multiplicação do p
 
     Risco individual(Rin) = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
     R = Somatório(Rin)
-    Risco por iteração(Ri) = Rin/3
+    Risco por iteração(Ri) = R/3
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
 Portanto, definimos orçamento por iteração como:
