@@ -8,7 +8,7 @@
 
 Neste documento serão abordadas as etapas para configuração do ambiente de desenvolvimento do projeto. Este será desenvolvido em Python, utilizando-se principalmente da biblioteca Django-rest para fundamentação de uma API que atuará como backend do sistema, e do React para construção dinâmica dos templates Django.
 Foi desenvolvida uma receita Chef para configuração automatizada do ambiente, utilizando para tal uma Máquina Virtual condigurada com o Vagrant e com o Virtual Box atuando como provider.
-As receitas para instalação e configuração das dependências podem ser encontradas no repositório de suporte do projeto.
+As receitas para instalação e configuração das dependências podem ser encontradas no [repositório de suporte](https://github.com/PlataformaJogosUnB/chef-devenv) do projeto.
 
 Os passos para configuração do ambiente estão definidos abaixo.
 
