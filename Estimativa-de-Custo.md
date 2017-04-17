@@ -3,6 +3,7 @@
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
 | 30/03/2017 | 0.3    | Mudando estruturação do documento para recolher custo por iteração | Artur Bersan |
+| 17/04/2017 | 0.4    | Preenchendo as tabelas | Artur Bersan |
 
 
 ## Sumário
@@ -41,17 +42,17 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 | Iteração |  Tempo planejado | Tempo realizado | Esforço realizado |
 |----------|-----------------|------------------|-------------------|
-|Primeira||||
-|Segunda||||
-|Terceira||||
+|Primeira|177,3611111|281,744|80,74074074|
+|Segunda|439,7083333|610,988|104,5662768|
+|Terceira|355,4166667|||
 
 ### 5. Custo por iteração
 
 | Iteração |  Custo planejado | Custo realizado | Valor agregado | Custo de risco|
 |----------|------------------|-----------------|----------------|---------------|
-|Primeira|||||
-|Segunda|||||
-|Terceira|||||
+|Primeira|2713,625|4310,6832|2191,000926||
+|Segunda|10060,8125|13658,7996|9873,681344||
+|Terceira|15498,6875||||
 
 ### 6. Índice de desempenho do projeto
 
