@@ -55,7 +55,8 @@ Portanto, o calculo da estimativa de custo será dado, pela multiplicação do p
 
     R = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, definimos orçamento como:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
+Portanto, definimos orçamento como:
 
     Orçamento = M + A + R
     
