@@ -2,7 +2,6 @@
 |------------|--------|-------------|---------------|
 | 23/03/2017 | 0.1    | Estruturando o gerenciamento de estimativa de custo | Artur Bersan |
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
-| 30/03/2017 | 0.3    | Definindo estrutura dos custos de treinamentos | Artur Bersan |
 | 30/03/2017 | 0.3    | Mudando estruturação do documento para recolher custo por iteração | Artur Bersan |
 
 
@@ -11,7 +10,9 @@
 1. [Recursos humanos](#1-recursos-humanos)
 2. [Custos gerais](#2-custo-gerais)
 3. [Custo dos riscos](#3-custo-dos-riscos)
-4. [Custo por iteração](#4-custo-por-itera%C3%A7%C3%A3o)
+4. [Tempo por iteração](#4-tempo-por-itera%C3%A7%C3%A3o)
+5. [Custo por iteração](#5-tempo-por-itera%C3%A7%C3%A3o)
+6.
 
 ### 1. Recursos humanos
 
@@ -34,28 +35,28 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 3. Custo dos riscos
 
-| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
-|-----------|-----------------|-------------|----------------|-----------|
-|Termo de abertura do projeto|||||
-|Comunicação|||||
-|Treino iniciativa vingadores|||||
-|Elicitação de requisitos|||||
-|Organizar repositório GIT|||||
-|Configuração de ambiente |||||
 
 
-### 4. Custo por iteração
+### 4. Tempo por iteração
 
-| Atividade |  Tempo estimado | Tempo gasto | Gasto estimado |Gasto real |
-|-----------|-----------------|-------------|----------------|-----------|
-|Evoluir cronograma|||||
-|Elaborar visão|||||
-|Evoluir protótipo de baixa fidelidade|||||
-|Arquitetura do software|||||
-|Revisar documentos|||||
-|Riscos|||||
-|Definir gerenciamento do cronograma|||||
-|Planejar gerenciamento de GCS|||||
-|Qualidade de software|||||
-|Planejar gerenciamento de aquisições|||||
-|Planejar gerenciamento de custo|||||
+| Iteração |  Tempo planejado | Tempo realizado | Esforço realizado |
+|----------|-----------------|------------------|-------------------|
+|Primeira||||
+|Segunda||||
+|Terceira||||
+
+### 5. Custo por iteração
+
+| Iteração |  Custo planejado | Custo realizado | Valor agregado | Custo de risco|
+|----------|------------------|-----------------|----------------|---------------|
+|Primeira|||||
+|Segunda|||||
+|Terceira|||||
+
+### 6. Indicie de desempenho do projeto
+
+| Iteração |  Variação de custo | Variação de prazo | Índice de custo | Índice de prazo|
+|----------|--------------------|-------------------|-----------------|---------------|
+|Primeira|||||
+|Segunda|||||
+|Terceira|||||
