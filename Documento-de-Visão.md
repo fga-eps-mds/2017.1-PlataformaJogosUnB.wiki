@@ -16,13 +16,21 @@
 |17/04/2017| 2.2| Revisões de acordo sugestões dos Coachs| Varley Silva |
 ----------
 ## Sumário
+
 [1. Introdução](#1-introdução)
+
 [2. Posicionamento](#2-posicionamento)
+
 [3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)
+
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
+
 [5. Recursos do Produto](#5-recursos-do-produto)
+
 [6. Restrições](#6-restrições)
+
 [7. Requisitos Não-Funcionais](#7-requisitos-não-funcionais)
+
 [8. Referências Bibliográficas](#8-referências-bibliográficas)
 
 
