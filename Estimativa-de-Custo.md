@@ -11,8 +11,8 @@
 2. [Custos gerais](#2-custo-gerais)
 3. [Custo dos riscos](#3-custo-dos-riscos)
 4. [Tempo por iteração](#4-tempo-por-itera%C3%A7%C3%A3o)
-5. [Custo por iteração](#5-tempo-por-itera%C3%A7%C3%A3o)
-6.
+5. [Custo por iteração](#5-custo-por-itera%C3%A7%C3%A3o)
+6. [Índice de desempenho do projeto](#6-%C3%8Dndice-de-desempenho-do-projeto)
 
 ### 1. Recursos humanos
 
@@ -53,7 +53,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Segunda|||||
 |Terceira|||||
 
-### 6. Indicie de desempenho do projeto
+### 6. Índice de desempenho do projeto
 
 | Iteração |  Variação de custo | Variação de prazo | Índice de custo | Índice de prazo|
 |----------|--------------------|-------------------|-----------------|---------------|
