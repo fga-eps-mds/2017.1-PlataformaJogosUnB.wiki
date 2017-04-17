@@ -53,10 +53,12 @@ Portanto, o calculo da estimativa de custo será dado, pela multiplicação do p
 #### 2.2.3 - Risco 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
-    R = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
+    Risco individual(Rin) = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
+    R = Somatório(Rin)
+    Risco por iteração(Ri) = Rin/3
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
-Portanto, definimos orçamento como:
+Portanto, definimos orçamento por iteração como:
 
     Orçamento = M + A + R
     
