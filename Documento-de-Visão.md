@@ -14,6 +14,7 @@
 | 23/03/2017 | 2.0 | Revisão Final do Documento | Victor Leite, Ícaro Pires |
 |31/03/2017| 2.1| Revisões gerais| Thiago |
 |17/04/2017| 2.2| Revisões de acordo sugestões dos Coachs| Varley Silva |
+|17/04/2017| 2.3| Revisões Gerais| Varley Silva |
 ----------
 ## Sumário
 
@@ -449,12 +450,12 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 
 | Funcionalidades | Benefícios |
 |----------|------------|
-| Login de usuário | Facilita o procedimento de login do usuário através de uma conta do facebook já existente. |
 | Download do jogo | Com um simples clique na opção de sistema operacional, o usuário poderá baixar o jogo desejado. |
-| Comentar jogo | Permite ao usuário deixar seu comentário em relação a um jogo específico. |
+| Comentar jogo | Permite ao usuário deixar seu comentário em relação a um jogo específico e poderá usar redes sociais para fazer o login e realizar a operação descrita. |
 | Avaliar jogo | Permite ao usuário avaliar um jogo de forma positiva ou negativa através de um simples clique. |
 | Filtrar jogos | O usuário conseguirá encontrar os jogos desejados de maneira mais fácil e rápida utilizando os filtros de pesquisa. |
-| Reportar bugs | O usuário, ao perceber algum bug no jogo, conseguirá informar aos desenvolvedores para que as devidas correções sejam feitas. |
+| Reportar bugs | O usuário, ao perceber algum bug no jogo, conseguirá informar aos desenvolvedores para que as devidas correções sejam feitas, após ter feito o login junto a api integrada ao sistema. |
+
 
 ### 6. Restrições
 
@@ -474,7 +475,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 
 #### 7.1 Requisitos de Suportabilidade
 
-* A aplicação deve possibilitar acesso através de navegadores web (Chrome, Firefox, Explorer).
+* A aplicação deve possibilitar acesso através de navegadores web (Chrome, Firefox, Explorer e Safari).
 * A aplicação deve ser utilizada através da internet.
 
 #### 7.2 Requisitos de Design
