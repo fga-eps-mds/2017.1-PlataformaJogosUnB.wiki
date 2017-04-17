@@ -7,6 +7,7 @@
 | 09/04/2017 | 1.2    | Refatorando calculo de reserva    | Artur Bersan  |
 | 11/04/2017 | 1.3    | Refatorando documento | Eduardo Nunes  |
 | 11/04/2017 | 1.4    | Atualizando plano de estimativa | Eduardo Nunes  |
+| 17/04/2017 | 1.5    | Atualizando sumário    | Artur Bersan  |
 
 ## Sumário
 1. [Introdução](#1---introdu%C3%A7%C3%A3o)
