@@ -411,7 +411,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 
 <p align="justify">Seu foco está nos grandes títulos do mercado mas também disponibiliza alguns jogos de forma gratuita. Sobre a interface, ela possui diversos elementos que podem dificultar a interação com o usuário.
 
-<p align="justify"><b>A Plataforma de Jogos UnB</b> irá disponibilizar o conteúdo de forma gratuita , com boa usabilidade proporcionando ao usuário uma interação fácil e completa. A plataforma de jogos também irá gerar uma proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
+<p align="justify"><b>A Plataforma de Jogos UnB</b> irá disponibilizar o conteúdo de forma gratuita e acesso a plataforma de forma intuitiva. A plataforma de jogos também irá gerar uma proximidade com os desenvolvedores, possibilitando fácil inserção dos jogos na plataforma.
 
 ### 4. Visão Geral do Produto
 
