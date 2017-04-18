@@ -23,23 +23,19 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O PMBOK® Guide - Fifth Edition, define três processos para o gerenciamento de custos de um projeto, sendo esses: Estimar os custos; Definir orçamentos; Controlar custos;
 ### 2.1 - Estimar os custos  
 
-Este processo é necessário para fazer a estimativa dos custos dos recursos necessários para executar as atividades do projeto. Para estimar os custos utilizaremos as técnicas de:
+Para estimar o custo do projeto, é necessário saber o tempo estimado para a realização de cada atividade(cálculo definido no [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Tempo)) e quanto custa a hora de trabalho dos integrantes do projeto. 
 
-* Opinião especializada: será obtida dos desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript.
+O Relatório de Gestão do ano de 2015 da UnB, indica que o custo anual para cada aluno(Ca) é de R$ 11.029,00. Segundo o matrícula web, cada crédito corresponde a 15 horas mensais(H) e o curso de Engenharia de Software requer 240 créditos(C). Sendo assim, foi calculado a média de créditos por semestre(M) para se formar no tempo estimado de 5 anos como:
 
-* Três pontos: com base nos valores obtidos através da opinião especializada, será calculado utilizando os seguintes pesos:
-	* Mais provável (cM) = 4
-	* Otimista (cO) = 1
-	* Pessimista (cP) = 1          
-	* Calculo pelos Três pontos: ((cM * 4) + c0 + cP) / 6
+`M = C ÷ 5 anos` 
 
-Com base no valor obtido do calculo dos três pontos, será obtido o valor da estimativa do tempo. Para o calculo do preço/hora de cada aluno deverá ser utilizado a seguinte fórmula::
+Considerando que se multiplicarmos M por H teremos a quantidade de horas/ano de um aluno da UnB, será considerado o seguinte cálculo para a determinar o preço/hora de cada aluno:
 
-	Preço/hora de cada aluno = (custo anual por aluno)÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
+`(Ca)÷(M × H)`
 
-Portanto, o calculo da estimativa de custo será dado, pela multiplicação do preço/hora de cada aluno e do valor do calculo dos três pontos. Assim, sendo representado pela seguinte fórmula:  
+Tendo como resultado:
 
-	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 * ((custo anual por aluno)÷(Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
+`((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
 
 ### 2.2 - Definir orçamento
 Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
