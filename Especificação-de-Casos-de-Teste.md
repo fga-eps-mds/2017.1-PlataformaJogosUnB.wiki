@@ -1,4 +1,4 @@
-## Histórico de revisões 
+## Histórico de revisões
 
 
 | Data      | Versão | Descrição            |  Autores   				        |
@@ -13,11 +13,11 @@
 | 30/03/2017| 1.7    | TC01 ao TC06 do UC03                          | João Robson/Vinicius |
 | 11/04/2017| 1.8    | Casos de teste do UC05                        | Vinicius/Rafael/Varley |
 | 12/04/2017| 1.9    | Casos de teste do UC09                        | Vinicius/Rafael/Varley |
-
+| 18/04/2017| 2.0    | TC-UC13                                       | Thiago |
 
 ## Introdução
 
-<p align="justify">Esse documento descreve os testes utilizados para avaliar as funcionalidades da plataforma, detalhando os passos tomados para a realização de cada teste e os resultados esperados. 
+<p align="justify">Esse documento descreve os testes utilizados para avaliar as funcionalidades da plataforma, detalhando os passos tomados para a realização de cada teste e os resultados esperados.
 
 
 ----------
@@ -31,3 +31,6 @@
 <br>
 <br>
 [TC-UC09 - Baixar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC09--‐--Baixar-jogo)
+<br>
+<br>
+[TC-UC13 - Gerenciar midia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC13--‐--Gerenciar-midia)
