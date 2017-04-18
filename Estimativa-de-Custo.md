@@ -50,7 +50,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 | RN10 | 200h | 70% | R$ 2142.00 |
 | RN11 | 507h | 50% | R$ 3878.55 |
 | RN12 | não se aplica | não se aplica | R$ 1.999,00 |
-| **Total** <td colspan=3><center> R$ 20504.08 </center>|
+| **Total** | R$ 20504.08 |
 
 ### 4. Tempo por iteração
 
