@@ -17,8 +17,6 @@ O administrador deve estar cadastrado no sistema.
 
 O administrador estará logado, possuirá acesso a todas as áreas do sistema.
 
-
-
 ### 4 - Fluxo de Eventos
 #### 4.1 - Fluxo Principal
 <p align="justify">
@@ -42,7 +40,7 @@ O fluxo principal inicia quando o administrador abre a página restrita à admin
 5. O sistema redireciona o administrador para a tela de login.
 6. O caso de uso é encerrado.
 
-##### [FA02] - Voltar para a tela inicial.
+##### [FA02] - Cancelar login.
 
 1. Usuário clica no botão 'cancelar'.
 2. O administrador é redirecionado para a tela principal da aplicacão.
