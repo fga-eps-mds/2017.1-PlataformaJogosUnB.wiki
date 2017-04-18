@@ -69,7 +69,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN02</td>
     <td>Baixo</td>
-    <td>Alta</td>
+    <td>Muito Baixa</td>
     <td>Baixa</td>
     <td>Mitigar</td>
     <td>Eduardo</td>

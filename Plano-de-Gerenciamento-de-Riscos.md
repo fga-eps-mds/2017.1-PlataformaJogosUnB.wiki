@@ -169,11 +169,11 @@ Para quantificar os riscos em relação a sua probabilidade de ocorrência a seg
 
 | Probabilidade | Intervalo |
 |:-------------:|:---------:|
-| **Muito Baixa** | menor que 20% |
-| **Baixa** | de 21% a 40% |
-| **Média** | de 41% a 60% |
-| **Alta** | de 61% a 80% |
-| **Muito Alta** | Acima de 80% |
+| **Muito Baixa** | menor que 10% |
+| **Baixa** | de 11% a 30% |
+| **Média** | de 31% a 50% |
+| **Alta** | de 51% a 60% |
+| **Muito Alta** | de 61% a 70% |
 
 ### 6.3. Quatificação da Prioridade
 

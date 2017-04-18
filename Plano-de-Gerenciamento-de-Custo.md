@@ -50,7 +50,7 @@ Para o custo da mão de obra no projeto deverá ser estabelecido um valor para c
 #### 2.2.2 - Aquisições
 Utilizando os valores da [execução do plano de aquisição](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de ***A***;
 
-#### 2.2.3 - Risco 
+#### 2.2.3 - Risco
 Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
     Risco individual(Rin) = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
@@ -92,15 +92,18 @@ Deve-se avaliar o índice de desempenho de custos (IDC) que é uma medida da efi
 
 Sendo o IDC calculado através da equação:
 
-```IDC = ValorAgregado/CustoReal```
+`IDC = ValorAgregado/CustoReal`
 
 ## 4 - Unidades de medidas
+
+Na tabela abaixo são definidas as unidades de medidas aplicadas no projeto.
 
 | Recurso | Unidade de Medida | Cálculo | Precisão
 |:---:|:---:|:---:|:---:|
 | Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos|
 | Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Para horas de trabalho quebradas como 12:55 ou 12:03 será arredondado para acima os minutos maiores ou igual a 30 e para baixo em outros casos |
 
+### 4.1.
 
 ## 5. Referências
 
