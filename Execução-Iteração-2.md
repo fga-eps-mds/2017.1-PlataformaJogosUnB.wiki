@@ -10,7 +10,7 @@
 
 Neste documento serão descritos os processos e atividades relacionados à execução da iteração 2. Neste objetiva-se então descrever as principais atividades realizadas neste período, além das descrições das abordagem em relação às mudanças e riscos.
 
-Todas as mudanças aqui mapeadas podem ser encontradas na [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
+Todas as mudanças aqui mapeadas podem ser encontradas na [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2).
 
 ## Duração
 
