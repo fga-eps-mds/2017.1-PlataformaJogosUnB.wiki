@@ -44,13 +44,8 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 
 1. O administrador seleciona a opção para editar a categoria.
 2. O sistema abre o formulário da categoria com os campos preenchidos.
-3. O administrador altera os dados da categoria. [RN01]
-4. O administrador seleciona a opção para salvar as informações. [FA04]
-
-1. O administrador seleciona a opção para editar a categoria.
-2. O sistema abre o formulário da categoria com os campos preenchidos.
-3. O administrador altera os dados da categoria. [RN04]
-4. O administrador seleciona a opção para salvar as informações. [FA04]
+3. O administrador altera os dados da categoria.
+4. O administrador seleciona a opção para salvar as informações.
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O administrador recebe uma mensagem de confirmação.
 7. O administrador clica no botao 'sim, tenho certeza'.
