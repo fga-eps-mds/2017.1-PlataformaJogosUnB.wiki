@@ -9,11 +9,10 @@
 ## Sumário
 
 1. [Recursos humanos](#1-recursos-humanos)
-2. [Custos gerais](#2-custo-gerais)
-3. [Custo dos riscos](#3-custo-dos-riscos)
-4. [Tempo por iteração](#4-tempo-por-itera%C3%A7%C3%A3o)
-5. [Custo por iteração](#5-custo-por-itera%C3%A7%C3%A3o)
-6. [Índice de desempenho do projeto](#6-%C3%8Dndice-de-desempenho-do-projeto)
+2. [Custo dos riscos](#2-custo-dos-riscos)
+3. [Tempo por iteração](#3-tempo-por-itera%C3%A7%C3%A3o)
+4. [Custo por iteração](#4-custo-por-itera%C3%A7%C3%A3o)
+5. [Índice de desempenho do projeto](#5-%C3%8Dndice-de-desempenho-do-projeto)
 
 ### 1. Recursos humanos
 
@@ -25,16 +24,7 @@ Tendo como resultado:
 
 `((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
 
-
-### 2. Custo gerais
-Essa seção é para definir todos os custos gerais do projeto.
-
-| Recurso | Descrição  | Valor unitário | Valor Total(13 integrantes) | Unidade de medida  | Referência |
-|---------|------------|----------------|-----------------------------|--------------------|------------|
-| Computador pessoal | Computador pessoal VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6. | R$ 1.999,00 | R$ 25.987 | reais | site Walmart |
-| Transporte | Custo médio com transporte(ida e volta) gasto pela equipe durante as reuniões realizadas. | R$ 16,00 | R$ 208,00 | reias/semana | site dftrans |
-
-### 3. Custo dos riscos
+### 2. Custo dos riscos
 
 | ID | Hora Estimada |Porcentagem considerada| Custo associado |
 |----|---------------|---------|--------|
@@ -52,7 +42,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 | RN12 | não se aplica | não se aplica | R$ 1.999,00 |
 | **Total** | R$ 20504.08 |
 
-### 4. Tempo por iteração
+### 3. Tempo por iteração
 
 | Iteração |  Tempo planejado | Tempo realizado | Esforço realizado |
 |----------|-----------------|------------------|-------------------|
@@ -60,7 +50,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Segunda|439,7083333|610,988|104,5662768|
 |Terceira|355,4166667||||
 
-### 5. Custo por iteração
+### 4. Custo por iteração
 
 | Iteração |  Custo planejado | Custo realizado | Valor agregado | Custo de risco|
 |----------|------------------|-----------------|----------------|---------------|
@@ -68,7 +58,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |Segunda|10060,8125|13658,7996|9873,681344||
 |Terceira|15498,6875|||||
 
-### 6. Índice de desempenho do projeto
+### 5. Índice de desempenho do projeto
 
 | Iteração |  Variação de custo | Variação de prazo | Índice de custo | Índice de prazo|
 |----------|--------------------|-------------------|-----------------|---------------|
