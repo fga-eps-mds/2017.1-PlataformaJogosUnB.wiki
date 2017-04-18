@@ -9,7 +9,7 @@ Esse caso de uso é destinado ao administrador administrador que quer adicionar,
 </p>
 
 ### 2 - Atores
->>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
+
 Administrador.
 
 ### 3 - Condições
@@ -23,7 +23,6 @@ O administrador deve estar logado no sistema.
 A categoria é devidamente adicionada, visualizada, atualizada ou deletada.
 </p>
 
->>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 ### 4 - Fluxo de Eventos
 #### 4.1 - Fluxo Principal
 <p align="justify">
@@ -35,7 +34,6 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 3. O administrador seleciona adicionar uma categoria. [FA01][FA02][FA03]
 4. O administrador preenche todos os campos. [RN04]
 5. O administrador clica no botão salvar.
->>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 6. O sistema valida os dados.[FE01][FE02]
 7. O sistema retorna uma mensagem de sucesso para o administrador.
 8. O caso de uso é encerrado.
@@ -53,7 +51,6 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 2. O sistema abre o formulário da categoria com os campos preenchidos.
 3. O administrador altera os dados da categoria. [RN04]
 4. O administrador seleciona a opção para salvar as informações. [FA04]
->>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O administrador recebe uma mensagem de confirmação.
 7. O administrador clica no botao 'sim, tenho certeza'.
