@@ -4,7 +4,12 @@ Esse caso de uso é destinado ao administrador que quer adicionar, visualizar, r
 </p>
 
 ### 2 - Atores
+<p align="justify">
+Esse caso de uso é destinado ao administrador administrador que quer adicionar, visualizar, remover e atualizar as categorias de um jogo do sistema.
+</p>
 
+### 2 - Atores
+>>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 Administrador.
 
 ### 3 - Condições
@@ -18,6 +23,7 @@ O administrador deve estar logado no sistema.
 A categoria é devidamente adicionada, visualizada, atualizada ou deletada.
 </p>
 
+>>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 ### 4 - Fluxo de Eventos
 #### 4.1 - Fluxo Principal
 <p align="justify">
@@ -27,8 +33,9 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 1. O caso de uso UC03 Logar no sistema é incluído.
 2. O sistema carrega as categorias registradas.
 3. O administrador seleciona adicionar uma categoria. [FA01][FA02][FA03]
-4. O administrador preenche todos os campos. [RN01]
+4. O administrador preenche todos os campos. [RN04]
 5. O administrador clica no botão salvar.
+>>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 6. O sistema valida os dados.[FE01][FE02]
 7. O sistema retorna uma mensagem de sucesso para o administrador.
 8. O caso de uso é encerrado.
@@ -41,6 +48,12 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 2. O sistema abre o formulário da categoria com os campos preenchidos.
 3. O administrador altera os dados da categoria. [RN01]
 4. O administrador seleciona a opção para salvar as informações. [FA04]
+
+1. O administrador seleciona a opção para editar a categoria.
+2. O sistema abre o formulário da categoria com os campos preenchidos.
+3. O administrador altera os dados da categoria. [RN04]
+4. O administrador seleciona a opção para salvar as informações. [FA04]
+>>>>>>> 87bdaad46b2448c0f0e9ec054d3746522cb6bed5
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O administrador recebe uma mensagem de confirmação.
 7. O administrador clica no botao 'sim, tenho certeza'.
@@ -71,12 +84,3 @@ No passo 5 do fluxo principal e 5 do [FA01], o administrador não preenche o cam
 <p align="justify">
 No passo 5 do fluxo principal e 5 do [FA01], o administrador preenche os campos requisitados de maneira inválida. O sistema retorna ao passo 4 do respectivo fluxo.
 </p>
-
-### 5 - Regras de Negócio
-##### [RN01] - Dados da categoria
-
-
-| Nome do campo          | Formato                                 | Obrigatoriedade |   
-|:----------------------:|:---------------------------------------:|:---------------:|
-| Nome da categoria      | Texto com no máximo 20 caracteres       | Sim             |
-| Descrição da categoria | Texto com no máximo 50 caracteres       | Não             |
