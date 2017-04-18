@@ -35,9 +35,9 @@ Deve-se estimar quais recursos financeiros, humanos, materiais, energéticos ser
 
 ## 5 - Estimativa de duração  das  atividades
 
-A determinação da duração de cada atividade deve basear-se na estimativa de três principais estimativas: otimistas, pessimistas, estimado. Com este método é possível calcular a quantidade de tempo que deve ser gasta em cada atividade, considerando o pior e melhor caso, mas dando maior foco no caso em que ocorre igual ao previsto.
+A determinação da duração de cada atividade deve basear-se nas técnicas de opinião especializada, que trará a experiência da equipe para a estimativa, e na estimativa de três pontos que considerará as estimativas: otimistas, pessimistas, estimado. Com estas técnicas, é possível calcular a quantidade de tempo que deve ser gasta em cada atividade, considerando o pior e melhor caso, mas dando maior foco no caso em que ocorre igual ao previsto.
 
-Através da fórmula abaixo é possível estimar a duração da atividade chamada de **Distribuição Beta** (PMI, 2013):
+A técnica de estimativa de três pontos seguirá a fórmula abaixo sendo possível estimar a duração da atividade chamada de **Distribuição Beta** (PMI, 2013):
 
   ```Prazo estimado = (Otimista + 4 x Mais provável + Pessimista) / 6```
 
