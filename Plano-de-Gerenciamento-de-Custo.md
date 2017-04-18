@@ -25,9 +25,9 @@
 
 Este processo é necessário para fazer a estimativa dos custos dos recursos necessários para executar as atividades do projeto. Para estimar os custos utilizaremos as técnicas de:
 
-* Opinião especializada: será obtida dos desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript. 
+* Opinião especializada: será obtida dos desenvolvedores e gestores que contenham experiência em desenvolvimento em Django/Python ou em algum framework Javascript.
 
-* Três pontos: com base nos valores obtidos através da opinião especializada, será calculado utilizando os seguintes pesos: 
+* Três pontos: com base nos valores obtidos através da opinião especializada, será calculado utilizando os seguintes pesos:
 	* Mais provável (cM) = 4
 	* Otimista (cO) = 1
 	* Pessimista (cP) = 1          
@@ -35,11 +35,11 @@ Este processo é necessário para fazer a estimativa dos custos dos recursos nec
 
 Com base no valor obtido do calculo dos três pontos, será obtido o valor da estimativa do tempo. Para o calculo do preço/hora de cada aluno deverá ser utilizado a seguinte fórmula::
 
-	Preço/hora de cada aluno = (custo anual por aluno)÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
+	Preço/hora de cada aluno = (custo anual por aluno)÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
 
 Portanto, o calculo da estimativa de custo será dado, pela multiplicação do preço/hora de cada aluno e do valor do calculo dos três pontos. Assim, sendo representado pela seguinte fórmula:  
 
-	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 * ((custo anual por aluno)÷(Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
+	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 * ((custo anual por aluno)÷(Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
 
 ### 2.2 - Definir orçamento
 Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
@@ -72,7 +72,7 @@ As variáveis analisadas serão:
 * **O valor agregado(VA)**: representa o valor do artefato finalizado. Durante cada iteração, uma porcentagem é estimada do quanto foi realizado em relação ao que planejado para a iteração. O valor desta porcentagem multiplicado pelo valor planejado para a iteração resulta no valor agregado do projeto.
 * **O custo real(CR)**: representa quanto foi gasto para a finalização de determinado artefato. O valor das horas gastas, coletada pela planilha de horas trabalhadas, multiplicada pelo preço da hora de cada um resulta no CR do projeto.
 
-## 3 - Regras de medições 
+## 3 - Regras de medições
 
 ### 3.1 - Variação de Custo
 A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:

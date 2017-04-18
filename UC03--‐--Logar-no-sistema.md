@@ -5,7 +5,8 @@ Este caso de uso é destinado ao administrador que quer logar no sistema. Permit
 
 ### 2 - Atores
 
-Administrador.
+Este caso de uso é destinado ao usuário administrador que quer logar no sistema. Permite ao usuário gerenciar seu perfil e também ter acesso ao caso de uso “Gerenciar jogo”.
+</p>
 
 ### 3 - Condições
 
@@ -26,10 +27,10 @@ O fluxo principal inicia quando o administrador abre a página restrita à admin
 </p>
 
 1. Usuário digita a URL correspondente para acessar a tela de Login.
-2. Na tela de login, serão requisitados o nome e senha do administrador.
-3. O administrador preenche todos os campos. [RN01][FA01]
-4. O administrador clica o botão de entrar. [FE01][FE03]
-5. O sistema redireciona o administrador para a página de gestão da plataforma.
+2. Na tela de login, serão requisitados o nome de usuário e senha do usuário.
+3. O usuário preenche todos os campos. [RN02][FA01]
+4. O usuário clica o botão de entrar. [FE01][FE02]
+5. O sistema redireciona o usuário para a página de gestão da plataforma.[FA02]
 6. O caso de uso é encerrado.
 
 #### 4.2 - Fluxos Alternativos
@@ -74,12 +75,3 @@ No passo 4 do fluxo principal, o usuário não preenche o campo referente a senh
 <p align="justify">
 O usuario executa o passo 4 do Fluxo Principal, porém a aplicação não responde conforme o esperado mostrando uma tela de erro.
 </p>
-
-### 5 - Regras de Negócio
-##### [RN01] - Dados de login
-
-
-| Nome do campo  | Formato                | Obrigatoriedade |   
-|:--------------:|:---------------------------------------:|:----:|
-| Nome de usuário| Texto com no máximo 30 caracteres       | Sim  |
-| Senha | Texto com no mínimo 8 caracteres, sequência de caracteres não utilizada usualmente (Ex.: 1234, abcd), deve conter letras e números e não deve ser semelhante a informações pessoais| Sim |

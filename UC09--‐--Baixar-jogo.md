@@ -16,7 +16,7 @@ O jogador deve estar na página de visualização de um jogo.
 
 #### 3.2 - Pós-Condições
 <p align="justify">
-O download do jogo é inicado.
+Ao final do caso de uso o pacote com o jogo deverá estar salvo no computador.
 </p>
 
 ### 4 - Fluxo de Eventos
@@ -33,23 +33,15 @@ O fluxo principal inicia quando o usuário visualiza um jogo.
 
 #### 4.2 - Fluxos Alternativos
 
-##### [FA01] - Cancelar download.
-
-1. O jogador clica no botão 'cancelar'.
-2. O download não inicia.
+##### [FA01] - Baixar mesmo com vírus no pacote.
+1. O jogador clica no botão de baixar o jogo, mesmo com o aviso sobre o pacote infectado.
+2. O download é realizado e o jogo é salvo no computador do usuário.
 3. O caso de uso é encerrado.
-
 
 #### 4.3 Fluxo de Exceção
 ##### [FE01] - O download falha.
 
 O download não é completado.
 
-### 5 - Regras de Negócio
-##### [RN01] - Dados de login
-
-| Nome do campo                   | Formato         | Obrigatoriedade      |   
-|:-------------------------------:|:---------------:|:--------------------:|
-| Pacote com instalador Windows   | Extensão ".exe" | Sim                  |
-| Pacote com instalador Linux     | Extensão ".deb" | Sim                  |
-| Pacote com instalador MacOS     | Extensão ".app" | Sim                  |
+##### [FE02] - O download falha.
+O download não é completado e o jogo não é salvo no computador do jogador.

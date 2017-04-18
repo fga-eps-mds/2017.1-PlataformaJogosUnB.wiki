@@ -1,9 +1,9 @@
-### 1 - Descrição 
+### 1 - Descrição
 <p align="justify">
-Esse caso de uso é destinado ao usuário administrador que quer adicionar, visualizar, remover e atualizar as categorias de um jogo do sistema. 
+Esse caso de uso é destinado ao usuário administrador que quer adicionar, visualizar, remover e atualizar as categorias de um jogo do sistema.
 </p>
 
-### 2 - Atores 
+### 2 - Atores
 Administrador.
 
 ### 3 - Condições
@@ -16,7 +16,7 @@ Ao final desse caso de uso, a categoria deverá ter sido devidamente adicionada,
 </p>
 
 
-### 4 - Fluxo de Eventos 
+### 4 - Fluxo de Eventos
 #### 4.1 - Fluxo Principal
 <p align="justify">
 O fluxo principal inicia quando o usuário acessa a opção para manter a categoria, por linha de comando ou pela plataforma.
@@ -25,7 +25,7 @@ O fluxo principal inicia quando o usuário acessa a opção para manter a catego
 1. O caso de uso UC03 Logar no sistema é incluído.
 2. O sistema carrega as categorias registradas.
 3. O usuário seleciona adicionar uma categoria. [FA01][FA02][FA03]
-4. O usuário preenche todos os campos. [RN01]
+4. O usuário preenche todos os campos. [RN04]
 5. O usuário clica no botão salvar.
 6. O sistema valida os dados.[FE01][FE02]
 7. O sistema retorna uma mensagem de sucesso para o usuário.
@@ -35,8 +35,8 @@ O fluxo principal inicia quando o usuário acessa a opção para manter a catego
 
 ##### [FA01] - Atualizar categoria
 1. O usuário seleciona a opção para editar a categoria.
-2. O sistema abre o formulário da categoria com os campos preenchidos. 
-3. O usuário altera os dados da categoria. [RN01]
+2. O sistema abre o formulário da categoria com os campos preenchidos.
+3. O usuário altera os dados da categoria. [RN04]
 4. O usuário seleciona a opção para salvar as informações. [FA04]
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O usuário recebe uma mensagem de confirmação.
@@ -70,12 +70,3 @@ No passo 5 do fluxo principal e 5 do [FA01], o usuário não preenche o campo "N
 <p align="justify">
 No passo 5 do fluxo principal e 5 do [FA01], o usuário preenche os campos requisitados de maneira inválida. O sistema retorna ao passo 4 do respectivo fluxo.
 </p>
-
-### 5 - Regras de Negócio
-##### [RN01] - Dados da categoria
-
-
-| Nome do campo          | Formato                                 | Obrigatoriedade |   
-|:----------------------:|:---------------------------------------:|:---------------:|
-| Nome da categoria      | Texto com no máximo 20 caracteres       | Sim             |
-| Descrição da categoria | Texto com no máximo 50 caracteres       | Não             |
