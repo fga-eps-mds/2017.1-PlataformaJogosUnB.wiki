@@ -15,7 +15,7 @@
 
 ## 1 - Introdução
 
-Neste documento serão definidas as ferramentas escolhidas para a comunicação entre as partes interessadas, as estratégias de comunicação.
+Neste documento será definido as ferramentas escolhidas para a comunicação entre as partes interessadas, as estratégias de comunicação de acordo como foi definido no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao).
 
 ## 2 - Ferramentas
 
