@@ -11,10 +11,9 @@
 ## 1 - Introdução
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem o objetivo exibir as aquisições obtidas no projeto da Plataforma de Jogos UnB.
 
-
 ## 2 - Tabela de aquisições
 |                 |           |       |            |            |                |             |
 |:---------------:|:---------:|:-----:|:----------:|:----------:|:--------------:|:-----------:|
 | Nome do produto | Descrição | Marca | Quantidade | Fornecedor | Preço unitário | Preço total |
 | Notebook pessoal | Intel Core I3 4GB RAM HD 1TB Fit 15F 15.6. | VAIO | 13 | Wallmart | R$ 1.999,00 | R$ 25.987 |
-| Internet |           |       |            |            |                |             |
+| Plano de Internet Banda Larga | 25 Mega | Não se aplica | 5 |  Vivo | R$ 69,90 | R$ 349,95 |
