@@ -63,3 +63,17 @@
 |**Tempo estimado**|1h|
 |**Custo estimado**|15,30 R$|
 |**Prioridade**|baixa|
+
+## 5 - Mudança da estrutura da EAP
+
+| | |
+|--|---|
+|Data da mudança|27/03/2017|
+|**Requerente da mudança**|Equipe de GPP e equipe de MDS|
+|**Responsável pela análise**|Equipe de GPP|
+|**Motivo**|;|
+|**Impactos principais**|O impacto ocorrerá no desenvolvimento do cronograma do projeto, uma vez que sua macroatividades serão definidas com base na construção do projeto definida na EAP;|
+|**Ações necessárias para mudança**|Retirar da EAP os artefatos que não agregavam valor direto para o cliente e retirar do planejamento a iteração de construção|
+|**Tempo estimado**|2h|
+|**Custo estimado**|30,60 R$|
+|**Prioridade**|urgente|

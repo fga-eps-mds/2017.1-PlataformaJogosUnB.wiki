@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |04/04/2017|1.0|Identificação de mudança de caso de uso|Marcelo Ferreira|
-|05/04/2017|1.0|Identificação de mudança na utilização do React, mudança nas atividades de especificação da iteração 3, mudança na Arquitetura a ser entregue na release 1, mudança na divisão das frentes de trabalho(Definição da frente de prototipação), Caso de Uso Manter Perfil de Administrador já implementado e adiamento da entrega do Deploy Contínuo da aplicação|Matheus Miranda|
+|05/04/2017|1.1|Identificação de mudança na utilização do React, mudança nas atividades de especificação da iteração 3, mudança na Arquitetura a ser entregue na release 1, mudança na divisão das frentes de trabalho(Definição da frente de prototipação), Caso de Uso Manter Perfil de Administrador já implementado e adiamento da entrega do Deploy Contínuo da aplicação|Matheus Miranda|
+|07/04/2017|1.2|Identificação da alteração das horas de trabalho planejadas por semana e criação de novos Casos de Uso : Manter Prêmio e Manter Plataforma|Matheus Miranda|
 
 ## Relatório de mudanças da Iteração 2
 
@@ -103,4 +104,32 @@
 |**Ações necessárias para mudança**|Atualização do Cronograma com as atividades específicas na iteração 3 do projeto;|
 |**Tempo estimado**|30h|
 |**Custo estimado**|459,00 R$|
+|**Prioridade**|Média|
+
+## 8 - Alteração das horas de trabalho planejadas por semana
+
+| | |
+|--|---|
+|Data|20/03/2017|
+|**Requerente da mudança**|Equipe de GPP|
+|**Responsável pela análise**|Equipe de GPP|
+|**Motivo**|A quantidade de horas de trabalho planejadas para cada membro se mostrou baixa em relação ao trabalho executado pela equipe, uma vez que foram planejadas 10 horas de trabalho semanais, mas foram executadas 13,5 horas de trabalho semanal;|
+|**Impactos principais**|O impacto será principalmente no planejamento de custo empenhado pela equipe, uma vez que espera-se que as horas de trabalho realizadas se aproximem do planejado;|
+|**Ações necessárias para mudança**|Atualizar a mudança do planejamento de horas com a nova estimativa por semana de 13 horas semanais;|
+|**Tempo estimado**|2h|
+|**Custo estimado**|30,60 R$|
+|**Prioridade**|Urgente|
+
+## 9 - Criação de novos Casos de Uso : Manter Prêmio e Manter Plataforma
+
+| | |
+|--|---|
+|Data|24/03/2017|
+|**Requerente da mudança**|Equipe de GPP|
+|**Responsável pela análise**|Equipe de GPP|
+|**Motivo**|Prêmios e plataforma inicialmente eram atributos da classe Game, porém foi mais interessante para a modelagem do nosso sistema definir classes Prêmio e Plataforma, logo serão necessários criar Casos de Uso de Manter Prêmio e Manter Plataforma;|
+|**Impactos principais**|O impacto será principalmente na arquitetura do sistema, uma vez que o acoplamento do sistema aumentará em relação à solução anterior;|
+|**Ações necessárias para mudança**|Atualização dos Diagramas de Caso de Uso e Atualização do Diagrama de Classes;|
+|**Tempo estimado**|6h|
+|**Custo estimado**|91,80 R$|
 |**Prioridade**|Média|
