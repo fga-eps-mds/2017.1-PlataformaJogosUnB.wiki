@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição            |  Autores   				        |
 |:---------:|:------:|:--------------------:|:---------------------------------:|
-| 06/04/2017 | 1.0    | Criação das Macro atividade da iteração 2 e adicionando suas respectivas pendências e mudanças | Matheus Miranda |
+| 06/04/2017 | 1.0   | Criação das Macro atividade da iteração 2 e adicionando suas respectivas pendências e mudanças | Matheus Miranda |
 
 ## Relatório de execução da iteração 2
 
@@ -86,7 +86,7 @@ Todas as mudanças aqui mapeadas podem ser encontradas na [Mudanças da iteraç�
 
 #### Prototipação
 
-- Pendências: Divulgar para os membros do Departamento de Arte o protótipo construído pelos membros de GPP e MDS, de forma a inserí-los mais no contexto do projeto;
+- Pendências: Divulgar para os membros do Departamento de Arte o protótipo construído pelos membros de GPP e MDS, de forma a inseri-los mais no contexto do projeto;
 - Mudanças: 
    - Alteração de elementos do Protótipo de alta fidelidade;
 
