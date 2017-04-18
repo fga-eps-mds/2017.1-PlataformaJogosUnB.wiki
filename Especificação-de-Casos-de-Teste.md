@@ -14,6 +14,7 @@
 | 11/04/2017| 1.8    | Casos de teste do UC05                        | Vinicius/Rafael/Varley |
 | 12/04/2017| 1.9    | Casos de teste do UC09                        | Vinicius/Rafael/Varley |
 | 18/04/2017| 2.0    | TC-UC13                                       | Thiago |
+| 18/04/2017| 2.1    | TC-UC12                                       | Thiago |
 
 ## Introdução
 
@@ -31,6 +32,9 @@
 <br>
 <br>
 [TC-UC09 - Baixar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC09--‐--Baixar-jogo)
+<br>
+<br>
+[TC-UC12 - Gerenciar pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC12--‐--Gerenciar-pacote)
 <br>
 <br>
 [TC-UC13 - Gerenciar midia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC13--‐--Gerenciar-midia)
