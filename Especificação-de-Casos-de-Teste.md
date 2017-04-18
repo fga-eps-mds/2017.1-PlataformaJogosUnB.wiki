@@ -16,14 +16,13 @@
 | 17/04/2017| 1.1  | Casos de teste do UC12                          | Leticia |
 | 18/04/2017| 1.2  | Casos de teste do UC13                          | Thiago |
 | 18/04/2017| 1.3  | Refatoração dos casos de teste do UC12          | Thiago |
-
-
 ## Introdução
 
 <p align="justify">Esse documento descreve os testes utilizados para avaliar as funcionalidades da plataforma, detalhando os passos tomados para a realização de cada teste e os resultados esperados.
 
 
 ----------
+[TC-UC01 - Manter perfil do administrador](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC01--‐--Manter-perfil-do-administrador)
 [TC-UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC02--‐--Gerenciar-jogo)
 <br>
 <br>
