@@ -6,8 +6,8 @@
 
 ## Sumário
 
-1. [Introdução](#1-introdu%C3%A7%C3%A3o)
-2. [Processo de aquisição](#2-processo-de-aquisi%C3%A7%C3%A3o)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+2. [Processo de aquisição](#2---processo-de-aquisi%C3%A7%C3%A3o)
 3. [Referências](#3-refer%C3%AAncias)
 
 ## 1 - Introdução
