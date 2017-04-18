@@ -7,6 +7,7 @@
 ## Sumário
 
 1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+2. [Tabela de aquisições](#2---tabela-de-aquisi%C3%A7%C3%B5es)
 
 ## 1 - Introdução
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem o objetivo exibir as aquisições obtidas no projeto da Plataforma de Jogos UnB.
