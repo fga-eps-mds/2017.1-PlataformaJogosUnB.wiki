@@ -43,26 +43,24 @@ Tendo como resultado:
 | RN09 | 50h | 20% | R$ 2142.00 |
 | RN10 | 130h | 20% | R$ 3878.55 |
 | RN11 | 21h | 20% | R$ 1.999,00 |
-| **Total** | R$ 20504.08 |
 
-Justificativa de hora estimada por risco:
+#### 2.1 Justificativa de hora estimada por risco:
 
 Neste tópico serão descritas as justificativas das horas estimadas pra tratamento dos riscos. O número de horas estimadas é definido como o número de dias estimados para o tratamento dos riscos, multiplicado por 10/7(Número de horas de trabalho por semana/Número de dias por semana), e em seguida multiplicado por 13(Número de membros da equipe).
 
 |ID|Justificativa|
 |||
-| RN01 | Caso o cliente não aprovasse a qualidade do sistema, estima-se que seriam necessários cerca de 30 dias para refatoração do sistema. 15 * (10/7) * 13 = 278 |
-| RN02 |  |
-| RN03 |  |
-| RN04 | |
-| RN05 | |
-| RN06 | |
-| RN07 | |
-| RN08 | |
-| RN09 | |
-| RN10 | |
-| RN11 | |
-| RN12 | |
+| RN01 | Caso o cliente não aprove a qualidade do sistema, estima-se que serão necessários cerca de 30 dias para refatoração do sistema. 15 * (10/7) * 13 = 278 |
+| RN02 | Estimou-se que, caso o projeto seja finalizado antes do tempo ele será adiantado em no máximo uma semana. 7 * (10/7) * 13 = 130 |
+| RN03 | Estimou-se que, caso ocorra, o prazo do projeto poderá ser diminuído em no máximo uma semana. 7 * (10/7) * 13 = 130 |
+| RN04 | Estimou-se que, caso hajam problemas de comunicação, haveria um impacto de 7 dias para resolução do problema. 7 * (10/7) * 13 = 130 |
+| RN05 | Estimou-se que, caso um membro desista da disciplina, seria necessário distribuir o esforço de cerca de 20 dias do seu trabalho por todos os membros da equipe.  30 * (10/7) * 1 = 42 |
+| RN06 | Estimou-se que, caso um membro da equipe se ausente da disciplina, seria necessário distribuit o esforço de uma média de 10 dias de trabalho por todos os membros da equipe. 10 * (10/7) * 1 = 14 |
+| RN07 | Estimou-se que, casos atividades fiquem pendentes seriam adicionados 15 dias de trabalho para os membros da equipe. 15 * (10/7) * 13 = 278 |
+| RN08 | Estimou-se que caso o cliente mude o escopo, seria necessário em média 15 dias de trabalhos adicionais por parte dos membros da equipe. 15 * (10/7) * 13 = 278 |
+| RN9 | Estimou-se que caso a equipe não tenha domínio do código, seriam necessários cerca de 7 dias de esforço adicional para criar maturidade em relação ao código. 7 * (10/7) * 5 = 50 |
+| RN10 | Estimou-se que caso a equipe não consiga desenvolver a arquitetura, seriam necessários cerca de 7 dias de esforço adicional para criar maturidade em relação à arquitetura do sistema. 7 * (10/7) * 13 = 130 |
+| RN11 | Estimou-se que seriam necessários cerca de 15 dias para aquisição de um novo computador por parte de um membro . 15 * 10/7 * 1 = 21 |
 
 ### 3. Tempo por iteração
 
