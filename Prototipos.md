@@ -8,7 +8,7 @@
 ### Protótipo
 
 <p align:"justify">
-O protótipo de alta fidelidade foi produzido em django. Foram elaboradas as páginas de visualização principal da aplicação, de visualização da lista de jogos, de visualização das informações específicas de um jogo e a página que contém informações sobre a aplicação. Foi utilizado html/css, a linguagem python, e outras bibliotecas para o desenvolvimento desse protótipo. A integração entre a banco de dados e o frontend(camada do usuário) está funcional, podendo o administrador realizar diversas interações com a aplicação. O usuário pode navegar entre as páginas, visualizar jogos e ao clicar neles, obter informações mais detalhadas sobre cada jogo.</p>
+O protótipo de alta fidelidade foi produzido em django. Foram elaboradas as páginas de visualização principal da aplicação, de visualização da lista de jogos, de visualização das informações específicas de um jogo e a página que contém informações sobre a aplicação. Foi utilizado html/css, a linguagem python, e outras bibliotecas para o desenvolvimento desse protótipo. A integração entre a banco de dados e o frontend(camada do usuário) está funcional, podendo o administrador realizar diversas interações com a aplicação. O usuário pode navegar entre as páginas, visualizar jogos e ao clicar neles, obter informações mais detalhadas sobre cada jogo. O seu objetivo é mostrar ao cliente a forma que a aplicação está tomando, bem como a forma que funciona, dando uma visão mais concreta do produto que estamos desenvolvendo.</p>
 
 
 ### Telas
