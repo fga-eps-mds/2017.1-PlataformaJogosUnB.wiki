@@ -155,7 +155,7 @@ A tabela abaixo apresenta o custo por hora de um aluno:
 |**Horas total: no projeto, Release 1, Release 2**|195, 80, 115| (Semanas * 13)|
 |**Coachs**|30| (Hora por semana * 2 ) |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo médio de notebooks foi avaliado de acordo com a seguinte especificação: intel core i3u quinta geração x64, memória ram 4 GB DDR4, disco rígido 500 GB, placa de rede com suporte a Wireless, o valor desta máquina foi de R$: 2.000,00
+O custo médio de notebooks foi avaliado de acordo com a seguinte especificação: VAIO Intel Core i3 4GB RAM HD 1TB Fit 15F 15.6, placa de rede com suporte a Wireless, o valor desta máquina foi de R$: 2.000,00
 
 A partir destas informações foram calculados os seguintes valores do projeto.
 
