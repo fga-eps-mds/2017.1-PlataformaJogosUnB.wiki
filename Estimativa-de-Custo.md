@@ -36,7 +36,21 @@ Essa seção é para definir todos os custos gerais do projeto.
 
 ### 3. Custo dos riscos
 
-
+| ID | Hora Estimada |Porcentagem considerada| Custo associado |
+|----|---------------|---------|--------|
+| RN01 | 253,5h | 50% |R$ 1939.27|
+| RN02 | 0h | Não se aplica | R$ 0 |
+| RN03 | 82h | 50% | R$ 627.3 |
+| RN04 | 169h | 90% | R$ 2327.13 |
+| RN05 | 0h | Não se aplica | R$ 0 |
+| RN06 | 169h | 70% | R$ 1809.99|
+| RN07 | 100h | 90%  |  R$ 1377.00 |
+| RN08 | 338h | 50%  | R$ 2593.85 |
+| RN09 | 169h | 70% | R$ 1809.99 |
+| RN10 | 200h | 70% | R$ 2142.00 |
+| RN11 | 507h | 50% | R$ 3878.55 |
+| RN12 | não se aplica | não se aplica | R$ 1.999,00 |
+| **Total** <td colspan=3><center> R$ 20504.08 </center>|
 
 ### 4. Tempo por iteração
 
@@ -44,7 +58,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |----------|-----------------|------------------|-------------------|
 |Primeira|177,3611111|281,744|80,74074074|
 |Segunda|439,7083333|610,988|104,5662768|
-|Terceira|355,4166667|||
+|Terceira|355,4166667||||
 
 ### 5. Custo por iteração
 
@@ -52,7 +66,7 @@ Essa seção é para definir todos os custos gerais do projeto.
 |----------|------------------|-----------------|----------------|---------------|
 |Primeira|2713,625|4310,6832|2191,000926||
 |Segunda|10060,8125|13658,7996|9873,681344||
-|Terceira|15498,6875||||
+|Terceira|15498,6875|||||
 
 ### 6. Índice de desempenho do projeto
 
@@ -60,4 +74,4 @@ Essa seção é para definir todos os custos gerais do projeto.
 |----------|--------------------|-------------------|-----------------|---------------|
 |Primeira|||||
 |Segunda|||||
-|Terceira|||||
+|Terceira||||||
