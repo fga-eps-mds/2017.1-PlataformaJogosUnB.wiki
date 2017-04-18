@@ -24,3 +24,7 @@
 
 ### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
 ![TC 06 - UC 03](imagem/tc01uc03.png)
+
+---------------------------------------------------------
+
+biccoite
