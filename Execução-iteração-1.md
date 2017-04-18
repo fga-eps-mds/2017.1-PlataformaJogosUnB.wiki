@@ -12,8 +12,8 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 
 ## Duração
 
-| Início      | Término |
-|:---------:|:------:|
+| Início | Término |
+|:------:|:-------:|
 | 11/03/2017| 18/03/2017 |
 
 ## Macro atividades
@@ -25,17 +25,18 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 
 #### Comunicação
 
-- Pendências: Estabelecer comunicação com os artistas do campus Darcy Ribeiro, que ficaram responsávei por criar os protótipos de alta fidelidade do sistema;
+- Pendências: Estabelecer comunicação com os artistas do campus Darcy Ribeiro, que ficaram responsáveis por criar os protótipos de alta fidelidade do sistema;
 - Mudanças: Nenhuma;
 
 #### Planejamento geral do projeto
 
 - Pendências:
- - Finalizar definição das tecnologias a serem utiliadas;
- - Validar com os clintes a escolha da tecnologia;
+  - Finalizar definição das tecnologias a serem utilizadas;
+  - Validar com os clientes a escolha da tecnologia;
 - Mudanças:
- - Mudança da estrutura da EAP;
- - Mudança da estrutura do Cronograma;
+  - Mudança da estrutura da EAP;
+  - Mudança da estrutura do Cronograma;
+  - [Mudanças da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-1)
 
 #### Treinamento
 
@@ -50,14 +51,18 @@ Neste documento serão descritos os processos e atividades relacionados à execu
   - Conseguir prototipação criada pelos artistas do campus Darcy Ribeiro;
 - Mudanças:
   - Substituição da árvore de rastreabilidade de requisitos por uma matriz de rastreabilidade de requisitos;
+  - [Mudanças da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-1)
 
 #### Organização dos repositórios GIT
 
 - Pendências: Nenhuma;
 - Mudanças:
   - Criação e utilização de um repositório de suporte do projeto;
+  - [Mudanças da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-1)
 
 #### Ambientes de desenvolvimento
 
 - Pendências: Nenhuma;
-- Mudanças: Alteração das receitas de configuração de ambientes;
+- Mudanças: 
+   - Alteração das receitas de configuração de ambientes;
+   - [Mudanças da iteração 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-1)
