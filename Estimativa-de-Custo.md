@@ -16,13 +16,13 @@
 
 ### 1. Recursos humanos
 
-O Relatório de Gestão do ano de 2015 da UnB, indica que o custo anual para cada aluno(C) é de R$ 11.029,00. Segundo o matrícula web, cada crédito corresponde a 15 horas mensais(H), o curso de Engenharia de Software requer 240 créditos(C). Sendo assim, foi calculado a média de créditos por semestre(M) para se formar no tempo estimado de 5 anos como:
+O Relatório de Gestão do ano de 2015 da UnB, indica que o custo anual para cada aluno(Ca) é de R$ 11.029,00. Segundo o matrícula web, cada crédito corresponde a 15 horas mensais(H), o curso de Engenharia de Software requer 240 créditos(C). Sendo assim, foi calculado a média de créditos por semestre(M) para se formar no tempo estimado de 5 anos como:
 
 `M = C ÷ 5 anos` 
 
 Considerando que se multiplicarmos M por H teremos a quantidade de horas/ano de um aluno da UnB, será considerado o seguinte cálculo para a determinar o preço/hora de cada aluno:
 
-`(C)÷(M × H)`
+`(Ca)÷(M × H)`
 
 Tendo como resultado:
 
