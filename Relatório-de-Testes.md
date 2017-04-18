@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
 | 17/04/2017 | 1.0 | Primeira versão do documento | Leticia |
-| 17/04/2017 | 1.2 | Inserção das imagens dos testes | Tiago |
+| 17/04/2017 | 1.2 | Inserção das imagens dos testes UC03 | Thiago |
+| 18/04/2017 | 1.3 | UC013 | Thiago |
 
 ### 1. Execução de Teste: UC03 Logar no Sistema
 
@@ -25,6 +26,18 @@
 ### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
 ![TC 06 - UC 03](imagem/tc01uc03.png)
 
----------------------------------------------------------
+-------------------------------------------------------------
 
-biccoite
+### 2. Execução de Teste: UC013 Gerenciar Mídia
+
+##### 2.1 TC01 - Campo 'image' vazio
+![TC 01 - UC 13](imagem/tc01uc13.png)
+
+##### 2.2 TC02 - Adicionar outro(a) imagem
+![TC 02 - UC 13](imagem/tc02uc13.png)
+
+##### 2.3 TC03 - Adicionar outro(a) video
+![TC 03 - UC 13](imagem/tc03uc13.png)
+
+##### 2.4 TC04 - Adicionar outro(a) soundtrack
+![TC 04 - UC 13](imagem/tc04uc13.png)
