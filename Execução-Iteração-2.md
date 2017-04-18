@@ -10,6 +10,8 @@
 
 Neste documento serão descritos os processos e atividades relacionados à execução da iteração 2. Neste objetiva-se então descrever as principais atividades realizadas neste período, além das descrições das abordagem em relação às mudanças e riscos.
 
+Todas as mudanças aqui mapeadas podem ser encontradas na [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
+
 ## Duração
 
 | Início      | Término |
@@ -28,7 +30,6 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 - Pendências: Nenhuma;
 - Mudanças: 
    - Mudança na utilização de React como um app Django;
-   - [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
 
 #### Requisitos
 
@@ -37,7 +38,6 @@ Neste documento serão descritos os processos e atividades relacionados à execu
   - Especificar os Casos de Uso da iteração 3;
 - Mudanças:
   - Alteração das atividades de especificação da iteração 3;
-  - [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
 
 #### Desenvolvimento
 
@@ -47,7 +47,6 @@ Neste documento serão descritos os processos e atividades relacionados à execu
   - Mudança na arquitetura a ser entregue na release 1;
   - Mudança na divisão das frentes de trabalho(Definição da frente de prototipação);
   - Caso de Uso Manter Perfil de Administrador já implementado;
-  - [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
 
 #### Testes
 
@@ -90,7 +89,6 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 - Pendências: Divulgar para os membros do Departamento de Arte o protótipo construído pelos membros de GPP e MDS, de forma a inserí-los mais no contexto do projeto;
 - Mudanças: 
    - Alteração de elementos do Protótipo de alta fidelidade;
-   - [Mudanças da iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Mudan%C3%A7as-Itera%C3%A7%C3%A3o-2)
 
 #### Entrega Contínua
 
