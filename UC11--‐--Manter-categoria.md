@@ -4,11 +4,6 @@ Esse caso de uso é destinado ao administrador que quer adicionar, visualizar, r
 </p>
 
 ### 2 - Atores
-<p align="justify">
-Esse caso de uso é destinado ao administrador administrador que quer adicionar, visualizar, remover e atualizar as categorias de um jogo do sistema.
-</p>
-
-### 2 - Atores
 
 Administrador.
 
