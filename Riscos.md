@@ -22,14 +22,13 @@ Este documento contém os Riscos levantados no projeto.
 | RN02 | a equipe finalizar o software antes do tempo previsto | da rápida absorção de conhecimento | perda de dinheiro do cliente. | 4.1.Estimativa |
 | RN03 | o prazo do projeto for reduzido | de definição da disciplina | o replanejamento do projeto.  | 4.3.planejamento |
 | RN04 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerênciamento. | 4.4.Comunicação |
-| RN05 | o escopo for muito pequeno | da equipe ser numerosa | terminar o projeto antes do prazo. | 1.4.Desempenhos e Confiabilidade |
-| RN06 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | 3.2.Recursos |
-| RN07 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. |  3.2.Recursos |
-| RN08 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | 4.4.Comunicação |
-| RN09 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. | 4.1 Estimativas |
-| RN10 | a equipe de gerência não tiver domínio do código | da falta de experiência com a tecnologia | baixa produtividade. |  4.3.Controle |
-| RN11 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | 4.3.planejamento |
-| RN12 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto. | 2.4.Segurança |
+| RN05 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | 3.2.Recursos |
+| RN06 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. |  3.2.Recursos |
+| RN07 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | 4.4.Comunicação |
+| RN08 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. | 4.1 Estimativas |
+| RN09 | a equipe de gerência não tiver domínio do código | da falta de experiência com a tecnologia | baixa produtividade. |  4.3.Controle |
+| RN10 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | 4.3.planejamento |
+| RN11 | houver perda de equipamentos | da falta de segurança do campus | aumento do custo do projeto. | 2.4.Segurança |
 
 ### 1.2 Interpretação
 
@@ -47,8 +46,8 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN01</td>
     <td>Muito Alto</td>
-    <td>Média</td>
-    <td>Alta</td>
+    <td>Baixa</td>
+    <td>Media</td>
     <td>Prevenir</td>
     <td>Matheus</td>
     <td>253,5 horas</td>
@@ -91,8 +90,8 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN03</td>
     <td>Alto</td>
-    <td>Média</td>
-    <td>Média</td>
+    <td>Muito baixa</td>
+    <td>Muito baixa</td>
     <td>Aceitar</td>
     <td>Artur</td>
     <td>82 horas</td>
@@ -113,8 +112,8 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN04</td>
     <td>Médio</td>
-    <td>Muito Alta</td>
-    <td>Alta</td>
+    <td>Média</td>
+    <td>Baixa</td>
     <td>Prevenir</td>
     <td>Marcelo</td>
     <td>169 horas</td>
@@ -134,31 +133,9 @@ Este documento contém os Riscos levantados no projeto.
 
   <tr>
     <td>RN05</td>
-    <td>Baixo</td>
-    <td>Alta</td>
-    <td>Baixa</td>
-    <td>Prevenir</td>
-    <td>Arthur</td>
-    <td>0 horas</td>
-  </tr>
-  <tr>
-    <td><b>Monitoramento</b></td>
-    <td colspan=6>
-      Verificar se os UCs dividos entre as iterações foram entregues. Caso a entrega seja finalizada antes do previsto, é um indicativo que a equipe pode suportar mais casos de uso por iteração e assim finalizar o projeto antes do prazo.
-    </td>    
-  </tr>
-  <tr>
-    <td><b>Resposta</b></td>
-    <td colspan=6>
-		O planejamento do projeto deve levantar features do sistema que podem ser acrescentadas de acordo com a necessidade, assim aumentando o escopo de acordo com o necessário. Também deve alocar o esforço da equipe de acordo com o planejamento.
-    </td>
-  </tr>
-
-  <tr>
-    <td>RN06</td>
     <td>Alto</td>
-    <td>Alta</td>
-    <td>Alta</td>
+    <td>Média</td>
+    <td>Média</td>
     <td>Mitigar</td>
     <td>Marcelo</td>
     <td>169 horas</td>
@@ -177,7 +154,7 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN07</td>
+    <td>RN06</td>
     <td>Médio</td>
     <td>Muito Alta</td>
     <td>Alta</td>
@@ -199,10 +176,10 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN08</td>
+    <td>RN07</td>
     <td>Muito Alto</td>
-    <td>Média</td>
-    <td>Média</td>
+    <td>Baixa</td>
+    <td>Muito baixa</td>
     <td>Aceitar</td>
     <td>Artur</td>
     <td>338 horas</td>
@@ -221,7 +198,7 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN09</td>
+    <td>RN08</td>
     <td>Alto</td>
     <td>Alta</td>
     <td>Alta</td>
@@ -243,10 +220,10 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN10</td>
+    <td>RN09</td>
     <td>Alto</td>
+    <td>Alta< /td>
     <td>Alta</td>
-    <td>Média</td>
     <td>Mitigar</td>
     <td>Matheus</td>
     <td>200 horas</td>
@@ -265,10 +242,10 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN11</td>
+    <td>RN10</td>
     <td>Muito Alto</td>
+    <td>Baixa</td>
     <td>Média</td>
-    <td>Alta</td>
     <td>Prevenir</td>
     <td>Eduardo</td>
     <td>507 horas</td>
@@ -287,10 +264,10 @@ Este documento contém os Riscos levantados no projeto.
   </tr>
 
   <tr>
-    <td>RN12</td>
+    <td>RN11</td>
     <td>Alto</td>
-    <td>Média</td>
-    <td>Média</td>
+    <td>Baixa</td>
+    <td>Baixa</td>
     <td>Prevenir</td>
     <td>Artur</td>
     <td>R$ 1.999,00</td>
