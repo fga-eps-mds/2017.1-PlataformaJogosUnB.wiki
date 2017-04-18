@@ -61,11 +61,13 @@ O custo derivado do risco será somado o custo total do mesmo, dividido pela qua
 Portanto, definimos orçamento por iteração como:
 
     Orçamento = M + A + R
-    
+
 A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
+Para a estimativa das horas gastas caso cada riscos aconteça, deve-se estimar o quanto de horas serão gastas para que esse risco seja recuperado e garanta a continuidade do projeto.
+
 ### 2.3 - Controlar custos
-Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
+Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas.
 
 As variáveis analisadas serão:
 * **O valor planejado(VP)**: representa o valor em horas estimado pela gerência do projeto em relação a atividades necessárias para a execução do projeto, na qual os resultados desta estão na planilha de estimativa(LINK).
@@ -76,7 +78,7 @@ As variáveis analisadas serão:
 
 ### 3.1 - Variação de Custo
 A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
-    
+
      VC = VA - CR
 
 É esperado que a variação de custos tenha um valor nulo. Para valores de *VC* menor que zero, demonstra que esta se gastando mais do que o esperado, o que acaba por elevar o custo do projeto. Para valores de *VC* maior que zero, demonstra que esta se gastando menos do que o esperado, o que mostra que o custo esta dentro do orçamentado.
