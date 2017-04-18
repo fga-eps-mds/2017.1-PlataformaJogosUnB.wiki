@@ -16,9 +16,13 @@
 
 ### 1. Recursos humanos
 
-Levando em consideração o Relatório de Gestão do ano de 2015 da UnB, onde é indicado que o custo anual para cada aluno é de R$ 11.029,00, que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos, consideraremos o seguinte cálculo para a determinar o preço/hora de cada aluno:
+O Relatório de Gestão do ano de 2015 da UnB, indica que o custo anual para cada aluno(C) é de R$ 11.029,00. Segundo o matrícula web, cada crédito corresponde a 15 horas mensais(H), o curso de Engenharia de Software requer 240 créditos(C). Sendo assim, foi calculado a média de créditos por semestre(M) para se formar no tempo estimado de 5 anos como:
 
-`((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)`
+`M = C ÷ 5 anos` 
+
+Considerando que se multiplicarmos M por H teremos a quantidade de horas/ano de um aluno da UnB, será considerado o seguinte cálculo para a determinar o preço/hora de cada aluno:
+
+`(C)÷(M × H)`
 
 Tendo como resultado:
 
