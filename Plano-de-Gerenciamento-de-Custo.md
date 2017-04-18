@@ -42,30 +42,30 @@ Portanto, o calculo da estimativa de custo será dado, pela multiplicação do p
 	Calculo da estimativa de custo = ((cM * 4) + c0 + cP)/6 * ((custo anual por aluno)÷(Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) 
 
 ### 2.2 - Definir orçamento
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
+Para definir o orçamento do projeto será utilizados como base: a [Estrutura Analítica do Projeto(EAP)](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-analitica-do-projeto), a estimativa do custo do projeto, o cronograma do projeto, os riscos envolvidos no projeto e as aquisições necessárias ao projeto. Com estes artefatos utilizaremos 3 variáveis que somadas resultaram no orçamento do projeto. Sendo estas:
 
 #### 2.2.1 - Mão de obra:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para o custo da mão de obra no projeto deverá ser estabelecido um valor para cada hora trabalhada de cada membro da equipe. Esse valor multiplicado a estimativa de horas que o projeto levará para ser finalizado, resultará no valor planejado do custo da mão de obra do projeto, o qual chamaremos de ***M***.
+Para o custo da mão de obra no projeto deverá ser estabelecido um valor para cada hora trabalhada de cada membro da equipe. Esse valor multiplicado a estimativa de horas que o projeto levará para ser finalizado, resultará no valor planejado do custo da mão de obra do projeto, o qual chamaremos de ***M***.
 
 #### 2.2.2 - Aquisições
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizando os valores da [execução do plano de aquisição](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de ***A***;
+Utilizando os valores da [execução do plano de aquisição](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos), o qual o valor total das aquisições necessárias para a realização do projeto chamaremos de ***A***;
 
 #### 2.2.3 - Risco 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
+Para definir como estimar os custos gerados através dos riscos do projeto será utilizado a técnica `análise de reservas`. Essa técnica irá ter como arquivo de entrada o documento [riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) avaliando como os esses riscos podem afetar o orçamento final do projeto caso eles aconteçam para que esse orçamento tenha uma reserva de prevenção de riscos. O calculo da estimativa será realizado segundo a menor porcentagem definida no [plano de gerenciamento de riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos), seguindo a formula a seguir:
 
     Risco individual(Rin) = quantificação da probabilidade * tempo ou recurso para recuperar o risco ocorrido
     R = Somatório(Rin)
-    Risco por iteração(Ri) = R/3
+    Risco por iteração(Ri) = R/15(números de semanas para finalizar o projeto)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
+O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
 Portanto, definimos orçamento por iteração como:
 
     Orçamento = M + A + R
     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
+A atividade de definir orçamento terá como saída um documento "Estimar custo", no qual deverá haver um tópico a respeito do valor estipulado do orçamento.
 
 ### 2.3 - Controlar custos
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
+Para controlar os custos será utilizado como base: o plano de gerenciamento de custos e informações sobre o desenvolvimento do projeto em relação as metas estabelecidas. 
 
 As variáveis analisadas serão:
 * **O valor planejado(VP)**: representa o valor em horas estimado pela gerência do projeto em relação a atividades necessárias para a execução do projeto, na qual os resultados desta estão na planilha de estimativa(LINK).
@@ -75,14 +75,14 @@ As variáveis analisadas serão:
 ## 3 - Regras de medições 
 
 ### 3.1 - Variação de Custo
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
+A variação do custo representa a diferença entre o valor agregado e o custo real. Sendo assim representado pela seguinte equação:
     
      VC = VA - CR
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;É esperado que a variação de custos tenha um valor nulo. Para valores de *VC* menor que zero, demonstra que esta se gastando mais do que o esperado, o que acaba por elevar o custo do projeto. Para valores de *VC* maior que zero, demonstra que esta se gastando menos do que o esperado, o que mostra que o custo esta dentro do orçamentado.
+É esperado que a variação de custos tenha um valor nulo. Para valores de *VC* menor que zero, demonstra que esta se gastando mais do que o esperado, o que acaba por elevar o custo do projeto. Para valores de *VC* maior que zero, demonstra que esta se gastando menos do que o esperado, o que mostra que o custo esta dentro do orçamentado.
 
 ### 3.2 - Índices de Desempenho
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deve-se avaliar o índice de desempenho de custos (IDC) que é uma medida da eficiência de custos.
+Deve-se avaliar o índice de desempenho de custos (IDC) que é uma medida da eficiência de custos.
 
 * IDC<1.0: excesso de custo no trabalho realizado.
 * IDC>1.0: desempenho de custo abaixo do esperado.
