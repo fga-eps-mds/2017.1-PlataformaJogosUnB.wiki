@@ -17,7 +17,7 @@
 
 ## 1 - Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento define o conjunto de ferramentas e estratégias de comunicação internas e externas a serem utilizadas para a comunicação entre os envolvidos na Plataforma de Jogos UnB.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento define como será realizado as escolhas do conjunto de ferramentas e estratégias de comunicação internas e externas a serem utilizadas para a comunicação entre os envolvidos na Plataforma de Jogos UnB definidas no [Plano de Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunica%C3%A7%C3%A3o).
 
 ## 2 - Objetivo
 
