@@ -7,12 +7,12 @@
 
 ## Sumário
 
-1. [Introdução](#1---introdução)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
 1. [Atividades](#2---atividades)
 1. [Estimativas](#3---estimativas)
     1. [Recursos](#31---recursos)
-    1. [Duração](#32---duração)
-1. [Controlar  o  cronograma](#4---controlar-o-cronograma)
+    1. [Duração](#32---dura%C3%A7%C3%A3o)
+1. [Controlar  o  cronograma](#4---controlar--o--cronograma)
 
 ## 1 - Introdução
 
