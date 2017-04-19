@@ -23,6 +23,7 @@
         1. [IDP](#632---idp)
 
 ### 2 - Custo dos riscos
+Esse tópico determinará os custos derivados dos [Riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos) 
 
 | ID | Hora Estimada |Porcentagem considerada| Custo associado |
 |----|---------------|---------|--------|
