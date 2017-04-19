@@ -1,4 +1,8 @@
-## Histórico de modificações
+## Histórico  de Revisões
+
+| Data | Versão | Descrição | Autores |
+|:----:|:------:|:---------:|:-------:|
+| 19/04/2017 | 1.0 | Criação das principais lições aprendidas | Matheus Miranda |
 
 ## Introdução
 
