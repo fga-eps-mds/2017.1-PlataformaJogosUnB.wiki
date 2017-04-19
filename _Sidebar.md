@@ -30,7 +30,7 @@
     * :white_check_mark: [Atividades e estimativas](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Tempo-e-Atividades)
     * :white_check_mark: [Cronograma](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Cronograma)
 * :white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Custo)
-    * :arrows_clockwise: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
+    * :white_check_mark: [Estimativa de Custo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
 * :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Escopo)
     * :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estrutura-Analitica-do-Projeto)
 * :white_check_mark: [Plano de Gerenciamento de Iterações](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Itera%C3%A7%C3%B5es)
