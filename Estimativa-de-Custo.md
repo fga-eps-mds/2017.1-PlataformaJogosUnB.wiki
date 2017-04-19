@@ -99,7 +99,7 @@ Neste tópico serão descritas as justificativas das horas estimadas pra tratame
 
 ## 6 - Análise dos custos
 
-Na iteração 1, os custos iniciaram em em R$ 26.000,00 devido aos custos de aquisições e como os integrantes da equipe já possuiam os equipamentos discriminados no plano de aquisição, então é considerado que o custo na semana 0 foi de 26000.
+Na iteração 1, os custos iniciaram em R$ 26.000,00 devido aos custos de aquisições e como os integrantes da equipe já possuiam os equipamentos discriminados no plano de aquisição, então é considerado que o custo na semana 0 foi de 26000.
 
 ### 6.1 - Custos e valores agregados
 
@@ -144,7 +144,7 @@ Os indices de todas as iterações são apresentados abaixo.
 
 O índice de acompanhamento de custo e apresentou-se abaixo de 1 nas iterações 1 e 2 como esperado pela variação de custo. Para o cálculo deste índice não foi considerado o adicional dos riscos do projeto, portanto pode-se ver qual foi o desempenho real do projeto.
 
-Não foi tomada decisão de redução ou reavaliação das atividades do projeto pois esperava-se que na iteração 3 ambas as equipes já tivessem maior conhecimento técnico exibido na execução dos [recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Recursos-Humanos#5---quadro-de-conhecimentos). 
+Não foi tomada decisão de redução ou reavaliação das atividades do projeto pois esperava-se que na iteração 3 ambas as equipes já tivessem maior conhecimento técnico exibido na execução dos [recursos humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Recursos-Humanos#5---quadro-de-conhecimentos).
 
 A expectativa mostrou-se verdadeira, pois o desempenho do custo ficou acima de 1 para todas as atividades realizadas, apesar de que não foi realizado 100% do esforço proposto para a iteração 3.
 
