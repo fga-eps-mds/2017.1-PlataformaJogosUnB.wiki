@@ -41,6 +41,7 @@
     * :arrows_clockwise: [Relatório de mudanças iteração 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Mudanças-Iteração-2)
 * :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Qualidade)
     * :white_check_mark: [PSM](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Pratical-Software-Measurement)
+        * :white_check_mark: [Medição e análise](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/medicao_e_analise)
 * :white_check_mark: [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
     * :white_check_mark: [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Recursos-Humanos)
 * :white_check_mark: [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Requisitos)
