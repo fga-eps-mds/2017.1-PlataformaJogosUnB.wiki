@@ -139,18 +139,18 @@ Na primeira iteração apenas 35% dos campos eram carinhas positivas, enquanto q
 
 | Carinhas | Quantidade |
 |----------|------------|
-| ** :D ** | 23 |
-| ** :) ** | 37 |
-| ** : \| ** | 44 |
-| ** :( ** | 36 |
-| ** :x ** | 28 |
+| :D | 23 |
+| :) | 37 |
+| : \| | 44 |
+| :( | 36 |
+| :x | 28 |
 
 #### 5.2.1 Contagem de conhecimento Terceira iteração
 
 | Carinhas | Quantidade |
 |----------|------------|
-| ** :D ** | 36 |
-| ** :) ** | 61 |
-| ** :\| ** | 35 |
-| ** :( ** | 29 |
-| ** :x ** | 7 |
+|  :D  | 36 |
+|  :)  | 61 |
+|  :\| | 35 |
+|  :(  | 29 |
+|  :x  | 7 |
