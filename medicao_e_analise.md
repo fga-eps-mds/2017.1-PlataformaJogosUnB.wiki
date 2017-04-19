@@ -30,6 +30,7 @@ De acordo com o apresentado na imagem,
 
 #### 1.1.1. Classes críticas
 ![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
+
 ![Imagem1](imagem/gpa/classes_nivel_D_iteracao3.png)
 
 
