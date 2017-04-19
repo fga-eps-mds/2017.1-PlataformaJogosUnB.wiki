@@ -9,7 +9,6 @@
 
 ## Sumário
 
-1. [Recursos humanos](#1---recursos-humanos)
 1. [Custo dos riscos](#2---custo-dos-riscos)
 1. [Tempo por iteração](#3---tempo-por-itera%C3%A7%C3%A3o)
 1. [Custo por iteração](#4---custo-por-itera%C3%A7%C3%A3o)
@@ -22,21 +21,6 @@
     1. [Indices](#63---indices)
         1. [IDC](#631---idc)
         1. [IDP](#632---idp)
-
-
-## 1 - Recursos humanos
-
-O Relatório de Gestão do ano de 2015 da UnB, indica que o custo anual para cada aluno(Ca) é de R$ 11.029,00. Segundo o matrícula web, cada crédito corresponde a 15 horas mensais(H), o curso de Engenharia de Software requer 240 créditos(C). Sendo assim, foi calculado a média de créditos por semestre(M) para se formar no tempo estimado de 5 anos como:
-
-`M = C ÷ 5 anos`
-
-Considerando que se multiplicarmos M por H teremos a quantidade de horas/ano de um aluno da UnB, será considerado o seguinte cálculo para a determinar o preço/hora de cada aluno:
-
-`(Ca)÷(M × H)`
-
-Tendo como resultado:
-
-`((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h`
 
 ### 2 - Custo dos riscos
 
