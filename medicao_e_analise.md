@@ -70,6 +70,11 @@ Mesmo com o objetivo de 90% de cobertura não sendo alcançado, os testes foram 
 
 ### 1.4 Maturidade de desenvolvimento
 
+Como todos os casos de uso sofreram *merge* numa branch chamada de integrantions, todos as builds relativas a integração contínua não foram realizadas diretamente na devel. Por conta disso, houveram apenas 3 builds na branch devel em que todas passaram e nenhum merge na branch master. Como todas a branchs passaram, foram encontrados 0 erros na folha de estilo. Segue abaixo a imagem do resumo das builds
+
+![Integração contínua](imagem/deploys.png)
+
 ## Conclusões
 
 É possível notar que
+
