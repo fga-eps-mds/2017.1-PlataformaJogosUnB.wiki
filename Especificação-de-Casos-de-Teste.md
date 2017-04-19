@@ -39,7 +39,7 @@
 [TC-UC09 - Baixar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC09--‐--Baixar-jogo)
 <br>
 <br>
-[TC-UC12 - Gerenciar pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC12--‐--Manter-pacote)
+[TC-UC12 - Manter pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC12--‐--Manter-pacote)
 <br>
 <br>
 [TC-UC13 - Gerenciar midia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC13--‐--Gerenciar-midia)
