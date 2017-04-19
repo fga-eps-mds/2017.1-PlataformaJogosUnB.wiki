@@ -22,8 +22,15 @@ Segue abaixo a interpretação de cada indicador.
 ## 1. Indicadores
 
 ### 1.1. GPA
-
+O GPA geral do projeto foi medido de acordo com a imagem a seguir:
+ 
 ![Imagem1](imagem/code_climate_iteracao3.png)
+
+De acordo com o apresentado na imagem,
+
+#### 1.1.1. Classes críticas
+
+
 
 ### 1.2. Colaboração dos menbros
 
