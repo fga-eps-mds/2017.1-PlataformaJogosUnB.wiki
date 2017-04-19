@@ -27,6 +27,13 @@ Segue abaixo a interpretação de cada indicador.
 
 ### 1.3. Garantia do funcionamento
 
+A garantia do funcionamento do sistema foi definida por meio de 2 ferramentas, o **coveralls** e aplicação de [testes de validação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste) de forma manual.
+
+Para uma funcionalidade estar finalizada e validada, os testes autmatizados e/ou a aplicação dos testes manuais devem ser feitos para garantir que o software está com o comportamento esperado.
+
+A execução dos testes manuais podem ser checadas no [Relatório de testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes). Segue abaixo a descrição das informações geradas pela ferramenta.
+
+#### 1.3.1 Cobertura total do sistema.
 ![Imagem1](imagem/coveralls/coveralls1.png)
 ![Imagem2](imagem/coveralls/coveralls2.png)
 ![Imagem3](imagem/coveralls/coveralls3.png)
