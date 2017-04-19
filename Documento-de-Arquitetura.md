@@ -132,7 +132,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 | UC09: Baixar jogo| Baixa jogo, por parte do usuário, que esteja na base de dados do sistema. |
 | UC10: Buscar jogo| Pesquisa por um jogo, por parte do usuário, que esteja na base de dados do sistema. |
 | UC11: Manter Categoria| Cria, edita, exclui uma categoria relacionada a um jogo. |
-| UC12: Gerenciar Pacotes | Exclui e adiciona um pacote. |
+| UC12: Manter Pacotes | Exclui, adiciona e edita um pacote. |
 | UC13: Manter Mídia |Cria, edita e exclui mídias (imagens, vídeos) do jogo. |
 | UC14: Manter Prêmio| Cria, edita e exclui prêmios recebidos por um jogo. |
 | UC15: Manter Plataforma| Cria, edita e exclui plataformas (macOS, Windows e Linux) de um jogo. |
