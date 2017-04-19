@@ -38,7 +38,7 @@ A lista de tecnologias utilizadas por este projeto em seu desenvolvimento e manu
 <a href="https://codeclimate.com"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/code_climate.png" width=150 height=100></img></a>
 <a href="https://travis-ci.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/travis_ci.png" width=150 height=100></img></a>
 
-# Contribir
+# Contribuir
 
 Veja como contribuir:
 
