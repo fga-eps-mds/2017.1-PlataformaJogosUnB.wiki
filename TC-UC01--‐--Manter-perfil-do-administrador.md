@@ -5,7 +5,7 @@
 
  - **Descrição:** Esse caso de teste verifica se o botão ‘Adicionar’ esta direcionando para a página de criação de usuários (Administradores).
  - **Pré-condições:** Ter o superusuário criado e ter logado na pagina de administração.
- - **Pós-condições:** O sistema irá redirecionar o usuário para a página de login.
+ - **Pós-condições:** O sistema irá redirecionar o usuário para a página de adicionar o usuário.
  - **Dados necessários:** Login e senha do usuário(administrador).
 
 ----------
@@ -37,7 +37,7 @@
 
 ----------
 
-### TC04 - Campo 'Senha' inválido
+### TC05 - Campo 'Senha' inválido
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Senha' foi preenchido corretamente pelo usuário.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar, preenchido o campo senha com senha parecida com as informações pessoais ou ter menos de oito caracteres ou ser só numeros a senha, repetir essa mesma senha no 'Confirmação de Senha' e clicar no botão de 'Salvar'.
@@ -46,7 +46,7 @@
 
 ----------
 
-### TC05 - Campo 'Confirmação de senha' vazio
+### TC06 - Campo 'Confirmação de senha' vazio
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Confirmação de senha' foi preenchido pelo usuário.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de 'Salvar'.
@@ -55,7 +55,7 @@
 
 ----------
 
-### TC06 - Campo 'Confirmação de senha' inválido
+### TC07 - Campo 'Confirmação de senha' inválido
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Confirmação de senha' foi preenchido corretamente pelo usuário.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar, preenchido o campo senha e inserir uma senha diferente do campo 'Senha' clicar no botão de 'Salvar'.
@@ -64,7 +64,7 @@
 
 ----------
 
-### TC07 - Botão 'Salvar' usuários
+### TC08 - Botão 'Salvar' usuários
 
 - **Descrição:** Esse caso de teste verifica se o botão ‘Salvar’ esta salvando e indo para página de editar usuários.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar, preenchido o campo senha e inserir uma senha igual do campo 'Senha' no campo 'Confirmação de senha'.
@@ -74,7 +74,7 @@
 
 ----------
 
-### TC08 - Campo 'Primeiro Nome' do usuário
+### TC09 - Campo 'Primeiro Nome' do usuário
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Primeiro Nome' esta guardando o que foi inserido.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
@@ -83,20 +83,11 @@
 
 ----------
 
-### TC09 - Campo 'Ultimo nome' do usuário
+### TC10 - Campo 'Ultimo nome' do usuário
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Ultimo nome' esta guardando o que foi inserido.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Ultimo nome' inserido.
-- **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
-
-----------
-
-### TC10 - Campo 'Endereço de email atual' do usuário
-
-- **Descrição:** Esse caso de teste verifica se o campo 'Endereço de email atual' esta guardando o que foi inserido.
-- **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
-- **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Endereço de email atual' inserido.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
 ----------
@@ -155,16 +146,7 @@
 
 ----------
 
-### TC17 - Campo 'Datas importantes'
-
-- **Descrição:** Esse caso de teste verifica se o campo 'Datas importantes' altera o valor para o usuário dentro do sistema.
-- **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
-- **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e armazenará no banco os dados de horário.
-- **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
-
-----------
-
-### TC18 - Botão 'Apagar'
+### TC17 - Botão 'Apagar'
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Apagar' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -173,7 +155,7 @@
 
 ----------
 
-### TC19 - Botão 'Sim, tenho certeza'
+### TC18 - Botão 'Sim, tenho certeza'
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Sim, tenho certeza' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -182,7 +164,7 @@
 
 ----------
 
-### TC20 - Botão 'Não, me leve de volta'
+### TC19 - Botão 'Não, me leve de volta'
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Não, me leve de volta' redireciona para a pagina de editar.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -191,7 +173,7 @@
 
 ----------
 
-### TC21 - Botão 'Modificar'
+### TC20 - Botão 'Modificar'
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Modifica' redireciona a página para a lista de editar usuários.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em Modificar.
