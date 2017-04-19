@@ -169,3 +169,54 @@
 #### 5.19 TC20 - Botão 'Modificar'
 
 ![TC 20 - UC 01](imagem/tc-uc01/tc20.png)
+
+-------------------------------------------------------------
+
+### 6. Execução de Teste: UC05 Visualizar Jogo
+
+#### 6.1 TC01 - Visualizar página principal
+![TC 01 - UC 05](imagem/tc-uc05/tc01uc05.png)
+
+#### 6.2 TC02 - Visualizar página principal com resolução inferior.
+![TC 02 - UC 05](imagem/tc-uc05/tc02uc05.png)
+
+#### 6.3 TC03 - Visualizar página do jogo através da página principal.
+![TC 03 - UC 05](imagem/tc-uc05/tc03uc05.png)
+
+#### 6.4 TC04 - Visualizar página do jogo através da URL.
+![TC 04 - UC 05](imagem/tc-uc05/tc04uc05.png)
+
+#### 6.5 TC05 - Visualizar página do jogo através da página com a lista dos jogos.
+![TC 05 - UC 05](imagem/tc-uc05/tc05uc05.png)
+
+#### 6.5 TC06 - Visualizar página do jogo com resolução inferior.
+![TC 06 - UC 05](imagem/tc-uc05/tc06uc05.png)
+
+#### 6.5 TC07 - Visualizar página com lista dos jogos através de URL.
+![TC 07 - UC 05](imagem/tc-uc05/tc07uc05.png)
+
+#### 6.5 TC08 - Visualizar página com lista dos jogos através da página principal.
+![TC 08 - UC 05](imagem/tc-uc05/tc08uc05.png)
+
+#### 6.5 TC09 - Visualizar página com lista dos jogos com resolução inferior.
+![TC 09 - UC 05](imagem/tc-uc05/tc09uc05.png)
+
+-------------------------------------------------------------
+
+### 7. Execução de Teste: UC05 Baixar Jogo
+
+#### 7.1 TC01 - Clicar no botão de download para o sistema Windows
+![TC 01 - UC 09](imagem/tc-uc09/tc01uc09.png)
+
+#### 7.2 TC02 - Clicar no botão de download para o sistema Linux
+![TC 02 - UC 09](imagem/tc-uc09/tc02uc09.png)
+
+#### 7.3 TC03 - Clicar no botão de download para o sistema MacOS
+![TC 03 - UC 09](imagem/tc-uc09/tc03uc09.png)
+
+#### 7.4 TC04 - Clicar no botão salvar na janela de destino do download
+![TC 04 - UC 09](imagem/tc-uc09/tc04uc09.png)
+
+#### 7.5 TC05 - Clicar no botão cancelar na janela de destino do download
+![TC 05 - UC 09](imagem/tc-uc09/tc05uc09.png)
+-------------------------------------------------------------
