@@ -41,9 +41,13 @@
 
 ### 2.1 - Justificativa de hora estimada por risco:
 
-Neste tópico serão descritas as justificativas das horas estimadas pra tratamento dos riscos. O número de horas estimadas é definido como o número de dias estimados para o tratamento dos riscos, multiplicado por 10/7(Número de horas de trabalho por semana/Número de dias por semana), e em seguida multiplicado por 13(Número de membros da equipe).
+Neste tópico serão descritas as justificativas das horas estimadas pra tratamento dos riscos. Foi definido que a equipe iria trabalhar 10 horas por semana(H) para a correção dos riscos, distribuídos pelos 7 dias(Ds) que a semana tem, sendo assim, as horas trabalhadas médias(Ht) por dia será definido como:
 
-|ID|Justificativa|Cálculo|
+`Ht = H/Ds`
+
+Sendo assim, o número de horas estimadas(He) é definido como o número de dias estimados para o tratamento dos riscos, multiplicado por Ht, e em seguida multiplicado por 13(Número de membros da equipe).
+
+|ID|Justificativa|Cálculo de He|
 |-|-|--------|
 | RN01 | Caso o cliente não aprove a qualidade do sistema, estima-se que serão necessários cerca de 30 dias para refatoração do sistema. | `15*(10/7)*13 = 278` |
 | RN02 | Estimou-se que, caso o projeto seja finalizado antes do tempo ele será adiantado em no máximo uma semana.| `7 * (10/7) * 13 = 130` |
