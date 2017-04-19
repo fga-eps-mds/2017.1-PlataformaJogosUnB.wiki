@@ -1,7 +1,7 @@
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
 | 19/04/2017 | 1.0    | Estruturando o gerenciamento de estimativa de custo | Arthur, Artur, Eduardo, Marcelo, Matheus |
-
+| 19/04/2017 | 1.1    | Descrição da garantia do funcionamento adicionada | Arthur Temporim |
 
 ## Sumário
 
@@ -36,11 +36,30 @@ Para uma funcionalidade estar finalizada e validada, os testes autmatizados e/ou
 A execução dos testes manuais podem ser checadas no [Relatório de testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes). Segue abaixo a descrição das informações geradas pela ferramenta.
 
 #### 1.3.1 Cobertura total do sistema.
+
+Na imagem abaixo é possível notar que a cobertura total do sistema sofreu um incremento de 37.4% para 71.429% do total do sistema. Esse avanço é muito bom para dar segurança aos desenvolvedores nas próximas iterções com foco em refatoração.
+
 ![Imagem1](imagem/coveralls/coveralls1.png)
+
+#### 1.3.2 Cobertura individual por arquivos
+
+Nas 3 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
+
 ![Imagem2](imagem/coveralls/coveralls2.png)
+
 ![Imagem3](imagem/coveralls/coveralls3.png)
+
 ![Imagem4](imagem/coveralls/coveralls4.png)
+
+#### 1.3.3 Histórico de builds
+
+Nesta imagem é possível checar a cobertura de códico de acordo com o histórico de Builds (incrementos na branch 'devel') do Software.
+
 ![Imagem5](imagem/coveralls/coveralls5.png)
+
+Em resumo é possível perceber que  mais da metade da aplicação possui cobertura de testes automatizados, e as funcionalidades que ainda não possuem testes automatizados foram validadas de forma manual, como é possível notar no artefato de relatório de testes.
+
+Mesmo com o objetivo de 90% de cobertura não sendo alcançado, os testes foram validados e a atividade de incrementar os testes afim de alcançar 90% de cobertura deve ser aplicada.
 
 ### 1.4 Maturidade de desenvolvimento
 
