@@ -25,6 +25,8 @@
 
 ----------
 [TC-UC01 - Manter perfil do administrador](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC01--‐--Manter-perfil-do-administrador)
+<br>
+<br>
 [TC-UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/TC-UC02--‐--Gerenciar-jogo)
 <br>
 <br>
