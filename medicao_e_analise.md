@@ -38,7 +38,7 @@ De acordo com o apresentado na imagem, e o que foi definido no [Plano de Gerenci
 
 
 
-### 1.2. Colaboração dos menbros
+### 1.2. Colaboração dos membros
 
 ### 1.3. Garantia do funcionamento
 
