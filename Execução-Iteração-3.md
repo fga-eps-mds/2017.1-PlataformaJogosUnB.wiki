@@ -14,7 +14,7 @@ Neste documento serão descritos os processos e atividades relacionados à execu
 
 | Início      | Término |
 |:---------:|:------:|
-| 05/04/2017| 18/04/2017 |
+| 06/04/2017| 17/04/2017 |
 
 ## Macro atividades
 
