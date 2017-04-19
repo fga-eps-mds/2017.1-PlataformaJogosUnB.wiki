@@ -26,12 +26,15 @@ O GPA geral do projeto foi medido de acordo com a imagem a seguir:
  
 ![Imagem1](imagem/code_climate_iteracao3.png)
 
-De acordo com o apresentado na imagem,
+De acordo com o apresentado na imagem, e o que foi definido no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Pratical-Software-Measurement), o código apresentado possui uma qualidade péssima, ou seja, há necessidade urgente de refatoração de código na segunda release.
 
 #### 1.1.1. Classes críticas
-![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
 
 ![Imagem1](imagem/gpa/classes_nivel_D_iteracao3.png)
+
+### 1.1.2. Classes que precisão de atenção
+
+![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
 
 
 
