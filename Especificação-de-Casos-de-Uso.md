@@ -1,4 +1,4 @@
-## Histórico de revisões 
+## Histórico de revisões
 
 
 | Data             | Versão              | Descrição            |  Autor   				     |
@@ -11,6 +11,12 @@
 ## Introdução
 
 <p align="justify">Esse documento tem como finalidade demonstrar as sequências de ações realizadas no sistema e apresentar detalhadamente os principais requisitos funcionais da plataforma. Dessa forma, são esclarecidos os possíveis caminhos que um ator pode tomar no sistema, detalhando-os nos fluxos principais, alternativos e de exceção.
+
+A representação visual dos casos de uso pode ser visualizada no diagrama abaixo:
+
+![Diagrama de Casos de Uso](imagem/DiagramaDeCaso.png)
+<center> <strong>Imagem 2 - </strong> Diagrama de
+ Casos de Uso </center>
 
 --------------------
 
