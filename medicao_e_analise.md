@@ -32,10 +32,11 @@ De acordo com o apresentado na imagem, e o que foi definido no [Plano de Gerenci
 
 ![Imagem1](imagem/gpa/classes_nivel_D_iteracao3.png)
 
+Os maior problema apresentado, é a quantidade de duplicação de código dos arquivos, sendo que na classe models.py, as duplicações são decorrentes da definição dos atributos e validações, e devem ser desconsideradas.
+
 #### 1.1.2. Classes que precisão de atenção
 
 ![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
-
 
 
 ### 1.2. Colaboração dos membros
