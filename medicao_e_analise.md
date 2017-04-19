@@ -23,6 +23,8 @@ Segue abaixo a interpretação de cada indicador.
 
 ### 1.1. GPA
 
+![Imagem1](imagem/code_climate_iteracao3.png)
+
 ### 1.2. Colaboração dos menbros
 
 ### 1.3. Garantia do funcionamento
