@@ -16,7 +16,7 @@ Todas as mudanças aqui mapeadas podem ser encontradas na [Mudanças da iteraç�
 
 | Início      | Término |
 |:---------:|:------:|
-| 19/03/2017| 04/04/2017 |
+| 19/03/2017| 05/04/2017 |
 
 ## Macro atividades
 
