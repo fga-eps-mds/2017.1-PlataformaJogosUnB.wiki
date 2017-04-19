@@ -4,6 +4,7 @@
 | 24/03/2017 | 0.2    | Definindo custos gerais | Artur Bersan |
 | 30/03/2017 | 0.3    | Mudando estruturação do documento para recolher custo por iteração | Artur Bersan |
 | 17/04/2017 | 0.4    | Preenchendo as tabelas | Artur Bersan |
+| 19/04/2017 | 1.0    | Análise dos custos e adição dos riscos | Marcelo Ferreira, Matheus Miranda|
 
 
 ## Sumário
