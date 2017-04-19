@@ -20,10 +20,10 @@ A representação visual dos casos de uso pode ser visualizada no diagrama abaix
 
 --------------------
 
-[UC02 - Gerenciar jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
+[UC02 - Gerenciar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC02--‐--Gerenciar-jogo)
 <br>
 <br>
-[UC03 - Logar no sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC03--‐--Logar-no-sistema)
+[UC03 - Logar no Sistema](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC03--‐--Logar-no-sistema)
 <br>
 <br>
 [UC05 - Visualizar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC05--‐--Visualizar-jogo)
@@ -32,10 +32,10 @@ A representação visual dos casos de uso pode ser visualizada no diagrama abaix
 [UC09 - Baixar Jogo](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC09--‐--Baixar-jogo)
 <br>
 <br>
-[UC11 - Manter categoria](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC11--‐--Manter-categoria)
+[UC11 - Manter Categoria](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC11--‐--Manter-categoria)
 <br>
 <br>
-[UC12 - Manter pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC12--‐--Manter-pacote)
+[UC12 - Manter Pacote](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC12--‐--Manter-pacote)
 <br>
 <br>
-[UC13 - Manter mídia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC13--‐--Manter-mídia)
+[UC13 - Manter Mídia](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/UC13--‐--Manter-mídia)
