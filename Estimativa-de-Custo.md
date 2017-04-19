@@ -45,7 +45,9 @@ Neste tópico serão descritas as justificativas das horas estimadas pra tratame
 
 `Ht = H/Ds`
 
-Sendo assim, o número de horas estimadas(He) é definido como o número de dias estimados para o tratamento dos riscos, multiplicado por Ht, e em seguida multiplicado por 13(Número de membros da equipe).
+Sendo assim, o número de horas estimadas(He) é definido como o número de dias estimados(N) para o tratamento dos riscos, multiplicado por Ht, e em seguida multiplicado por 13(Número de membros da equipe). Formula:
+
+`He = N*Ht*13`
 
 |ID|Justificativa|Cálculo de He|
 |-|-|--------|
