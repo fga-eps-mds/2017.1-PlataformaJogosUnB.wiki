@@ -5,5 +5,8 @@
 
 ## Sumário
 
-1. [](#1---recursos-humanos)
-    1. [](#61---custos-e-valores-agregados)
+1. [Indicadores](#33---indicadores)
+    1. [GPA](#331---gpa)
+    1. [Colaboração do membro](#332---colaboração-do-membro)
+    1. [Garantia do funcionamento](#333---garantia-do-funcionamento)
+    1. [Maturidade de desenvolvimento](#334---maturidade-de-desenvolvimento)
