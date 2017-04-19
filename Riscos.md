@@ -222,7 +222,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN09</td>
     <td>Alto</td>
-    <td>Alta< /td>
+    <td>Alta</td>
     <td>Alta</td>
     <td>Mitigar</td>
     <td>Matheus</td>
