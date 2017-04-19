@@ -6,14 +6,14 @@
 |12/04/2017|1.1|Atualizando informações dos IDP e variação de prazo|Eduardo Nunes|
 ## Sumário
 
-1. [Introdução](#1---Introdução)
-1. [Definição de atividades](#2---Definição-de-atividades)
-1. [Sequenciamento das atividades](#3---Sequenciamento-das-atividades)
-1. [Estimativa de duração das atividades](#4---Estimativa-de-duração-das-atividades)
-1. [Estimativa de recursos para as atividades](#5---Estimativa-de-recursos-para-as-atividades)
-1. [Método de desenvolvimento do cronograma](#6---Método-de-desenvolvimento-do-cronograma)
-1. [Controlar o cronograma](#7---Controlar-o-cronograma)
-1. [Referências](#8---Referências)
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+1. [Definição de atividades](#2---defini%C3%A7%C3%A3o-de-atividades)
+1. [Sequenciamento das atividades](#3---sequenciamento-das-atividades)
+1. [Estimativa de duração das atividades](#4---estimativa-de-duração-das-atividades)
+1. [Estimativa de recursos para as atividades](#5---estimativa-de-recursos-para-as-atividades)
+1. [Método de desenvolvimento do cronograma](#6---m%C3%A9todo-de-desenvolvimento-do-cronograma)
+1. [Controlar o cronograma](#7---controlar-o-cronograma)
+1. [Referências](#8---refer%C3%AAncias)
 
 ## 1 - Introdução
 
