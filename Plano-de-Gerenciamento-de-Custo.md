@@ -53,6 +53,8 @@ Para definir como estimar os custos gerados através dos riscos do projeto será
     R = Somatório(Rin)
     Risco por iteração(Ri) = R/15(números de semanas para finalizar o projeto)
 
+A quantificação da probabilidade trabalhada é o valor médio do intervalo definido no [Plano de gerenciamento de risco](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Estimativa-de-Custo)
+
 O custo derivado do risco será somado o custo total do mesmo, dividido pela quantidade de iteração em que ele será analisado.
 Portanto, definimos orçamento por iteração como:
 
