@@ -24,7 +24,6 @@
 #### 1.5 TC05 - Campo "senha" em branco
 ![TC 05 - UC 03](imagem/tc05uc03.png)
 
-<<<<<<< HEAD
 #### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
 ![TC 06 - UC 03](imagem/tc06uc03.png)
 
@@ -62,28 +61,3 @@
 
 #### 3.4 TC04 - Adicionar outro(a) soundtrack
 ![TC 04 - UC 13](imagem/tc04uc13.png)
-=======
-### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 06 - UC 03](imagem/tc01uc03.png)
-
-
-### 2. Execução do Teste: UC12 Gerenciar Pacote
-
-##### 1.1 TC01 - Todos os campos válidos
-![TC 01 - UC 12](imagem/tc01uc12.png)
-
-##### 1.2 TC02 - Usuário informou dados válidos, mas não está cadastrado no sistema
-![TC 02 - UC 12](imagem/tc02uc12.png)
-
-#### 1.3 TC03 - Campo "Nome de usuário" em branco
-![TC 03 - UC 12](imagem/tc03uc12.png)
-
-### 1.4 TC04 - Campo "Nome de usuário" inválido
-![TC 04 - UC 12](imagem/tc04uc12.png)
-
-### 1.5 TC05 - Campo "senha" em branco
-![TC 05 - UC 12](imagem/tc01uc12.png)
-
-### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 06 - UC 12](imagem/tc01uc12.png)
->>>>>>> Add Test case of user case 'Gerenciar Pacote'
