@@ -90,7 +90,7 @@
 
 -------------------------------------------------------------
 
-### 5. Execução do Teste: UC01 Manter Pefil do administrador
+### 5. Execução do Teste: UC01 Manter Perfil do administrador
 
 #### 5.1 TC01 - Botão 'Adicionar' Usuários
 
