@@ -13,7 +13,10 @@
 | 30/03/2017| 1.7    | TC01 ao TC06 do UC03                          | João Robson/Vinicius |
 | 11/04/2017| 1.8    | Casos de teste do UC05                        | Vinicius/Rafael/Varley |
 | 12/04/2017| 1.9    | Casos de teste do UC09                        | Vinicius/Rafael/Varley |
-| 17/04/2017| 1.10   | Casos de teste do UC12                        | Leticia |
+| 17/04/2017| 1.1  | Casos de teste do UC12                          | Leticia |
+| 18/04/2017| 1.2  | Casos de teste do UC13                          | Thiago |
+| 18/04/2017| 1.3  | Refatoração dos casos de teste do UC12          | Thiago |
+
 
 ## Introdução
 
