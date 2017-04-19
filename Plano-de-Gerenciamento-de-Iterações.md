@@ -49,7 +49,7 @@ Atividades relationadas:
 
 #### Iteração 2
 
-A iteração 2 do projeto será realizada durante a fase de elaboração e terá duração de 16 dias, com seu início no dia 19/03/2017 e término no dia 04/03/2017. Tendo em vista que o escopo do projeto tenha sido definido e devidamente validado com os clientes, na segunda iteração objetiva-se então a definição, estruturação e validação da solução arquitetural do software. Depois da proposta arquitetural, por meio da visão dos envolvidos e das principais funcinalidades, serão priorizados então os Casos de Uso que por meio de sua implementação melhor validem e viabilizem a arquitetura proposta.
+A iteração 2 do projeto será realizada durante a fase de elaboração e terá duração de 18 dias, com seu início no dia 19/03/2017 e término no dia 05/03/2017. Tendo em vista que o escopo do projeto tenha sido definido e devidamente validado com os clientes, na segunda iteração objetiva-se então a definição, estruturação e validação da solução arquitetural do software. Depois da proposta arquitetural, por meio da visão dos envolvidos e das principais funcinalidades, serão priorizados então os Casos de Uso que por meio de sua implementação melhor validem e viabilizem a arquitetura proposta.
 Desta forma, os principais artefatos a serem desenvolvidos nesta iteração são:
 
 **Arquitetura**
@@ -83,7 +83,7 @@ Atividades relacionadas:
 
 #### Iteração 3
 
-A iteração 2 do projeto será realizada durante a fase de elaboração e terá duração de 11 dias, com seu início no dia 05/03/2017 e término no dia 16/03/2017. Os esforços desta iteração serão focados principalmente em evoluir a arquitetura do software e, caso seja necessário, realizar mudanças nesta. Além disso, serão desenvolvidas ainda mais funcionalidades através dos Casos de Uso priorizados e mapeados por valor.
+A iteração 2 do projeto será realizada durante a fase de elaboração e terá duração de 12 dias, com seu início no dia 06/03/2017 e término no dia 17/03/2017. Os esforços desta iteração serão focados principalmente em evoluir a arquitetura do software e, caso seja necessário, realizar mudanças nesta. Além disso, serão desenvolvidas ainda mais funcionalidades através dos Casos de Uso priorizados e mapeados por valor.
 Desta forma, os principais artefatos a serem desenvolvidos nesta iteração são:
 
 **Arquitetura**
