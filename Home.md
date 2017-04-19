@@ -6,9 +6,9 @@ Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de 
 
 # Principais funcionalidades
 
-- [ ] Manter os jogos na plataforma;
+- [x] Manter os jogos na plataforma;
 
-- [ ] Visualizar pagina dos jogos com informações e descrições.
+- [x] Visualizar pagina dos jogos com informações e descrições.
 
 - [ ] Baixar jogos;
 

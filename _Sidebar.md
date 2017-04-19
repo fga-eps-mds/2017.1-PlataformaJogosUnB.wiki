@@ -4,6 +4,9 @@
     -->
 ## Release 1
 
+*  [Apresentação da release 1](https://docs.google.com/presentation/d/133lq1734mY26z8ZUJ4wLvInY44uGxJiURUxsoYY0gV8/edit?usp=sharing)
+*  [Release Notes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Release_notes)
+
 ### MDS
 
 *  [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Vis%C3%A3o)
@@ -13,7 +16,6 @@
     *  [Relatório de Testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Testes)
 *  [Folha de Estilo](https://www.python.org/dev/peps/pep-0008/)
 *  [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
-*  [Apresentação da release 1](https://docs.google.com/presentation/d/133lq1734mY26z8ZUJ4wLvInY44uGxJiURUxsoYY0gV8/edit?usp=sharing)
 
 ### GPP
 
