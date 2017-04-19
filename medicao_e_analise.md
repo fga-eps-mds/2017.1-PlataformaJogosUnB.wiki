@@ -2,16 +2,17 @@
 |------------|--------|-------------|---------------|
 | 19/04/2017 | 1.0    | Estruturando o gerenciamento de estimativa de custo | Arthur, Artur, Eduardo, Marcelo, Matheus |
 | 19/04/2017 | 1.1    | Descrição da garantia do funcionamento adicionada | Arthur Temporim |
+| 19/04/2017 | 1.2    | Adição da colaboração dos membros | Marcelo Ferreira |
 
 ## Sumário
 
-1. [Introdução](#33---introdução)
-1. [Indicadores](#33---indicadores)
-    1. [GPA](#331---gpa)
-    1. [Colaboração dos membros](#332---colaboração-do-membro)
-    1. [Garantia do funcionamento](#333---garantia-do-funcionamento)
-    1. [Maturidade de desenvolvimento](#334---maturidade-de-desenvolvimento)
-1. [Conclusões](#33---conclusões)
+1. [Introdução](#1-introdução)
+1. [Indicadores](#2-indicadores)
+    1. [GPA](#11-gpa)
+    1. [Colaboração dos membros](#12-colaboração-do-membro)
+    1. [Garantia do funcionamento](#13-garantia-do-funcionamento)
+    1. [Maturidade de desenvolvimento](#14-maturidade-de-desenvolvimento)
+1. [Conclusões](#2-conclusões)
 
 ## 1. Introdução
 
@@ -40,6 +41,27 @@ O maior problema apresentado, é a quantidade de duplicação de código dos arq
 
 
 ### 1.2. Colaboração dos membros
+
+Os indicadores de colaboração dos membros pode ser visto no gráfico de [commits do github](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors), ou é possível ver na planilha de [métricas](https://docs.google.com/spreadsheets/d/1PsqZxdYStxG3uZz5lAqHH5177M88flNq3TIN_qVXiMo/edit#gid=0786), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
+
+![addrm](imagem/ma/ad.png)
+
+Para as porcentagens de colaboração, percebe-se que de acordo com a razão de contribuição, houveram muito mais casos em que os membros adicionaram linhas de código, ao invés de removê-las. Isto pode se explicar pelo fato de ser a primeira entrega e muitas funcionalidades novas foram implementadas, sem necessidade de remover as linhas.
+
+|Membro de MDS|Razão de contribuição|Razão colaboração|
+|-|-|---------------------|-----------------|
+|Letícia|6,95|47,31|
+|Rafael|1,00|120|
+|Thiago Pereira|4,29|25,71|
+|Ícaro Pires|1,29|83,56|
+|Victor Leite|1,97|26,42|
+|Varley Silva|0,94|264|
+|Vinícius Bernardo|1,06|97,62|
+|João Robson|1,95|30,50|
+
+Com os valores apresentados é possível perceber que o padrão de commits na equipe foi distinta, no qual a média de colaboração em cada commit dos integrantes foi de 65,43 +/- 80,18. Isso demonstra a heteregenoidade durantes os commits.
+
+Como ação de remediação, busca-se garantir que o desvio padrão diminua e a equipe se torne mais homogênea, tanto na quantidade de commits, quanto nas adições e deleções de linhas de código.
 
 ### 1.3. Garantia do funcionamento
 
@@ -81,7 +103,6 @@ Como todos os casos de uso sofreram *merge* numa branch chamada de integrantions
 
 ![Integração contínua](imagem/deploys.png)
 
-## Conclusões
+## 2. Conclusões
 
-É possível notar que
-
+É possível concluir que a equipe esteve desenvolvendo suas atividades bem e aperfeiçoando os conhecimentos técnicos nas ferramentas disponíveis. As métricas de GPA se mostrou baixa, mas foi devido a problemas na criação de modelos que geraram bastantes duplicações de código. Em relação aos testes, houve um amadurecimento, mas não para toda a equipe pois nem todos os integrantes de MDS puderam executar os testes automatizados, entretanto foi realizado os testes manuais e garantido que o básico das funcionalidades estão em acordância com os requisitos estabelecidos.
