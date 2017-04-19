@@ -6,6 +6,7 @@
 | 17/04/2017 | 1.2 | Inserção das imagens dos testes UC03 | Thiago |
 | 18/04/2017 | 1.3 | UC013 | Thiago |
 | 18/04/2017 | 1.4 | UC012 | Thiago |
+| 18/04/2017 | 1.5 | UC001 | Varley |
 
 ### 1. Execução do Teste: UC03 Logar no Sistema
 
@@ -62,14 +63,14 @@
 #### 3.4 TC04 - Adicionar outro(a) soundtrack
 ![TC 04 - UC 13](imagem/tc04uc13.png)
 
-#### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 06 - UC 03](imagem/tc01uc03.png)
+#### 3.5 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
+![TC 05 - UC 13](imagem/tc01uc03.png)
 
 -------------------------------------------------------------
 
 ### 4. Execução do Teste: UC12 Gerenciar Pacote
 
-##### 4.1 TC01 - Todos os campos válidos
+#### 4.1 TC01 - Todos os campos válidos
 ![TC 01 - UC 12](imagem/tc01uc12.png)
 
 #### 4.2 TC02 - Usuário informou dados válidos, mas não está cadastrado no sistema
