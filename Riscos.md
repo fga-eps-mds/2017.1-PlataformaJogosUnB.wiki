@@ -200,7 +200,7 @@ Este documento contém os Riscos levantados no projeto.
   <tr>
     <td>RN08</td>
     <td>Alto</td>
-    <td>Alta</td>
+    <td>Média</td>
     <td>Alta</td>
     <td>Prevenir</td>
     <td>Matheus</td>
