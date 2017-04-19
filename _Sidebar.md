@@ -22,7 +22,7 @@
 * :white_check_mark: [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
     * :white_check_mark: [Aquisições](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Aquisi%C3%A7%C3%B5es)
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Comunicacao)
-    * :arrows_clockwise: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Atas-de-Reuniao)
+    * :white_check_mark: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Atas-de-Reuniao)
     * :white_check_mark: [Comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunicação)
 * :white_check_mark: [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
    * :white_check_mark: [Configuração de ambientes de desenvolvimento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Configuração_de_ambientes_de_desenvolvimento)
