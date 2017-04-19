@@ -32,7 +32,7 @@ De acordo com o apresentado na imagem, e o que foi definido no [Plano de Gerenci
 
 ![Imagem1](imagem/gpa/classes_nivel_D_iteracao3.png)
 
-### 1.1.2. Classes que precisão de atenção
+#### 1.1.2. Classes que precisão de atenção
 
 ![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
 
