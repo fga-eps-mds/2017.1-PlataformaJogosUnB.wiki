@@ -4,7 +4,7 @@
     -->
 ## Release 1
 
-*  [Apresentação da release 1](https://docs.google.com/presentation/d/133lq1734mY26z8ZUJ4wLvInY44uGxJiURUxsoYY0gV8/edit?usp=sharing)
+*  [Apresentação da release 1](apresentacao/apresentacao.pdf)
 *  [Release Notes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Release_notes)
 
 ### MDS
