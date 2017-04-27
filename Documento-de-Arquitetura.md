@@ -19,6 +19,7 @@
 | 28/03/2017 | 2.3 | Reelaboração do tópico 8 ((Qualidade) e complemento do tópico 7 (tamanho e desempenho)) | Ícaro |
 | 31/03/2017 | 2.4 | Revisões gerais| Thiago |
 | 17/03/2017 | 2.5 | Revisão geral do documento com ajustes pedidos pelos coachs| Varley Silva |
+| 27/03/2017 | 2.5 | Ajuste no Diagrama de Caso de Uso| Varley Silva |
 -----------
 
 ## Sumário

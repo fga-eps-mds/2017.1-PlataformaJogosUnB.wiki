@@ -110,25 +110,7 @@
 
 ----------
 
-### TC13 - Checkbox 'Membro da equipe'
-
-- **Descrição:** Esse caso de teste verifica se o checkbox 'Membro da equipe' altera o valor para o usuário dentro do sistema.
-- **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
-- **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá no Usuário uma checkbox verde na coluna "Membro da equipe".
-- **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
-
-----------
-
-### TC14 - Checkbox 'Status de superusuário'
-
-- **Descrição:** Esse caso de teste verifica se o checkbox 'Status de superusuário' altera o valor para o usuário dentro do sistema.
-- **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
-- **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário em 'Não ativo' quando se clica nesse filtro.
-- **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
-
-----------
-
-### TC15 - Campo 'Grupos'
+### TC13 - Campo 'Grupos' atrela o tipo de grupo que usuário seleciona
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Grupos' altera o valor para o usuário dentro do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
@@ -137,7 +119,7 @@
 
 ----------
 
-### TC16 - Campo 'Permissões do usuário'
+### TC14 - Campo 'Permissões do usuário' atrela a atribuição ao usuário
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Permissões do usuário' altera o valor para o usuário dentro do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
@@ -146,7 +128,7 @@
 
 ----------
 
-### TC17 - Botão 'Apagar'
+### TC15 - Botão 'Apagar' redireciona para a página de apagar o usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Apagar' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -155,7 +137,7 @@
 
 ----------
 
-### TC18 - Botão 'Sim, tenho certeza'
+### TC16 - Botão 'Sim, tenho certeza' apaga o usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Sim, tenho certeza' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -164,7 +146,7 @@
 
 ----------
 
-### TC19 - Botão 'Não, me leve de volta'
+### TC17 - Botão 'Não, me leve de volta' volta para a página do usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Não, me leve de volta' redireciona para a pagina de editar.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
@@ -173,7 +155,7 @@
 
 ----------
 
-### TC20 - Botão 'Modificar'
+### TC18 - Botão 'Modificar' vai para a página de editar usuários
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Modifica' redireciona a página para a lista de editar usuários.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em Modificar.
