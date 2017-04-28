@@ -26,7 +26,7 @@ O fluxo principal inicia quando o administrador abre a página restrita à admin
 
 1. Usuário digita a URL correspondente para acessar a tela de Login.
 2. Na tela de login, serão requisitados o nome de usuário e senha do usuário.
-3. O usuário preenche todos os campos. [[RN02]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)[FA01]
+3. O usuário preenche todos os campos. [[RN02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)][FA01]
 4. O usuário clica o botão de entrar. [FE01][FE02]
 5. O sistema redireciona o usuário para a página de gestão da plataforma.[FA02]
 6. O caso de uso é encerrado.
