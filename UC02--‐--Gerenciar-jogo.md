@@ -26,7 +26,7 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção *'G
 
 1. O sistema lista os jogos registrados, se houver.
 2. O usuário seleciona a opção *'Adicionar Game'*. [FA01, FA02]
-3. O usuário preenche todos os campos. [[RN01]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
+3. O usuário preenche todos os campos. [[RN01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)]
 4. O usuário clica no botão *'Salvar'*.
 5. O sistema valida os dados. [FE01][FE02]
 6. O sistema retorna mensagem de sucesso ao usuário.
@@ -46,7 +46,7 @@ O fluxo principal inicia quando o usuário administrador seleciona a opção *'G
 ##### [FA02] - Atualizar jogo.
 1. O usuário seleciona o jogo que irá editar.
 2. O sistema abre a página do jogo com os campos preenchidos.
-3. O usuário altera os dados do jogo. [[RN01]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
+3. O usuário altera os dados do jogo. [[RN01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)]
 4. O usuário seleciona a opção para salvar as informações, clicando no botão *'Salvar'*
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O sistema salva o jogo com as novas informações e redireciona o usuário para a página de gerencimento dos jogos.
