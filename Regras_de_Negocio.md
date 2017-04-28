@@ -25,7 +25,7 @@ Este documento contém, as regras de negócio levantadas.
 | Nome de usuário| Texto com no máximo 30 caracteres       | Sim  |
 | Senha | Texto com no mínimo 8 caracteres, sequência de caracteres não utilizada usualmente (Ex.: 1234, abcd), deve conter letras e números e não deve ser semelhante a informações pessoais| Sim |
 
-## [RN03] - Dados de login
+## [RN03] - Dados do pacote
 
 | Nome do campo                   | Formato         | Obrigatoriedade      |   
 |:-------------------------------:|:---------------:|:--------------------:|
@@ -40,19 +40,12 @@ Este documento contém, as regras de negócio levantadas.
 | Nome da categoria      | Texto com no máximo 20 caracteres       | Sim             |
 | Descrição da categoria | Texto com no máximo 50 caracteres       | Não             |
 
-## [RN05] - Dados do pacote
-
-| Nome do campo          | Formato                                 | Obrigatoriedade |   
-|:----------------------:|:---------------------------------------:|:---------------:|
-| Pacote com instalador  | Extensão do arquivo (Ex.: ".exe")       | Sim             |
-
-## [RN06] - Dados da plataforma
-
+## [RN05] - Dados da plataforma
 | Nome do campo| Formato                                 | Obrigatoriedade |   
 |:------------:|:---------------------------------------:|:---------------:|
 | Nome         | Texto com no máximo 20 caracteres       | Sim             |
 
-## [RN07] - Dados da mídia
+## [RN06] - Dados da mídia
 
 | Nome do campo                | Formato                                    | Obrigatoriedade |   
 |:----------------------------:|:------------------------------------------:|:---------------:|

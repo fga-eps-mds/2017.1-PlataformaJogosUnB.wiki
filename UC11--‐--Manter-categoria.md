@@ -27,7 +27,7 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 1. O caso de uso UC03 Logar no sistema é incluído.
 2. O sistema carrega as categorias registradas.
 3. O administrador seleciona adicionar uma categoria. [FA01][FA02][FA03]
-4. O administrador preenche todos os campos. [RN04]
+4. O administrador preenche todos os campos. [[RN04]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
 5. O administrador clica no botão salvar.
 6. O sistema valida os dados.[FE01][FE02]
 7. O sistema retorna uma mensagem de sucesso para o administrador.
@@ -39,7 +39,7 @@ O fluxo principal inicia quando o administrador acessa a opção 'manter categor
 
 1. O administrador seleciona a opção para editar a categoria.
 2. O sistema abre o formulário da categoria com os campos preenchidos.
-3. O administrador altera os dados da categoria.
+3. O administrador altera os dados da categoria. [[RN04]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
 4. O administrador seleciona a opção para salvar as informações.
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O administrador recebe uma mensagem de confirmação.

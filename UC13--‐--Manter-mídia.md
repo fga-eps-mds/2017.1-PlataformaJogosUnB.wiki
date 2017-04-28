@@ -26,7 +26,7 @@ O fluxo principal inicia quando o administrador acessa a opção para manter a m
 1. O caso de uso UC03 Logar no sistema é incluído.
 2. O sistema carrega as mídias registradas.
 3. O administrador seleciona adicionar uma mídia. [FA01][FA02][FA03]
-4. O administrador preenche todos os campos. [RN07]
+4. O administrador preenche todos os campos. [[RN06]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
 5. O administrador clica no botão salvar.
 6. O sistema valida os dados.[FE01][FE02]
 7. O sistema retorna uma mensagem de sucesso para o administrador.
@@ -38,7 +38,7 @@ O fluxo principal inicia quando o administrador acessa a opção para manter a m
 
 1. O administrador seleciona a opção para editar a mídia.
 2. O sistema abre o formulário da mídia com os campos preenchidos.
-3. O administrador altera os dados da mídia. [RN07]
+3. O administrador altera os dados da mídia. [[RN06]](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
 4. O administrador seleciona a opção para salvar as informações. [FA04]
 5. O sistema valida as informações inseridas. [FE01][FE02]
 6. O administrador recebe uma mensagem de confirmação.

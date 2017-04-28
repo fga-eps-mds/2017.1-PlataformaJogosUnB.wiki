@@ -14,6 +14,7 @@
 *  [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Uso)
 *  [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especificação-de-Casos-de-Teste)
     *  [Relatório de Testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relatório-de-Testes)
+*  [Regras de Negócio](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Regras_de_Negocio)
 *  [Folha de Estilo](https://www.python.org/dev/peps/pep-0008/)
 *  [Protótipos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Prototipos)
 
@@ -52,4 +53,3 @@
 *  [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Gerenciamento-de-Riscos)
     *  [Riscos do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Riscos)
 *  [Post Mortem Release 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/PostMortem)
-
