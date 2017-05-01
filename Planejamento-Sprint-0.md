@@ -63,7 +63,10 @@
 ||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
 ## Histórias planejadas
-Nesta tabela esta listada as histórias que foram planejadas para a sprint 0. Vale ressaltar que todas estas histórias são técnicas, pelo fato de ser uma sprint focada para a refatoração de funcionalidades da release 1. Na coluna ID estão os identificadores das histórias, na qual clicando no link do respectivo identificador pode se acompanhar se a história já foi iniciada ou não, ou se já foi concluída e quais são os critérios de aceitação.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela esta listada as histórias que foram planejadas para a sprint 0. Vale ressaltar que todas estas histórias são técnicas, pelo fato de ser uma sprint focada para a refatoração de funcionalidades da release 1. Na coluna ID estão os identificadores das histórias, na qual clicando no link do respectivo identificador pode se acompanhar se a história já foi iniciada ou não, ou se já foi concluída e quais são os critérios de aceitação.  
+
+
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
 |[US16](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/18)|Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.|1|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
