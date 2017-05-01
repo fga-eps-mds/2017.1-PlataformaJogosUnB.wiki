@@ -34,7 +34,7 @@ Scrum Master
 Developers
 
 |Nome|Github|
-|----|------|
+|:--:|:----:|
 |Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
 |Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 |Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
@@ -52,7 +52,7 @@ Developers
 ## Histórias planejadas
 
 |ID|História|Pontos|Critérios de aceitação|Responsáveis|
-|--|--------|------|----------------------|------------|
+|:-:|:-----:|:----:|:--------------------:|:----------:|
 |US16|Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.|1|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
 |US17|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
 |US19|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|2|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
