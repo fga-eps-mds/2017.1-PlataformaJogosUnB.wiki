@@ -62,6 +62,8 @@
 ||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 ||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
+## Pareamento
+
 ## Histórias planejadas
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela esta listada as histórias que foram planejadas para a sprint 0. Vale ressaltar que todas estas histórias são técnicas, pelo fato de ser uma sprint focada para a refatoração de funcionalidades da release 1. Na coluna ID estão os identificadores das histórias, na qual clicando no link do respectivo identificador pode se acompanhar se a história já foi iniciada ou não, ou se já foi concluída e quais são os critérios de aceitação.  
@@ -78,3 +80,5 @@
 |[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/19)|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8||
 |[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/9)|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3||
 |[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação django para consumir os dados desta e exibi-los.|5||
+
+## Quadro de conhecimento
