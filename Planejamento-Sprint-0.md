@@ -29,36 +29,46 @@
 </table>
 
 ## Papéis
-Product Owner
-Scrum Master
-Developers
+<!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+||João Robson|[@joaorobson](https://github.com/joaorobson)|
+||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
-|Nome|Github|
-|:--:|:----:|
-|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
-|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
-|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-|João Robson|[@joaorobson](https://github.com/joaorobson)|
-|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
-|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+-->
+
+|Papel|Nome|Github|
+|:---:|:--:|:--:|
+|Product Owner|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)||
+|Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)||
+|Scrum Master Time 02|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)||
+||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+||João Robson|[@joaorobson](https://github.com/joaorobson)|
+||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
 ## Histórias planejadas
 
-|ID|História|Pontos|Critérios de aceitação|Responsáveis|
-|:-:|:-----:|:----:|:--------------------:|:----------:|
-|US16|Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.|1|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US17|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US19|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|2|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US20|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|2|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US21|Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.|5|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US23|Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.|5|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US25|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US26|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|US27|Eu como desenvolvedor quero integrar o React com minha aplicação django para consumir os dados desta e exibi-los.|5|Colocar|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
+|ID|História|Pontos|Responsáveis|
+|:-:|:-----:|:----:|:----------:|
+|[US16](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/18)|Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.|1|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
+|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1||
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|2||
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|2||
+|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/7)|Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.|5||
+|[US23](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.|5||
+|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/19)|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8||
+|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/9)|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3||
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação django para consumir os dados desta e exibi-los.|5||
