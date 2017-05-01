@@ -2,6 +2,14 @@
     :arrows_clockwise: review
     :ballot_box_with_check: todo
     -->
+## Release 2
+
+
+### Sprints
+#### Sprint 0
+*  [Planejamento]()
+
+
 ## Release 1
 
 *  [Apresentação da release 1](apresentacao/apresentacao.pdf)
