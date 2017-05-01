@@ -7,7 +7,7 @@
 
 ### Sprints
 #### Sprint 0
-*  [Planejamento]()
+*  [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-0)
 
 
 ## Release 1
