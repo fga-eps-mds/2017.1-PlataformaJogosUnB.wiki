@@ -1,7 +1,10 @@
-## Guias
+## Sumário
 
+[1. Informações básicas](#informações-básicas)
 
+[2. Papéis](#papéis)
 
+[3. Histórias planejadas](#histórias-planejadas)
 
 ## Informações básicas
 
