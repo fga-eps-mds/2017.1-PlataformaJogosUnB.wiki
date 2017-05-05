@@ -50,20 +50,36 @@
 
 |Papel|Nome|Github|
 |:---:|:--:|:--:|
-|Product Owner|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)||
-|Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)||
-|Scrum Master Time 02|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)||
-||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-||João Robson|[@joaorobson](https://github.com/joaorobson)|
-||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+|Product Owner|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+|Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+|Desenvolvedor Time 01|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+|Desenvolvedora Time 01|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Desenvolvedor Time 01|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+|Desenvolvedor Time 01|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+|Desenvolvedor Time 01|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
+|Scrum Master Time 02|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
+|Desenvolvedor Time 02|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+|Desenvolvedor Time 02|João Robson|[@joaorobson](https://github.com/joaorobson)|
+|Desenvolvedor Time 02|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+|Desenvolvedor Time 02|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+|Desenvolvedor Time 02|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
 ## Pareamento
 
+|Responsaveis por|Dupla|
+|:--------------:|:---:|
+|Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+|Desenvolvedor Time 01|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+|Desenvolvedora Time 01|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Desenvolvedor Time 01|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+|Desenvolvedor Time 01|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+|Desenvolvedor Time 01|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
+|Scrum Master Time 02|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
+|Desenvolvedor Time 02|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+|Desenvolvedor Time 02|João Robson|[@joaorobson](https://github.com/joaorobson)|
+|Desenvolvedor Time 02|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+|Desenvolvedor Time 02|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+|Desenvolvedor Time 02|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 ## Histórias planejadas
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela esta listada as histórias que foram planejadas para a sprint 0. Vale ressaltar que todas estas histórias são técnicas, pelo fato de ser uma sprint focada para a refatoração de funcionalidades da release 1. Na coluna ID estão os identificadores das histórias, na qual clicando no link do respectivo identificador pode se acompanhar se a história já foi iniciada ou não, ou se já foi concluída e quais são os critérios de aceitação.  
