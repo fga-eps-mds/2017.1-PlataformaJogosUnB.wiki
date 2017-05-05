@@ -1,12 +1,15 @@
 ## Sumário
 
-[1. Informações básicas](#informações-básicas)
+[1. Informações básicas](#1---informações-básicas)
 
-[2. Papéis](#papéis)
+[2. Papéis](#2---papéis)
 
-[3. Histórias planejadas](#histórias-planejadas)
+[3. Pareamento](#3---pareamento)
 
-## Informações básicas
+[4. Histórias planejadas](#4---histórias-planejadas)
+
+
+## 1 - Informações básicas
 
 <table style="width:100%">
   <tr>
@@ -31,7 +34,7 @@
   </tr>
 </table>
 
-## Papéis
+## 2 - Papéis
 <!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
 ||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 ||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
@@ -63,7 +66,7 @@
 |Desenvolvedor Time 02|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 |Desenvolvedor Time 02|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
-## Pareamento
+## 3 - Pareamento
 
 |Responsáveis por|Dupla|
 |:--------------:|:---:|
@@ -79,7 +82,8 @@
 |Desenvolvedor Time 02|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
 |Desenvolvedor Time 02|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 |Desenvolvedor Time 02|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-## Histórias planejadas
+
+## 4 - Histórias planejadas
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela esta listada as histórias que foram planejadas para a sprint 0. Vale ressaltar que todas estas histórias são técnicas, pelo fato de ser uma sprint focada para a refatoração de funcionalidades da release 1. Na coluna ID estão os identificadores das histórias, na qual clicando no link do respectivo identificador pode se acompanhar se a história já foi iniciada ou não, ou se já foi concluída e quais são os critérios de aceitação.  
 
@@ -96,5 +100,3 @@
 |[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/19)|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8|[João Robson](https://github.com/joaorobson) e [Matheus Miranda](https://github.com/MatheusMiranda)|
 |[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/9)|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
 |[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|5|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
-
-## Quadro de conhecimento
