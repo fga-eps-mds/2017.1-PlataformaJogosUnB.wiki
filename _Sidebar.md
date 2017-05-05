@@ -4,7 +4,7 @@
     -->
 ## Release 2
 
-*  [Definição de Pronto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/definição_de_pronto)
+*  [Definição de Pronto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Definição-de-Pronto)
 
 ### Sprints
 #### Sprint 0
