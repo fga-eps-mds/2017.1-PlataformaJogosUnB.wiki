@@ -3,6 +3,8 @@
     :ballot_box_with_check: todo
     -->
 ## Release 2
+### Projeto
+* [Metodologia do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
 
 ### Estrutura da Equipe
 *  [Definição de Pronto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Definição-de-Pronto)
