@@ -11,9 +11,9 @@ Os papéis utilizados neste projeto estão representados na tabela abaixo com su
 |Papel|Funções|
 |:---:|-------|
 |Scrum Master|<ul><li>Verifica se o pareamento está sendo realizado</li><li>Remove obstacúlos no desenvolvimento</li><li>Comanda os stand ups</li><li>Gerencia commits e branches</li><li>Coleta métricas ao final da sprint</li></ul>
-|Product Owner|<ul><li>Aceita ou rejeita pull request</li><li>Fecha as issues</li><li>Define critérios de aceitação para as histórias</li><li>Define planejamento da sprint</li><li>Faz o burndown e análise do mesmo</li><li>Faz resumo da sprint</li><li>Estabelece contato com a cliente</li></ul>|
+|Product Owner|<ul><li>Aceita ou rejeita pull request</li><li>Fecha as issues</li><li>Define critérios de aceitação para as histórias</li><li>Define planejamento da sprint</li><li>Faz o burndown e análise do mesmo</li><li>Faz resumo da sprint</li><li>Estabelece contato com a cliente</li><li>Documentar Retrospectiva</li><li>Documentar Revisão</li></ul>|
 |Developers|<ul><li>Desenvolver história com qualidade</li><li>Testar funcionalidade implementada</li></ul>|
-|Quality manager|<ul><li>Manter a qualidade do projeto</li><li>Informar membros de irregularidades que ferem os princípios de qualidade do projeto</li></ul>|
+|Quality manager|<ul><li>Manter a qualidade do projeto</li><li>Informar membros de irregularidades que ferem os princípios de qualidade do projeto</li><li>Rodar métricas periodicamente do código</li><li>Cobra commit em que algo deveria ser refatorado mas não foi</li></ul>|
 
 
 ### Daily meeting
@@ -36,10 +36,7 @@ As sprints terão duração de X dias
 Ao começo de cada sprint é definido pares. Estes deverão revezar entre os papéis de piloto e observador. No _commit_ deverá ser colocado _Signed off by_ de quem estava observando, para dar crédito a dupla e não somente a um membro.
 
 ### Integração Contínua
-A integração contínua é executada automaticamente sempre que uma mudança fosse realizada e colocada no repositório oficial do _GitHub_. Essa integração era realizada pela ferramenta _Travis_, que é um ambiente _web_ que oferece a automatização da integração contínua de projetos de _software_ hospedados no _GitHub_. Na configuração da integração contínua, o _script_ que era executado é o do sistema de _build Gradle_ garantindo que não há falhas na construção da _build_ do projeto. A ferramenta oferece os históricos das _builds_ e a configuração de cada uma delas.
-
-
-### USs
+A integração contínua é executada automaticamente sempre que uma mudança é realizada e dado o pull request para a _develop_. A integração contínua é realizada pelo _Travis_, é uma plataforma de Integração Contínua, que é livre para todos os projetos open source hospedados no GitHub. A ferramenta informa se a build esta passando ou se a mesma quebrou.
 
 ## Kanban
-
+Para a realização do Kanban no nosso projeto foi utilizado o ZenHub.  Na aba de _Boards_ é possível ver o _Backlog do Produto_ que a equipe tem para fazer em determinada sprint "_To Do_", o que está sendo feito "_Doing_" na sprint, o que está pronto "_Done_" e issue as "_Closed_" que foram aceitas pelo _PO_. 
