@@ -45,7 +45,6 @@
 ||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
 ||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 ||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-
 -->
 
 |Papel|Nome|Github|
@@ -66,7 +65,7 @@
 
 ## Pareamento
 
-|Responsaveis por|Dupla|
+|Responsáveis por|Dupla|
 |:--------------:|:---:|
 |Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
 |Desenvolvedor Time 01|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
@@ -88,13 +87,14 @@
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
 |[US16](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/18)|Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.|1|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1||
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|2||
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|2||
-|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/7)|Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.|5||
-|[US23](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.|5||
-|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/19)|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8||
-|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/9)|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3||
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação django para consumir os dados desta e exibi-los.|5||
+|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|[Artur Bersan](https://github.com/arturbersan) e [Rafael Bragança](https://github.com/rafaelbrg)|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|2|[Artur Bersan](https://github.com/arturbersan) e [Rafael Bragança](https://github.com/rafaelbrg)|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|2|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
+|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/7)|Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.|5|[Arthur Temporim](https://github.com/arthurTemporim) e [Letícia de Souza](https://github.com/leticiadesouza)|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|1|[Artur Bersan](https://github.com/arturbersan) e [Rafael Bragança](https://github.com/rafaelbrg)|
+|[US23](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.|5|[Marcelo Ferreira](https://github.com/marcelohpf) e [Thiago Ribeiro](https://github.com/thiagorpereira)|
+|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/19)|Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.|8|[João Robson](https://github.com/joaorobson) e [Matheus Miranda](https://github.com/MatheusMiranda)|
+|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/9)|Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.|3|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|5|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
 
 ## Quadro de conhecimento
