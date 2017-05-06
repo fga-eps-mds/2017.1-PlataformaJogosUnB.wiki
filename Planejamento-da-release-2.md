@@ -5,13 +5,13 @@
 
 Teremos no total 6 sprints. Começando a primeira dia 29/04 e finalizando a última no dia 20/06.
 
-Sprint 0: 29/04 - 06/05
-Sprint 1: 06/05 - 16/05
-Sprint 2: 16/05 - 23/05
-Sprint 3: 23/05 - 30/05
-Sprint 4: 30/05 - 06/06
-Sprint 5: 06/06 - 13/06
-Sprint 6: 13/06 - 20/06
+* Sprint 0: 29/04 - 06/05
+* Sprint 1: 06/05 - 16/05
+* Sprint 2: 16/05 - 23/05
+* Sprint 3: 23/05 - 30/05
+* Sprint 4: 30/05 - 06/06
+* Sprint 5: 06/06 - 13/06
+* Sprint 6: 13/06 - 20/06
 
 ## 2 - Definição de pronto
 
