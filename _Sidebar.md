@@ -4,6 +4,7 @@
     -->
 ## Release 2
 ### Projeto
+* [Planejamento release 02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
 * [Metodologia do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
 
 ### Estrutura da Equipe
@@ -11,7 +12,8 @@
 
 ### Sprints
 #### Sprint 0
-*  [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-0)
+* [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-0)
+* [Resultado](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Resultado-sprint-0)
 
 ## Release 1
 
