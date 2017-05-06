@@ -4,7 +4,7 @@
     -->
 ## Release 2
 ### Projeto
-* [Planejamento release 02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
+* [Planejamento release 02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-realease-2)
 * [Metodologia do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
 
 ### Estrutura da Equipe
