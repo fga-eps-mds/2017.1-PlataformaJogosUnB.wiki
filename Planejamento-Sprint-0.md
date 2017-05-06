@@ -68,20 +68,7 @@
 
 ## 3 - Pareamento
 
-|Responsáveis por|Dupla|
-|:--------------:|:---:|
-|Scrum Master Time 01|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
-|Desenvolvedor Time 01|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-|Desenvolvedora Time 01|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-|Desenvolvedor Time 01|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-|Desenvolvedor Time 01|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-|Desenvolvedor Time 01|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-|Scrum Master Time 02|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
-|Desenvolvedor Time 02|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-|Desenvolvedor Time 02|João Robson|[@joaorobson](https://github.com/joaorobson)|
-|Desenvolvedor Time 02|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-|Desenvolvedor Time 02|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-|Desenvolvedor Time 02|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+![pareamento0](/imagem/pareamento0.jpg)
 
 ## 4 - Histórias planejadas
 
