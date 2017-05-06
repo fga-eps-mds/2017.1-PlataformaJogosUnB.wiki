@@ -8,7 +8,6 @@
 
 ### Estrutura da Equipe
 *  [Definição de Pronto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Definição-de-Pronto)
-*  [Papéis](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Papéis)
 
 ### Sprints
 #### Sprint 0
