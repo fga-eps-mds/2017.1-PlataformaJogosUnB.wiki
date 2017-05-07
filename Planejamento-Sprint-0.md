@@ -68,7 +68,7 @@
 
 ## 3 - Pareamento
 
-![pareamento0](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/imagem/pareamento/pareamento0.jpg)
+![pareamento0](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/imagem/sprints/sprint0/pareamento0.jpg)
 
 ## 4 - Histórias planejadas
 

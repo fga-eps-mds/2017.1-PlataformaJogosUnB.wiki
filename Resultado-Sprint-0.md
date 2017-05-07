@@ -4,7 +4,6 @@
 
 ### 1.1 - Status das histórias
 
-
 |ID|Status|Pontos|Responsáveis|
 |:-:|:----:|:----:|:----------:|
 |[US16](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/18)|Concluída|1|[Ícaro Pires](https://github.com/icaropires) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
@@ -19,6 +18,15 @@
 |[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Não Concluída|5|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
 
 ### 1.2 - Burndown
+#### Gráfico
+![burndown](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/imagem/sprints/sprint0/burndown.png)
+
+#### Análise
+
+O resultado do gráfico deve se a 3 principais fatores:
+	1) Sprint de experimentação. Por conta de ser a primeira sprint da equipe as histórias foram mal pontuadas o que gerou a sobrecarga de alguns pares de determinadas funcionalidades o que ocasionaram na não conclusão dessas. Ou seja, acabamos planejando mal o quanto a equipe era capaz de desenvolver.   
+	2) Atraso para começar a implementação das histórias. Os membros acabaram por começar a implementar a partir de quarta feira. Isso, aumentou o risco de não finalizar as funcionalidades e por consequência na não conclusão das Histórias. 
+	3) A incapacitação de um membro da equipe por motivos de saúde. Isso, acabou por deixar o outro membro sobrecarregado e que por falta de organização acabou por começar tarde demais as Histórias determinadas. Portanto, ocasionando assim na não conclusão de 3 histórias, totalizando 4 pontos.
 
 ### 1.3 - Velocity
 IMAGEM
