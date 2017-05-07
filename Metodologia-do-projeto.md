@@ -23,11 +23,7 @@ Algumas dessas reuniões podem ser não presenciais na qual usaremos uma ferrame
 
 ### Reunião semanal
 
-A equipe terá duas reuniões semanais. No sábado, tem se o objetivo de unir a equipe para desenvolvimento conjunto. E na terça-feira, tem se o objetivo de realizar a retrospectiva e o planejamento da sprint. Na qual, a restrospectiva terá como objetivo capturar pontos positivos e negativos da equipe e quais pontos devem ser melhorados. E o planejamento, selecionar funcionalidades do backlog do produto e pontuá las.
-
-### Duração das sprints
-
-As sprints terão duração de X dias
+A equipe terá duas reuniões semanais. No sábado, tem se o objetivo de unir a equipe para desenvolvimento conjunto. E na terça-feira, tem se o objetivo de realizar a retrospectiva e o planejamento da sprint. Na qual, a retrospectiva terá como objetivo capturar pontos positivos e negativos da equipe e quais pontos devem ser melhorados. E o planejamento, selecionar funcionalidades do backlog do produto e pontuá las.
 
 ## Extreme programing (XP)
 
