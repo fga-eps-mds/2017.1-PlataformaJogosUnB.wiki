@@ -1,6 +1,20 @@
 ## Sumário
 
-## Indicadores de qualidade do processo
+[1 - Indicadores de qualidade do processo](#1---indicadores-de-qualidade-do-processo)
+
+[1.1 - Status das histórias](#1.1---Status-das-histórias)
+
+[1.2 - Burndown](#1.2---burndown)
+
+[1.3 - Velocity](#1.3---velocity)
+
+[1.4 - Quadro de conhecimentos](#1.4---quadro-de-conhecimentos)
+
+[1.5 - Retrospectiva](#1.5---retrospectiva)
+
+[2. Indicadores de qualidade do código](#2---indicadores-de-qualidade-do-código)
+
+## 1 - Indicadores de qualidade do processo
 
 ### 1.1 - Status das histórias
 
@@ -36,8 +50,8 @@ Interpretação
 ### 1.4 - Quadro de conhecimentos
 
 
-### 1.5 - Restrospectiva
+### 1.5 - Retrospectiva
 
-## Indicadores de qualidade do código
+## 2 - Indicadores de qualidade do código
 
 
