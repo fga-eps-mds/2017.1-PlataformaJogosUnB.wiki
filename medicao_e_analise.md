@@ -49,7 +49,7 @@ Os indicadores de colaboração dos membros pode ser visto no gráfico de [commi
 Para as porcentagens de colaboração, percebe-se que de acordo com a razão de contribuição, houveram muito mais casos em que os membros adicionaram linhas de código, ao invés de removê-las. Isto pode se explicar pelo fato de ser a primeira entrega e muitas funcionalidades novas foram implementadas, sem necessidade de remover as linhas.
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
-|-|-|---------------------|-----------------|
+|-------------|---------------------|---------------------|
 |Letícia|6,95|47,31|
 |Rafael|1,00|120|
 |Thiago Pereira|4,29|25,71|
