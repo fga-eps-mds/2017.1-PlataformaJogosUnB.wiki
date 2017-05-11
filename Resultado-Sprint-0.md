@@ -46,7 +46,7 @@ O resultado do gráfico deve se a 3 principais fatores:
 ### 1.4 - Quadro de conhecimentos
 
 ![Conhecimento](imagem/sprints/sprint0/conhecimento.png)
-:
+
 ### 1.5 - Retrospectiva
 
 ## 2 - Indicadores de qualidade do código
