@@ -31,4 +31,4 @@ Seguiremos a seguinte estrutura de Épicos, história de usuários e issues. Sen
 
 ## Quadro de conhecimento inicial
 
-IMAGEM
+[ConhecimentoR1](release1/imagem/conhecimento/conhecimento4.png)

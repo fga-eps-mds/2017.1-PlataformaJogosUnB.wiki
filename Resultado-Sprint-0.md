@@ -1,18 +1,12 @@
 ## Sumário
 
-[1 - Indicadores de qualidade do processo](#1---indicadores-de-qualidade-do-processo)
-
-[1.1 - Status das histórias](#1.1---Status-das-histórias)
-
-[1.2 - Burndown](#1.2---burndown)
-
-[1.3 - Velocity](#1.3---velocity)
-
-[1.4 - Quadro de conhecimentos](#1.4---quadro-de-conhecimentos)
-
-[1.5 - Retrospectiva](#1.5---retrospectiva)
-
-[2. Indicadores de qualidade do código](#2---indicadores-de-qualidade-do-código)
+1. [Indicadores de qualidade do processo](#1---indicadores-de-qualidade-do-processo)
+    1. [Status das histórias](#1.1---Status-das-histórias)
+    1. [Burndown](#1.2---burndown)
+    1. [Velocity](#1.3---velocity)
+    1. [Quadro de conhecimentos](#1.4---quadro-de-conhecimentos)
+    1. [Retrospectiva](#1.5---retrospectiva)
+1. [Indicadores de qualidade do código](#2---indicadores-de-qualidade-do-código)
 
 ## 1 - Indicadores de qualidade do processo
 
@@ -33,25 +27,26 @@
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
-![burndown](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/imagem/sprints/sprint0/burndown.png)
+![burndown](imagem/sprints/sprint0/burndown.png)
 
 #### 1.2.2 - Análise
 
 O resultado do gráfico deve se a 3 principais fatores:
 
-1) Sprint de experimentação. Por conta de ser a primeira sprint da equipe as histórias foram mal pontuadas o que gerou a sobrecarga de alguns pares de determinadas funcionalidades o que ocasionaram na não conclusão dessas. Ou seja, acabamos planejando mal o quanto a equipe era capaz de desenvolver.   
-2) Atraso para começar a implementação das histórias. Os membros acabaram por começar a implementar a partir de quarta feira. Isso, aumentou o risco de não finalizar as funcionalidades e por consequência na não conclusão das Histórias. 
+1) Sprint de experimentação. Por conta de ser a primeira sprint da equipe as histórias foram mal pontuadas o que gerou a sobrecarga de alguns pares de determinadas funcionalidades o que ocasionaram na não conclusão dessas. Ou seja, acabamos planejando mal o quanto a equipe era capaz de desenvolver.
+2) Atraso para começar a implementação das histórias. Os membros acabaram por começar a implementar a partir de quarta feira. Isso, aumentou o risco de não finalizar as funcionalidades e por consequência na não conclusão das Histórias.
 3) A incapacitação de um membro da equipe por motivos de saúde. Isso, acabou por deixar o outro membro sobrecarregado e que por falta de organização acabou por começar tarde demais as Histórias determinadas. Portanto, ocasionando assim na não conclusão de 3 histórias, totalizando 4 pontos.
 
 ### 1.3 - Velocity
-IMAGEM
-Interpretação
+
+![velocity](imagem/sprints/sprint0/velocity.png)
+
+#### 1.3.1 Interpretação
 
 ### 1.4 - Quadro de conhecimentos
 
+![Conhecimento](imagem/sprints/sprint0/conhecimento.png)
 
 ### 1.5 - Retrospectiva
 
 ## 2 - Indicadores de qualidade do código
-
-
