@@ -98,11 +98,11 @@ Para a manutenção da integridade das principais linhas de base do projeto. Dec
 
 1. Estrutura Analítica do Projeto
 
-![EAP](imagem/eap3.2.png)
+![EAP](release1/imagem/eap3.2.png)
 
 ## 6 - Linha de base do cronograma
 
-![Cronograma](imagem/CronogramaV2.0.png)
+![Cronograma](release1/imagem/CronogramaV2.0.png)
 
 ## 7 - Linha de base de custos
 

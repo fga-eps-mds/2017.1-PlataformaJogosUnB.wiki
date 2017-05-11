@@ -96,7 +96,7 @@ Na iteração 1, os custos iniciaram em R$ 26.000,00 devido aos custos de aquisi
 
 A imagem abaixo apresenta os valores obtidos com o custo planejado, o valor agregado e o custo executado no projeto.
 
-![custos](imagem/custo/custos.png)
+![custos](release1/imagem/custo/custos.png)
 
 Os custos no projeto mantiveram-se sempre acima do planejado, mesmo com a sobra dos riscos previstos. O valor agregado manteve-se próximo ao custo real do projeto, entretanto no gráfico observa-se que devido ao custo planejado de riscos, este manteve-se distante do valor agregado.
 
@@ -110,7 +110,7 @@ No final da iteração 3, como o custo executado foi próximo ao planejado, pois
 
 A imagem a seguir apresenta os resultados gráficos dos índices de variação tanto do prazo quanto do custo.
 
-![vpevc](imagem/custo/vpevc.png)
+![vpevc](release1/imagem/custo/vpevc.png)
 
 #### 6.2.1 - Variação de prazo
 
@@ -129,7 +129,7 @@ A variação do custo manteve-se abaixo de 0 durante as iterações 1 e 2 indica
 
 Os indices de todas as iterações são apresentados abaixo.
 
-![indices](imagem/custo/indices.png)
+![indices](release1/imagem/custo/indices.png)
 
 #### 6.3.1 - IDC
 

@@ -11,19 +11,19 @@
 
 
 ## Estrutura Analítica do Projeto V3.2
-![EAPV3.1](imagem/eap3.2.png)
+![EAPV3.1](release1/imagem/eap3.2.png)
 
 ## Estrutura Analítica do Projeto V3.1
-![EAPV3.1](imagem/eap3.1.png)
+![EAPV3.1](release1/imagem/eap3.1.png)
 
 ## Estrutura Analítica do Projeto V3.0
-![EAPV3.0](imagem/EAPV3.0.png)
+![EAPV3.0](release1/imagem/EAPV3.0.png)
 
 ## Estrutura Analítica do Projeto V2.0
-![EAPV2.0](imagem/EAPV2.0.png)
+![EAPV2.0](release1/imagem/EAPV2.0.png)
 
 ## Estrutura Analítica do Projeto V1.0
-![EAPV1.0](imagem/EAPV1.0.png)
+![EAPV1.0](release1/imagem/EAPV1.0.png)
 
 ## Estrutura Analítica do Projeto V0.1
-![EAPV0.1](imagem/EAPV0.1.png)
+![EAPV0.1](release1/imagem/EAPV0.1.png)

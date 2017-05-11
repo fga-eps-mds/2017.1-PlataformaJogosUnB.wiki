@@ -14,7 +14,7 @@
 
 ## Release 1
 
-*  [Apresentação da release 1](apresentacao/apresentacao.pdf)
+*  [Apresentação da release 1](release1/apresentacao/apresentacao.pdf)
 *  [Release Notes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Release_notes)
 
 ### MDS

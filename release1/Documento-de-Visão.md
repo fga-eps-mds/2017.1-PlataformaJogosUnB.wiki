@@ -406,7 +406,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 
 ##### 3.7.1 GOG
 
-![GOG.COM](imagem/gog_page.png)
+![GOG.COM](release1/imagem/gog_page.png)
 
 <p align="justify">O GOG.com é uma plataforma de distribuicao digital de jogos e filmes. A plataforma disponibiliza um grande acervo que os usuários podem baixar diretamente nos seus computadores.
 
@@ -414,7 +414,7 @@ Pessoa física ou jurídica(startup's ou não) desejosa de encontrar pessoas par
 
 ##### 3.7.2 Steam
 
-![Steam](imagem/steam_page.png)
+![Steam](release1/imagem/steam_page.png)
 
 <p align="justify">A Steam é uma das maiores plataformas de distribuição digital de jogos digitais em atuação no mercado. Possui uma vasta biblioteca com opções diversas de gêneros, além de proporcionar conectividade entre os usuários para modo de jogo em multijogador.
 

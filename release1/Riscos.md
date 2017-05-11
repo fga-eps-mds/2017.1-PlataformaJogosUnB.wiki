@@ -397,7 +397,7 @@ Este documento contém os Riscos levantados no projeto.
 
 Segue abaixo a Estrutura Analítica de Riscos definida pela equipe de Gerência.
 
-![EAR](imagem/ear.png)
+![EAR](release1/imagem/ear.png)
 
 ## 4. SWOT
 

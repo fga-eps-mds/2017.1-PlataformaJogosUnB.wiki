@@ -18,7 +18,7 @@
 - **Pós-condição:** Usuário fez login no sistema.
 - **Dados:** Nome de usuário e senha.
 
-![TC 01 - UC 03](imagem/tc01uc03.png)
+![TC 01 - UC 03](release1/imagem/tc01uc03.png)
 
 #### 1.2 TC02 - Usuário informou dados válidos, mas não está cadastrado no sistema
 
@@ -27,7 +27,7 @@
 - **Pós-condição:** Mensagem de erro informando que os dados não constam no banco de dados.
 - **Dados:** Nome de usuário e senha.
 
-![TC 02 - UC 03](imagem/tc02uc03.png)
+![TC 02 - UC 03](release1/imagem/tc02uc03.png)
 
 #### 1.3 TC03 - Campo "Nome de usuário" em branco
 
@@ -36,7 +36,7 @@
 - **Pós-condição:** Mensagem de erro informando que o campo está em branco.
 - **Dados:** Nome de usuário.
 
-![TC 03 - UC 03](imagem/tc03uc03.png)
+![TC 03 - UC 03](release1/imagem/tc03uc03.png)
 
 #### 1.4 TC04 - Campo "Nome de usuário" inválido
 
@@ -45,7 +45,7 @@
 - **Pós-condição:** Mensagem de erro informando que o campo ‘Nome de usuário’ está em formato inválido.
 - **Dados:** Nome de usuário.
 
-![TC 04 - UC 03](imagem/tc04uc03.png)
+![TC 04 - UC 03](release1/imagem/tc04uc03.png)
 
 #### 1.5 TC05 - Campo "senha" em branco
 
@@ -54,7 +54,7 @@
 - **Pós-condição:** Mensagem de erro informando que o campo está em branco.
 - **Dados:** Senha.
 
-![TC 05 - UC 03](imagem/tc05uc03.png)
+![TC 05 - UC 03](release1/imagem/tc05uc03.png)
 
 #### 1.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
 
@@ -63,7 +63,7 @@
 - **Pós-condição:** Mensagem de erro informando que a senha está errada.
 - **Dados:** Nome de usuário e senha.
 
-![TC 06 - UC 03](imagem/tc06uc03.png)
+![TC 06 - UC 03](release1/imagem/tc06uc03.png)
 
 -------------------------------------------------------------
 
@@ -77,7 +77,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 01 - UC 12](imagem/tc01uc12.png)
+![TC 01 - UC 12](release1/imagem/tc01uc12.png)
 
 #### 2.2 TC02 - Campo 'Platforms' vazio
 
@@ -87,7 +87,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 02 - UC 12](imagem/tc02uc12.png)
+![TC 02 - UC 12](release1/imagem/tc02uc12.png)
 
 #### 2.3 TC03 - Campo 'Platform name' vazio
 
@@ -97,7 +97,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 03 - UC 12](imagem/tc03uc12.png)
+![TC 03 - UC 12](release1/imagem/tc03uc12.png)
 
 #### 2.4 TC04 - Campo 'Platform icon' vazio
 
@@ -108,7 +108,7 @@
 - **Resultados:** Não se aplica.
 
 
-![TC 04 - UC 12](imagem/tc04uc12.png)
+![TC 04 - UC 12](release1/imagem/tc04uc12.png)
 
 #### 2.5 TC05 - Adicionar outro(a) Package
 
@@ -118,7 +118,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 05 - UC 12](imagem/tc05uc12.png)
+![TC 05 - UC 12](release1/imagem/tc05uc12.png)
 
 -------------------------------------------------------------
 
@@ -132,7 +132,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 01 - UC 13](imagem/tc01uc13.png)
+![TC 01 - UC 13](release1/imagem/tc01uc13.png)
 
 #### 3.2 TC02 - Adicionar outro(a) imagem
 
@@ -142,7 +142,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 02 - UC 13](imagem/tc02uc13.png)
+![TC 02 - UC 13](release1/imagem/tc02uc13.png)
 
 #### 3.3 TC03 - Adicionar outro(a) video
 
@@ -152,7 +152,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 03 - UC 13](imagem/tc03uc13.png)
+![TC 03 - UC 13](release1/imagem/tc03uc13.png)
 
 #### 3.4 TC04 - Adicionar outro(a) soundtrack
 
@@ -162,10 +162,10 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 04 - UC 13](imagem/tc04uc13.png)
+![TC 04 - UC 13](release1/imagem/tc04uc13.png)
 
 #### 3.5 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 05 - UC 13](imagem/tc01uc03.png)
+![TC 05 - UC 13](release1/imagem/tc01uc03.png)
 
 -------------------------------------------------------------
 
@@ -179,7 +179,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 01 - UC 12](imagem/tc01uc12.png)
+![TC 01 - UC 12](release1/imagem/tc01uc12.png)
 
 #### 4.2 TC02 - Usuário informou dados válidos, mas não está cadastrado no sistema
 
@@ -189,7 +189,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 02 - UC 12](imagem/tc02uc12.png)
+![TC 02 - UC 12](release1/imagem/tc02uc12.png)
 
 #### 4.3 TC03 - Campo "Nome de usuário" em branco
 
@@ -200,7 +200,7 @@
 - **Resultados:** Não se aplica.
 
 
-![TC 03 - UC 12](imagem/tc03uc12.png)
+![TC 03 - UC 12](release1/imagem/tc03uc12.png)
 
 #### 4.4 TC04 - Campo "Nome de usuário" inválido
 
@@ -210,7 +210,7 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 04 - UC 12](imagem/tc04uc12.png)
+![TC 04 - UC 12](release1/imagem/tc04uc12.png)
 
 #### 4.5 TC05 - Campo "senha" em branco
 
@@ -220,10 +220,10 @@
 - **Dados necessários:** Não se aplica.
 - **Resultados:** Não se aplica.
 
-![TC 05 - UC 12](imagem/tc01uc12.png)
+![TC 05 - UC 12](release1/imagem/tc01uc12.png)
 
 #### 4.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 06 - UC 12](imagem/tc01uc12.png)
+![TC 06 - UC 12](release1/imagem/tc01uc12.png)
 
 -------------------------------------------------------------
 
@@ -236,7 +236,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de adicionar o usuário.
 - **Dados necessários:** Login e senha do usuário(administrador).
 
-![TC 01 - UC 01](imagem/tc-uc01/tc01.png)
+![TC 01 - UC 01](release1/imagem/tc-uc01/tc01.png)
 
 #### 5.2 TC02 - Campo 'Usuário' vazio
 
@@ -245,7 +245,7 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo esta vázio.
 - **Dados necessários:** Não se aplica.
 
-![TC 02 - UC 01](imagem/tc-uc01/tc02.png)
+![TC 02 - UC 01](release1/imagem/tc-uc01/tc02.png)
 
 #### 5.3 TC03 - Campo 'Usuário' inválido
 
@@ -254,7 +254,7 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo 'Usuário' contém caracteres inválidos e a ação não será realizada.
 - **Dados necessários:** Caracteres especiais.
 
-![TC 03 - UC 01](imagem/tc-uc01/tc03.png)
+![TC 03 - UC 01](release1/imagem/tc-uc01/tc03.png)
 
 #### 5.4 TC04 - Campo 'Senha' vazio
 
@@ -263,7 +263,7 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo esta vázio.
 - **Dados necessários:** Caracteres especiais.
 
-![TC 04 - UC 01](imagem/tc-uc01/tc04.png)
+![TC 04 - UC 01](release1/imagem/tc-uc01/tc04.png)
 
 #### 5.5 TC05 - Campo 'Senha' inválido
 
@@ -272,8 +272,8 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo esta preenchido com uma senha relacionada aos dados pessoais ou com menos de 8 caracteres ou com só com numeros.
 - **Dados necessários:** Uma senha relacionada com as informações pessoais ou com menos de 8 caracteres ou só com números e preencher o campo 'Confirmação de senha' com a mesma senha do campo em questão.
 
-![TC 05 - UC 01](imagem/tc-uc01/tc05.png)</br>
-![TC 05_2 - UC 01](imagem/tc-uc01/tc05-2.png)
+![TC 05 - UC 01](release1/imagem/tc-uc01/tc05.png)</br>
+![TC 05_2 - UC 01](release1/imagem/tc-uc01/tc05-2.png)
 
 #### 5.6 TC06 - Campo 'Confirmação de senha' vazio
 
@@ -282,7 +282,7 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo esta vázio.
 - **Dados necessários:** Não se aplica.
 
-![TC 06 - UC 01](imagem/tc-uc01/tc06.png)
+![TC 06 - UC 01](release1/imagem/tc-uc01/tc06.png)
 
 #### 5.7 TC07 - Campo 'Confirmação de senha' inválido
 
@@ -291,7 +291,7 @@
 - **Pós-condições:** O sistema apresentará uma mensagem de que o campo esta preenchido com uma senha diferente do campo 'Senha'.
 - **Dados necessários:** Uma senha diferente do campo 'Senha' e a senha do campo 'Senha'.
 
-![TC 07 - UC 01](imagem/tc-uc01/tc06.png)
+![TC 07 - UC 01](release1/imagem/tc-uc01/tc06.png)
 
 #### 5.8 TC08 - Botão 'Salvar' usuários
 
@@ -300,7 +300,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de editar usuário e retornar uma mensagem de que o usuário foi criado com sucesso.
 - **Dados necessários:** Login e senha do usuário do administrador e senha do usuário que esta sendo criado.
 
-![TC 08 - UC 01](imagem/tc-uc01/tc08.png)
+![TC 08 - UC 01](release1/imagem/tc-uc01/tc08.png)
 
 #### 5.9 TC09 - Campo 'Primeiro Nome' do usuário
 
@@ -309,7 +309,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Primeiro nome' inserido.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 09 - UC 01](imagem/tc-uc01/tc09.png)
+![TC 09 - UC 01](release1/imagem/tc-uc01/tc09.png)
 
 #### 5.10 TC10 - Campo 'Ultimo nome' do usuário & TC11 - Campo 'Endereço de email atual' do usuário
 
@@ -327,7 +327,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Endereço de email atual' inserido.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 10 & 11 - UC 01](imagem/tc-uc01/tc10-11.png)
+![TC 10 & 11 - UC 01](release1/imagem/tc-uc01/tc10-11.png)
 
 #### 5.11 TC12 - Campo 'Grupos' atrela o tipo de grupo que usuário seleciona
 
@@ -336,7 +336,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário no grupo selecionado na parte do filtro 'Por grupos' quando se clica nesse filtro.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 12 - UC 01](imagem/tc-uc01/tc15.png)
+![TC 12 - UC 01](release1/imagem/tc-uc01/tc15.png)
 
 #### 5.12 TC13 - Campo 'Permissões do usuário' atrela a atribuição ao usuário
 
@@ -345,7 +345,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e poderá fazer as edições no sistema de acordo as opções selecionadas.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 13 - UC 01](imagem/tc-uc01/tc16.png)
+![TC 13 - UC 01](release1/imagem/tc-uc01/tc16.png)
 
 #### 5.13 TC14 - Botão 'Apagar' redireciona para a página de apagar o usuário
 
@@ -354,7 +354,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de confirmar exclusão.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 14 - UC 01](imagem/tc-uc01/tc17.png)
+![TC 14 - UC 01](release1/imagem/tc-uc01/tc17.png)
 
 #### 5.14 TC15 - Botão 'Sim, tenho certeza' apaga o usuário
 
@@ -363,7 +363,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de listar usuários e o usuário terá sido apagado.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 15 - UC 01](imagem/tc-uc01/tc18.png)
+![TC 15 - UC 01](release1/imagem/tc-uc01/tc18.png)
 
 #### 5.15 TC16 - Botão 'Não, me leve de volta' volta para a página do usuário
 
@@ -372,7 +372,7 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de editar usuários.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 16 - UC 01](imagem/tc-uc01/tc19.png)
+![TC 16 - UC 01](release1/imagem/tc-uc01/tc19.png)
 
 #### 5.16 TC17 - Botão 'Modificar' vai para a página de editar usuários
 
@@ -381,55 +381,55 @@
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de editar usuários.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 17 - UC 01](imagem/tc-uc01/tc20.png)
+![TC 17 - UC 01](release1/imagem/tc-uc01/tc20.png)
 
 -------------------------------------------------------------
 
 ### 6. Execução de Teste: UC05 Visualizar Jogo
 
 #### 6.1 TC01 - Visualizar página principal
-![TC 01 - UC 05](imagem/tc-uc05/tc01uc05.png)
+![TC 01 - UC 05](release1/imagem/tc-uc05/tc01uc05.png)
 
 #### 6.2 TC02 - Visualizar página principal com resolução inferior.
-![TC 02 - UC 05](imagem/tc-uc05/tc02uc05.png)
+![TC 02 - UC 05](release1/imagem/tc-uc05/tc02uc05.png)
 
 #### 6.3 TC03 - Visualizar página do jogo através da página principal.
-![TC 03 - UC 05](imagem/tc-uc05/tc03uc05.png)
+![TC 03 - UC 05](release1/imagem/tc-uc05/tc03uc05.png)
 
 #### 6.4 TC04 - Visualizar página do jogo através da URL.
-![TC 04 - UC 05](imagem/tc-uc05/tc04uc05.png)
+![TC 04 - UC 05](release1/imagem/tc-uc05/tc04uc05.png)
 
 #### 6.5 TC05 - Visualizar página do jogo através da página com a lista dos jogos.
-![TC 05 - UC 05](imagem/tc-uc05/tc05uc05.png)
+![TC 05 - UC 05](release1/imagem/tc-uc05/tc05uc05.png)
 
 #### 6.5 TC06 - Visualizar página do jogo com resolução inferior.
-![TC 06 - UC 05](imagem/tc-uc05/tc06uc05.png)
+![TC 06 - UC 05](release1/imagem/tc-uc05/tc06uc05.png)
 
 #### 6.5 TC07 - Visualizar página com lista dos jogos através de URL.
-![TC 07 - UC 05](imagem/tc-uc05/tc07uc05.png)
+![TC 07 - UC 05](release1/imagem/tc-uc05/tc07uc05.png)
 
 #### 6.5 TC08 - Visualizar página com lista dos jogos através da página principal.
-![TC 08 - UC 05](imagem/tc-uc05/tc08uc05.png)
+![TC 08 - UC 05](release1/imagem/tc-uc05/tc08uc05.png)
 
 #### 6.5 TC09 - Visualizar página com lista dos jogos com resolução inferior.
-![TC 09 - UC 05](imagem/tc-uc05/tc09uc05.png)
+![TC 09 - UC 05](release1/imagem/tc-uc05/tc09uc05.png)
 
 -------------------------------------------------------------
 
 ### 7. Execução de Teste: UC05 Baixar Jogo
 
 #### 7.1 TC01 - Clicar no botão de download para o sistema Windows
-![TC 01 - UC 09](imagem/tc-uc09/tc01uc09.png)
+![TC 01 - UC 09](release1/imagem/tc-uc09/tc01uc09.png)
 
 #### 7.2 TC02 - Clicar no botão de download para o sistema Linux
-![TC 02 - UC 09](imagem/tc-uc09/tc02uc09.png)
+![TC 02 - UC 09](release1/imagem/tc-uc09/tc02uc09.png)
 
 #### 7.3 TC03 - Clicar no botão de download para o sistema MacOS
-![TC 03 - UC 09](imagem/tc-uc09/tc03uc09.png)
+![TC 03 - UC 09](release1/imagem/tc-uc09/tc03uc09.png)
 
 #### 7.4 TC04 - Clicar no botão salvar na janela de destino do download
-![TC 04 - UC 09](imagem/tc-uc09/tc04uc09.png)
+![TC 04 - UC 09](release1/imagem/tc-uc09/tc04uc09.png)
 
 #### 7.5 TC05 - Clicar no botão cancelar na janela de destino do download
-![TC 05 - UC 09](imagem/tc-uc09/tc05uc09.png)
+![TC 05 - UC 09](release1/imagem/tc-uc09/tc05uc09.png)
 -------------------------------------------------------------

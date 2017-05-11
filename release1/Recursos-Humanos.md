@@ -113,19 +113,19 @@ O quadro de conhecimento dos membros atual pode ser visto na imagem abaixo.
 
 ### 5.1.1. Início do projeto
 
-![Conhecimentos](imagem/conhecimento/conhecimento1.png)
+![Conhecimentos](release1/imagem/conhecimento/conhecimento1.png)
 
 ### 5.1.2 Primeira iteração
 
-![Conhecimentos](imagem/conhecimento/conhecimento2.png)
+![Conhecimentos](release1/imagem/conhecimento/conhecimento2.png)
 
 ### 5.1.3. Segunda iteração
 
-![Conhecimentos](imagem/conhecimento/conhecimento3.png)
+![Conhecimentos](release1/imagem/conhecimento/conhecimento3.png)
 
 ### 5.1.4. Terceira iteração
 
-![Conhecimentos](imagem/conhecimento/conhecimento4.png)
+![Conhecimentos](release1/imagem/conhecimento/conhecimento4.png)
 
 ### 5.2 Interpretação
 

@@ -69,7 +69,7 @@ O MTV separa o projeto estruturalmente em três partes:
 - Template
 - View  
 
-![Arquitetura MVT](imagem/arquiteturaMVT.png)
+![Arquitetura MVT](release1/imagem/arquiteturaMVT.png)
 <center> <strong>Imagem 1 - </strong> Diagrama do funcionamento do MTV </center>
 <center> Fonte: Fundamentos de Django: Mini curso gratuito </center>
 
@@ -112,7 +112,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 #### 4.2 Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](imagem/DiagramaDeCaso.png)
+![Diagrama de Casos de Uso](release1/imagem/DiagramaDeCaso.png)
 <center> <strong>Imagem 2 - </strong> Diagrama de
  Casos de Uso </center>
 
@@ -146,7 +146,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-![Diagrama de Pacotes](imagem/class_diagram.png)
+![Diagrama de Pacotes](release1/imagem/class_diagram.png)
 <center><strong>Imagem 4 - </strong> Diagrama de pacotes </center>
 
 ### 6. Visão de Implementação
@@ -156,7 +156,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 <p align="justify">Como dito anteriormente, será adotado um sistema de arquitetura em camadas, especificamente o MTV (Model, Template, View), própria do framework Django, mas que segue, basicamente, o mesmo padrão do sistema MVC. A separação por camadas, que tal arquitetura propõe, tem por objetivo o desacoplamento da lógica entre elas, de forma que se tornem independentes, no sentido de que cada uma delas pode ser modificada sem alterar o funcionamento das outras. Além disso, essa arquitetura também facilita a modularidade do sistema.
 Na arquitetura MTV, o próprio framework é quem funciona como controlador da arquitetura MTV. Dessa forma, o mesmo se torna responsável pelo funcionamento do sistema. Além de models, templates e views, o framework Django também possui o URL Dispatcher, os middlewares e os handlers, que são tratados como “Controllers”, conforme esquematizado nas imagens abaixo.
 
-![Diagrama de Pacotes](imagem/implementation-image.png)<br>
+![Diagrama de Pacotes](release1/imagem/implementation-image.png)<br>
 <strong>Imagem 5 - </strong> Arquitetura MTV do Django<br>
 Fonte: http://blog.chattyhive.com/wp-content/uploads/2014/01/Django_mvc.png
 

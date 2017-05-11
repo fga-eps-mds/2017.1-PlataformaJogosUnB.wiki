@@ -25,26 +25,26 @@ Segue abaixo a interpretação de cada indicador.
 ### 1.1. GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
  
-![Imagem1](imagem/code_climate_iteracao3.png)
+![Imagem1](release1/imagem/code_climate_iteracao3.png)
 
 De acordo com o apresentado na imagem, e o que foi definido no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Pratical-Software-Measurement), o código apresentado possui uma qualidade péssima, ou seja, há necessidade urgente de refatoração de código na segunda release.
 
 #### 1.1.1. Classes críticas
 
-![Imagem1](imagem/gpa/classes_nivel_D_iteracao3.png)
+![Imagem1](release1/imagem/gpa/classes_nivel_D_iteracao3.png)
 
 O maior problema apresentado, é a quantidade de duplicação de código dos arquivos, sendo que na classe models.py, as duplicações são decorrentes da definição dos atributos e validações, e devem ser desconsideradas.
 
 #### 1.1.2. Classes que precisão de atenção
 
-![Imagem1](imagem/gpa/classes_niveis_CB_iteracao3.png)
+![Imagem1](release1/imagem/gpa/classes_niveis_CB_iteracao3.png)
 
 
 ### 1.2. Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico de [commits do github](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors), ou é possível ver na planilha de [métricas](https://docs.google.com/spreadsheets/d/1PsqZxdYStxG3uZz5lAqHH5177M88flNq3TIN_qVXiMo/edit#gid=0786), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/ma/ad.png)
+![addrm](release1/imagem/ma/ad.png)
 
 Para as porcentagens de colaboração, percebe-se que de acordo com a razão de contribuição, houveram muito mais casos em que os membros adicionaram linhas de código, ao invés de removê-las. Isto pode se explicar pelo fato de ser a primeira entrega e muitas funcionalidades novas foram implementadas, sem necessidade de remover as linhas.
 
@@ -75,23 +75,23 @@ A execução dos testes manuais podem ser checadas no [Relatório de testes](htt
 
 Na imagem abaixo é possível notar que a cobertura total do sistema sofreu um incremento de 37.4% para 71.429% do total do sistema. Esse avanço é muito bom para dar segurança aos desenvolvedores nas próximas iterções com foco em refatoração.
 
-![Imagem1](imagem/coveralls/coveralls1.png)
+![Imagem1](release1/imagem/coveralls/coveralls1.png)
 
 #### 1.3.2 Cobertura individual por arquivos
 
 Nas 3 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
-![Imagem2](imagem/coveralls/coveralls2.png)
+![Imagem2](release1/imagem/coveralls/coveralls2.png)
 
-![Imagem3](imagem/coveralls/coveralls3.png)
+![Imagem3](release1/imagem/coveralls/coveralls3.png)
 
-![Imagem4](imagem/coveralls/coveralls4.png)
+![Imagem4](release1/imagem/coveralls/coveralls4.png)
 
 #### 1.3.3 Histórico de builds
 
 Nesta imagem é possível checar a cobertura de códico de acordo com o histórico de Builds (incrementos na branch 'devel') do Software.
 
-![Imagem5](imagem/coveralls/coveralls5.png)
+![Imagem5](release1/imagem/coveralls/coveralls5.png)
 
 Em resumo é possível perceber que  mais da metade da aplicação possui cobertura de testes automatizados, e as funcionalidades que ainda não possuem testes automatizados foram validadas de forma manual, como é possível notar no artefato de relatório de testes.
 
@@ -101,7 +101,7 @@ Mesmo com o objetivo de 90% de cobertura não sendo alcançado, os testes foram 
 
 Como todos os casos de uso sofreram *merge* numa branch chamada de integrantions, todos as builds relativas a integração contínua não foram realizadas diretamente na devel. Por conta disso, houveram apenas 3 builds na branch devel em que todas passaram e nenhum merge na branch master. Como todas a branchs passaram, foram encontrados 0 erros na folha de estilo. Segue abaixo a imagem do resumo das builds
 
-![Integração contínua](imagem/deploys.png)
+![Integração contínua](release1/imagem/deploys.png)
 
 ## 2. Conclusões
 

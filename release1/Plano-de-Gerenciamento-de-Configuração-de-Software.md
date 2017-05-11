@@ -79,7 +79,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos pontos de entrega, será aberto um "Pull Request" da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
 
-![Política de Branch](imagem/politica_de_branch.png)
+![Política de Branch](release1/imagem/politica_de_branch.png)
 
 ### 4.3 - Utilização das Branches
 

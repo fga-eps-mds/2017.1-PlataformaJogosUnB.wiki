@@ -17,40 +17,40 @@ O protótipo de alta fidelidade foi produzido em django. Foram elaboradas as pá
 <p align:"justify">
 Essa é a tela principal da aplicação. Nela o usuário terá acesso a uma barra superior de navegação, onde poderá acessar outras áreas, a um carrossel com imagens de alguns jogos em destaque e a uma lista reduzida de jogos que a aplicação contém. Nessa versão utilizamos somente html/css e algumas bibliotecas, sem a integração com o django/banco de dados.</p>
 
-![Index](imagem/prototipo-index-corel.png)
+![Index](release1/imagem/prototipo-index-corel.png)
 
 
 #### Index versão 2.0 (Atual)
 <p align:"justify">
 Essa é a tela principal da aplicação. Nela o usuário terá acesso a uma barra superior de navegação, onde poderá acessar outras áreas, a um carrossel com imagens de alguns jogos em destaque e a uma lista reduzida de jogos que a aplicação contém.</p>
 
-![Index](imagem/prototipo-index.png)
+![Index](release1/imagem/prototipo-index.png)
 
 #### Visualizar Lista de Jogos
 <p align:"justify">
 Essa tela mostra e permite ao usuário acesso a todos os jogos que a aplicação contém em sua base de dados. Ela permite uma navegação mais fácil, pois apresenta uma maior quantidade de jogos do que a tela inicial da aplicação e permite navegação por todos os jogos. Ela é acessada ao se clicar em 'Jogos', na barra superior.</p>
 
-![Show](imagem/prototipo-jogos.png)
+![Show](release1/imagem/prototipo-jogos.png)
 
 #### Visualizar Detalhes de Jogo versão 1.0 (Antiga)
 <p align:"justify">
 Nesta tela o usuário poderá visualizar as informações específicas de um jogo como: descrição, data de lançamento, tamanho, equipe de desenvolvimento, gênero e prêmios que o jogo ganhou. O usuario tambem podera comentar,baixar o jogo, baixar imagens/trilha sonora e reportar bug do jogo através de botões de fácil acesso e de forma intuitiva. Ela é acessada ao se clicar na foto de um jogo.</p>
 
-![Show](imagem/prototipo-detalhe-corel.png)
+![Show](release1/imagem/prototipo-detalhe-corel.png)
 
 #### Visualizar Detalhes de Jogo versão 2.0 (Atual)
 <p align:"justify">
 Nesta tela o usuário poderá visualizar as informações específicas de um jogo como: descrição, data de lançamento, tamanho, equipe de desenvolvimento, gênero e prêmios que o jogo ganhou. O usuario tambem podera comentar,baixar o jogo, baixar imagens/trilha sonora e reportar bug do jogo através de botões de fácil acesso e de forma intuitiva. Ela é acessada ao se clicar na foto de um jogo. Essa versão foi desenvolvida com integração ao django.</p>
 
-![Show](imagem/prototipo-detalhe1.png)
+![Show](release1/imagem/prototipo-detalhe1.png)
 
-![Show](imagem/prototipo-detalhe2.png)
+![Show](release1/imagem/prototipo-detalhe2.png)
 
 #### Visualizar Informações da aplicação
 <p align:"justify">
 Essa tela mostra ao usuário algumas informações à respeito da equipe de desenvolvimento e da aplicação. O usuário pode acessar essa tela clicando no botão 'Sobre', na barra superior.</p>
 
-![Show](imagem/prototipo-sobre.png)
+![Show](release1/imagem/prototipo-sobre.png)
 
 #### Referências
 <p align:"justify">

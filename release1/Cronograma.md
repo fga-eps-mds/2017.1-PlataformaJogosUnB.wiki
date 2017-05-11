@@ -8,8 +8,8 @@
 
 ## Cronograma V2.0
 
-![CronogramaV2.0](imagem/CronogramaV2.0.png)
+![CronogramaV2.0](release1/imagem/CronogramaV2.0.png)
 
 ## Cronograma V1.0
 
-![CronogramaV1.0](imagem/CronogramaV1.0.png)
+![CronogramaV1.0](release1/imagem/CronogramaV1.0.png)

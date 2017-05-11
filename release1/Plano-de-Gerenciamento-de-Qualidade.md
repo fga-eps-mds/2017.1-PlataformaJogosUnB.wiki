@@ -33,7 +33,7 @@ O PSM é um processo de medição dirigido pelos itens críticos dos projetos. E
 
 As atividades desenpenhadas para a garantia da qualidade serão baseadas no processo básico de medição do <i>Pratical Software & Systems Measurement</i> que pode ser visto na imagem abaixo.
 
-![PSM](imagem/psm_process.png)
+![PSM](release1/imagem/psm_process.png)
 
 <center>Figura 1: Processo básico de medição</center>
 

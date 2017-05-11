@@ -23,11 +23,11 @@ Na tabela abaixo são listadas as ferramentas de comunicação escolhidas para a
 
 | Ferramenta | Nome | Descrição | Utilidade |
 | :--------: | :--: | :--------:|:---------:|
-|![Slack](imagem/comunicacao/slack.png)| Slack     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores que possibilita criação de grupos e integração com outras ferramentas. | meio de comunicação rápida entre os *stakeholders* com criação de grupos para desenvolvedores, gestores, desenvolvedores e gestores e um para comunicar com os clientes. |
-|![Gmail](imagem/comunicacao/gmail.png)| Gmail | É um serviço de email multi-plataforma desenvolvido pela Google | permite comunicação formal entre os envolvidos e os clientes. |
-|![googletalk](imagem/comunicacao/google_talk.png)| Google talk | É um chat web exclusivo para comunicação durante a confecção colaborativa de documentos no google drive. | Rápida comunicação durante a elaboração de documentos, sem necessidade de sair da página do documento. |
-|![hangouts](imagem/comunicacao/hangouts.png)| Hangouts   | É um serviço de comunicação de chat e videochamadas em grupo, com possibilidade de compartilhamento de tela. | possibilitar a reunião não presencial com no máximo 10 membros da equipe para discussões e tomadas de decisões. |
-|![github](imagem/comunicacao/github.png)| Github     | É um sourceforge para projetos que usam versionamento git. | garante a comunicação por meio de issues e páginas da wiki que ficarão documentadas no repositório do projeto, bem como futuramente possibilitará a comunicação entre pessoas interessadas em contribuir com o projeto e os mantenedores deste. |
+|![Slack](release1/imagem/comunicacao/slack.png)| Slack     | É uma aplicação de comunicação baseada em núvem para dispositivos móveis e computadores que possibilita criação de grupos e integração com outras ferramentas. | meio de comunicação rápida entre os *stakeholders* com criação de grupos para desenvolvedores, gestores, desenvolvedores e gestores e um para comunicar com os clientes. |
+|![Gmail](release1/imagem/comunicacao/gmail.png)| Gmail | É um serviço de email multi-plataforma desenvolvido pela Google | permite comunicação formal entre os envolvidos e os clientes. |
+|![googletalk](release1/imagem/comunicacao/google_talk.png)| Google talk | É um chat web exclusivo para comunicação durante a confecção colaborativa de documentos no google drive. | Rápida comunicação durante a elaboração de documentos, sem necessidade de sair da página do documento. |
+|![hangouts](release1/imagem/comunicacao/hangouts.png)| Hangouts   | É um serviço de comunicação de chat e videochamadas em grupo, com possibilidade de compartilhamento de tela. | possibilitar a reunião não presencial com no máximo 10 membros da equipe para discussões e tomadas de decisões. |
+|![github](release1/imagem/comunicacao/github.png)| Github     | É um sourceforge para projetos que usam versionamento git. | garante a comunicação por meio de issues e páginas da wiki que ficarão documentadas no repositório do projeto, bem como futuramente possibilitará a comunicação entre pessoas interessadas em contribuir com o projeto e os mantenedores deste. |
 
 ### 2.1 - Não escolhidas
 

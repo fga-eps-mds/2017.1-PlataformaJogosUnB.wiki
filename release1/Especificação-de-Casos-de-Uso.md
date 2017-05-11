@@ -14,7 +14,7 @@
 
 A representação visual dos casos de uso pode ser visualizada no diagrama abaixo:
 
-![Diagrama de Casos de Uso](imagem/DiagramaDeCaso.png)
+![Diagrama de Casos de Uso](release1/imagem/DiagramaDeCaso.png)
 <center> <strong>Imagem 2 - </strong> Diagrama de
  Casos de Uso </center>
 
