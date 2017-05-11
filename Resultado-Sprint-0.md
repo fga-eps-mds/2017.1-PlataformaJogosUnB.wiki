@@ -100,46 +100,28 @@ Os indicadores de colaboração dos membros pode ser visto no gráfico dos segui
 
 É notável que a contribuição dos membros se tornou mas homogênia, porém deve-se buscar melhoria contínua desse aspécto.
 
-### 2.2.3. Garantia do funcionamento
+#### 2.2.4. Garantia do funcionamento
 
-A garantia do funcionamento do sistema foi definida por meio de 2 ferramentas, o **coveralls** e aplicação de [testes de validação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste) de forma manual.
+OS critérios de aceitação foram validados pelo PO e assim apenas as histórias que estavam de acordo com o esperado foram aceitas.
 
-Para uma funcionalidade estar finalizada e validada, os testes autmatizados e/ou a aplicação dos testes manuais devem ser feitos para garantir que o software está com o comportamento esperado.
+#### 2.2.5. Cobertura total do sistema.
 
-A execução dos testes manuais podem ser checadas no [Relatório de testes](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Relat%C3%B3rio-de-Testes). Segue abaixo a descrição das informações geradas pela ferramenta.
+Na imagem abaixo é possível notar que a cobertura total do foi de 71% para 86%% do total do sistema. O objetivo do projeto é ter uma cobertura mínima de 90% de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
-#### 1.3.1 Cobertura total do sistema.
+![Imagem1](imagem/qualidade/cobertura_s0.png)
 
-Na imagem abaixo é possível notar que a cobertura total do sistema sofreu um incremento de 37.4% para 71.429% do total do sistema. Esse avanço é muito bom para dar segurança aos desenvolvedores nas próximas iterções com foco em refatoração.
+#### 2.2.6. Cobertura individual por arquivos
 
-![Imagem1](imagem/coveralls/coveralls1.png)
+Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
-#### 1.3.2 Cobertura individual por arquivos
+![Imagem1](imagem/qualidade/cobertura_1_s0.png)
 
-Nas 3 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
+![Imagem2](imagem/qualidade/cobertura_1_s0.png)
 
-![Imagem2](imagem/coveralls/coveralls2.png)
+#### 2.2.7. Histórico de builds
 
-![Imagem3](imagem/coveralls/coveralls3.png)
+Este indicador não faz mais sentido para o projeto, pois todas as builds na devel foram feitas com sucesso, com o auxílio da integração contínua, todos os integrantes verificam seus status antes de ser aceito o *pull request* dessa forma, as builds na **devel** sempre estão aceitas.
 
-![Imagem4](imagem/coveralls/coveralls4.png)
+### 2.2.8. Maturidade de desenvolvimento
 
-#### 1.3.3 Histórico de builds
-
-Nesta imagem é possível checar a cobertura de códico de acordo com o histórico de Builds (incrementos na branch 'devel') do Software.
-
-![Imagem5](imagem/coveralls/coveralls5.png)
-
-Em resumo é possível perceber que  mais da metade da aplicação possui cobertura de testes automatizados, e as funcionalidades que ainda não possuem testes automatizados foram validadas de forma manual, como é possível notar no artefato de relatório de testes.
-
-Mesmo com o objetivo de 90% de cobertura não sendo alcançado, os testes foram validados e a atividade de incrementar os testes afim de alcançar 90% de cobertura deve ser aplicada.
-
-### 1.4 Maturidade de desenvolvimento
-
-Como todos os casos de uso sofreram *merge* numa branch chamada de integrantions, todos as builds relativas a integração contínua não foram realizadas diretamente na devel. Por conta disso, houveram apenas 3 builds na branch devel em que todas passaram e nenhum merge na branch master. Como todas a branchs passaram, foram encontrados 0 erros na folha de estilo. Segue abaixo a imagem do resumo das builds
-
-![Integração contínua](imagem/deploys.png)
-
-## 2. Conclusões
-
-É possível concluir que a equipe esteve desenvolvendo suas atividades bem e aperfeiçoando os conhecimentos técnicos nas ferramentas disponíveis. As métricas de GPA se mostrou baixa, mas foi devido a problemas na criação de modelos que geraram bastantes duplicações de código. Em relação aos testes, houve um amadurecimento, mas não para toda a equipe pois nem todos os integrantes de MDS puderam executar os testes automatizados, entretanto foi realizado os testes manuais e garantido que o básico das funcionalidades estão em acordância com os requisitos estabelecidos.
+Este indicador não agrega mais informação para o projeto, pelo mesmo motivo do indicador anterior.
