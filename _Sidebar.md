@@ -8,10 +8,17 @@
 * [Metodologia do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
 
 ### Sprints
-#### Sprint 0
+
+----
+Sprint 0
 * [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-0)
 * [Resultado](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Resultado-Sprint-0)
 
+----
+Sprint 1
+* [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-1)
+* [Resultado](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Resultado-Sprint-1)
+----
 ## Release 1
 
 *  [Apresentação da release 1](release1/apresentacao/apresentacao.pdf)

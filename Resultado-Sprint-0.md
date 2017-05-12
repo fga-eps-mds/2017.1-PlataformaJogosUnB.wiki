@@ -62,7 +62,7 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1. GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/qualidade/gpa_s0.png)
+![Imagem1](imagem/sprints/sprint0/gpa.png)
 
 Sabendo que o GPA anterior era de **2.87** e a quantidade de issues era de **22**, é possível notar a evolução da qualidade do código, pois o GPA atual é de **3.57** com apenas **8** issue.
 
@@ -70,13 +70,13 @@ Mesmo com essas melhorias ainda é necessário melhorar a qualidade do código e
 
 #### 2.2.2. Classes críticas
 
-![Imagem1](imagem/gpa/qualidade/classes_criticas_s0.png)
+![Imagem1](imagem/gpa/qualidade/classes_criticas.png)
 
 #### 2.2.3. Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) e [commits do github Front](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB-FrontEnd/graphs/contributors), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/qualidade/adicoes_e_delecoes_s0.png)
+![addrm](imagem/sprints/sprint0/adicoes_e_delecoes.png)
 
 É possível notar que o índice de deleções entre os mebros foi um valor grande, pois nessa Sprint o foco foi na refatoração e qualidade do código, foram apenas utilizadas histórias técnicas.
 
@@ -108,19 +108,21 @@ OS critérios de aceitação foram validados pelo PO e assim apenas as história
 
 Na imagem abaixo é possível notar que a cobertura total do foi de 71% para 86%% do total do sistema. O objetivo do projeto é ter uma cobertura mínima de 90% de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
-![Imagem1](imagem/qualidade/cobertura_s0.png)
+![Imagem1](imagem/sprints/sprint0/cobertura.png)
 
 #### 2.2.6. Cobertura individual por arquivos
 
 Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
-![Imagem1](imagem/qualidade/cobertura_1_s0.png)
+![Imagem1](imagem/sprints/sprint0/cobertura_1.png)
 
-![Imagem2](imagem/qualidade/cobertura_1_s0.png)
+![Imagem2](imagem/sprints/sprint0/cobertura_2.png)
 
 #### 2.2.7. Histórico de builds
 
 Este indicador não faz mais sentido para o projeto, pois todas as builds na devel foram feitas com sucesso, com o auxílio da integração contínua, todos os integrantes verificam seus status antes de ser aceito o *pull request* dessa forma, as builds na **devel** sempre estão aceitas.
+
+![Imagem](imagem/sprints/sprint0/maturidade.png)
 
 ### 2.2.8. Maturidade de desenvolvimento
 

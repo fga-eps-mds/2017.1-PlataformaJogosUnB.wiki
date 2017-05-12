@@ -1,38 +1,19 @@
 ## Sumário
 
-[1. Informações básicas](#1---informações-básicas)
-
-[2. Papéis](#2---papéis)
-
-[3. Pareamento](#3---pareamento)
-
-[4. Histórias planejadas](#4---histórias-planejadas)
-
+1. [Informações básicas](#1---informações-básicas)
+1. [Papéis](#2---papéis)
+1. [Pareamento](#3---pareamento)
+1. [Histórias planejadas](#4---histórias-planejadas)
 
 ## 1 - Informações básicas
 
-<table style="width:100%">
-  <tr>
-    <td align="center"><b>Número da sprint</b></td>
-    <td align="center">0</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Data de início</b></td>
-    <td align="center">29/04/2017</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Data de término</b></td>
-    <td align="center">06/05/2017</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Duração</b></td>
-    <td align="center">7 dias</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Pontos planejados</b></td>
-    <td align="center">33</td>
-  </tr>
-</table>
+| | |
+|:--:|:--:|
+|**Número da sprint**|0|
+|**Data de início**|29/04/2017|
+|**Data de término**|06/05/2017|
+|**Duração**|7 dias|
+|**Pontos planejados**|33|
 
 ## 2 - Papéis
 <!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
@@ -52,14 +33,14 @@
 
 |Papel|Nome|Github|
 |:---:|:--:|:--:|
-|_Product Owner_|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
-|_Scrum Master Time 01_|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+|**Product Owner**|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+|**Scrum Master Time 01**|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
 |Desenvolvedor Time 01|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-|Desenvolvedora Time 01|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Desenvolvedor Time 01|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Desenvolvedor Time 01|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
 |Desenvolvedor Time 01|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
 |Desenvolvedor Time 01|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-|Desenvolvedor Time 01|Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-|_Scrum Master Time 02_|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
+|**Scrum Master Time 02**|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
 |Desenvolvedor Time 02|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
 |Desenvolvedor Time 02|João Robson|[@joaorobson](https://github.com/joaorobson)|
 |Desenvolvedor Time 02|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
@@ -68,7 +49,7 @@
 
 ## 3 - Pareamento
 
-![pareamento0](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/imagem/sprints/sprint0/pareamento0.jpg)
+![pareamento](imagem/sprints/sprint0/pareamento.jpg)
 
 ## 4 - Histórias planejadas
 
