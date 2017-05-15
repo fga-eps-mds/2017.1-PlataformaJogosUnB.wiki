@@ -26,9 +26,25 @@ Uma história de usuário está aceita quando as seguintes atividades forem fina
 
 > Caso alguma das atividades definidas pela equipe não seja finalizada, uma justificativa deve ser feita para efetuar a validação da História de Usuário.
 
-## 3 - Estrutura dos requisitos
+## 3 - Requisitos do projeto
 
-Seguiremos a seguinte estrutura de Épicos, história de usuários e issues. Sendo issues mapeadas como as tasks das histórias de usuários.
+Seguiremos a seguinte estrutura de Épicos e Histórias de usuário para representar as funcionalidades. Serão usados marcos temporais para cada sprint. E as issues serão utilizadas como ferramentas para reporte de defeitos e melhorias.
+
+### 3.1 - Epics
+
+* Busca de jogos: O usuário poderá buscar de diferentes maneiras os jogos que tem interesse
+* Informações de jogos: O usuário poderá ver todas as informações dos jogos cadastradas por um administrador ou geradas por um outro usuário na própria plataforma. Se necessário, o administrador pode remover a visualização de um jogo.
+* Bugs: A plataforma fará submissões de bugs no repositório oficial do jogo no github dos problemas reportados pelos usuários.
+* Mídias: Serão disponibilizadas mídias dos jogos, de forma que o usuário consiga ver fotos do jogo, bem como sua arte, trilha sonora e afins.
+* Comentários e avaliações: Será feito uso de sistemas externos para autenticação que possibilitem comentários e avaliações na plataforma.
+
+### 3.2 - User Histories
+
+
+
+### 3.3 - Issues
+
+Não há no momento.
 
 ## Quadro de conhecimento inicial
 

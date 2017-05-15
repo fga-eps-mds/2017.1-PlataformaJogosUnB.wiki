@@ -60,7 +60,7 @@ Como nesta *sprint* foi definido apenas 1 Scrum Master, não houve a necessidade
 
 O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-0#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
 
-![pareamento](imagem/sprints/sprint1/pareamento.jpg)
+![pareamento](imagem/sprints/sprint1/pareamento.png)
 
 ## 4 - Histórias planejadas
 

@@ -2,11 +2,21 @@
 
 1. [Indicadores de qualidade do processo](#1---indicadores-de-qualidade-do-processo)
     1. [Status das histórias](#1.1---Status-das-histórias)
-    1. [Burndown](#1.2---burndown)
-    1. [Velocity](#1.3---velocity)
-    1. [Quadro de conhecimentos](#1.4---quadro-de-conhecimentos)
-    1. [Retrospectiva](#1.5---retrospectiva)
+    1. [Burndown](#12---burndown)
+    1. [Velocity](#13---velocity)
+    1. [Quadro de conhecimentos](#14---quadro-de-conhecimentos)
+    1. [Retrospectiva](#15---retrospectiva)
 1. [Indicadores de qualidade do código](#2---indicadores-de-qualidade-do-código)
+    1. [Introdução](#21---introdução)
+    1. [Indicadores](#22---indicadores)
+        1. [GPA](#221---gpa)
+        1. [Classes críticas](#222---classes-críticas)
+        1. [Colaboração dos membros](#223---colaboração-dos-membros)
+        1. [Garantia do funcionamento](#224---garantia-do-funcionamento)
+        1. [Cobertura total do sistema](#225---cobertura-total-do-sistema)
+        1. [Cobertura individual por arquivos](#226---Cobertura-individual-por-arquivos)
+        1. [Histórico de builds](#227---histórico-de-builds)
+        1. [Maturidade de desenvolviment](#228---maturidade-de-desenvolvimento)
 
 ## 1 - Indicadores de qualidade do processo
 
@@ -49,17 +59,79 @@ O resultado do gráfico deve se a 3 principais fatores:
 
 ### 1.5 - Retrospectiva
 
+<table>
+    <tr>
+      <th>Positivo</th>
+      <th>Negativo</th>
+    </tr>
+    <tr>
+      <td>
+        <table>
+          <tr>
+            <td>Ter 2 Scrum Master</td>
+            <td>Aumento no conhecimento</td>
+          </tr>
+          <tr>
+            <td>Pareamento</td>
+            <td>Lavar roupa suja</td>
+          </tr>
+          <tr>
+            <td>Pareamento</td>
+            <td>Lavar roupa suja</td>
+          </tr>
+        </table>
+      </td>
+      <td>
+        <table>
+          <tr>
+            <td>Falta de conhecimento técnico</td>
+            <td>Falta de conhecimento da metodologia</td>
+          </tr>
+          <tr>
+            <td>Problemas no pareamento</td>
+            <td>Falta de foco em reuniões</td>
+          </tr>
+          <tr>
+            <td>Demora do pull request</td>
+            <td>Falha de comunicação entre as duplas, o Scrum master e o Product Owner</td>
+          </tr>
+          <tr>
+            <td>Falta de comunicação com cliente</td>
+            <td>Demora para começar as histórias</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <th>Melhorias</th>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <table>
+          <tr>
+            <td>Definir duplas de acordo com nível de conhecimento e disponibilidade</td>
+            <td>Melhorar a organização para o desenvolvimento da história</td>
+            <td>Treinamentos</td>
+            <td>Melhorar comunicação do planejamento</td>
+            <td>Aumentar foco durante reuniões</td>
+            <td>Ter mais contato com o cliente</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+</table>
+
 ## 2 - Indicadores de qualidade do código
 
-### 2.1. Introdução
+### 2.1 - Introdução
 
 Este documento contém a interpretação das métricas e indicadores definidos com a metodologia PSM.
 
 Segue abaixo a interpretação de cada indicador.
 
-### 2.2. Indicadores
+### 2.2 - Indicadores
 
-### 2.2.1. GPA
+### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
 ![Imagem1](imagem/sprints/sprint0/gpa.png)
@@ -68,11 +140,11 @@ Sabendo que o GPA anterior era de **2.87** e a quantidade de issues era de **22*
 
 Mesmo com essas melhorias ainda é necessário melhorar a qualidade do código e não adicionar novas issues para o projeto.
 
-#### 2.2.2. Classes críticas
+#### 2.2.2 - Classes críticas
 
-![Imagem1](imagem/gpa/qualidade/classes_criticas.png)
+![Imagem1](imagem/sprints/sprint0/classes_criticas.png)
 
-#### 2.2.3. Colaboração dos membros
+#### 2.2.3 - Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) e [commits do github Front](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB-FrontEnd/graphs/contributors), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
@@ -100,17 +172,17 @@ Os indicadores de colaboração dos membros pode ser visto no gráfico dos segui
 
 É notável que a contribuição dos membros se tornou mas homogênia, porém deve-se buscar melhoria contínua desse aspécto.
 
-#### 2.2.4. Garantia do funcionamento
+#### 2.2.4 - Garantia do funcionamento
 
 OS critérios de aceitação foram validados pelo PO e assim apenas as histórias que estavam de acordo com o esperado foram aceitas.
 
-#### 2.2.5. Cobertura total do sistema.
+#### 2.2.5 - Cobertura total do sistema
 
 Na imagem abaixo é possível notar que a cobertura total do foi de 71% para 86%% do total do sistema. O objetivo do projeto é ter uma cobertura mínima de 90% de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
 ![Imagem1](imagem/sprints/sprint0/cobertura.png)
 
-#### 2.2.6. Cobertura individual por arquivos
+#### 2.2.6 - Cobertura individual por arquivos
 
 Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
@@ -118,12 +190,12 @@ Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em
 
 ![Imagem2](imagem/sprints/sprint0/cobertura_2.png)
 
-#### 2.2.7. Histórico de builds
+#### 2.2.7 - Histórico de builds
 
 Este indicador não faz mais sentido para o projeto, pois todas as builds na devel foram feitas com sucesso, com o auxílio da integração contínua, todos os integrantes verificam seus status antes de ser aceito o *pull request* dessa forma, as builds na **devel** sempre estão aceitas.
 
 ![Imagem](imagem/sprints/sprint0/maturidade.png)
 
-### 2.2.8. Maturidade de desenvolvimento
+### 2.2.8 - Maturidade de desenvolvimento
 
 Este indicador não agrega mais informação para o projeto, pelo mesmo motivo do indicador anterior.
