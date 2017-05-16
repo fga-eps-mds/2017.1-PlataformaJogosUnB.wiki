@@ -6,7 +6,8 @@
     1. [Epics](#31---epics)
     1. [User Histories](#32---user-histories)
     1. [Issues](#33---issues)
-1. [Quadro de conhecimento inicial](#4---Quadro de conhecimento inicial)
+1. [Quadro de conhecimento inicial](#4---quadro-de-conhecimento-inicial)
+
 ## 1 - Planejamento da release
 
 Teremos no total 6 sprints. Começando a primeira dia 29/04 e finalizando a última no dia 20/06.
@@ -60,4 +61,4 @@ Não há no momento.
 
 Este quadro é a *baseline* da equipe em relação ao conhecimento adquirido pelos membros após a release 1.
 
-[ConhecimentoR1](release1/imagem/conhecimento/conhecimento4.png)
+![ConhecimentoR1](release1/imagem/conhecimento/conhecimento4.png)
