@@ -150,39 +150,37 @@ Os indicadores de colaboração dos membros pode ser visto no gráfico dos segui
 
 ![addrm](imagem/sprints/sprint0/adicoes_e_delecoes.png)
 
-É possível notar que o índice de deleções entre os mebros foi um valor grande, pois nessa Sprint o foco foi na refatoração e qualidade do código, foram apenas utilizadas histórias técnicas.
+É possível notar que o índice de deleções entre os mebros foi uma atividade recorrente entre os desenvolvedores, pois nessa Sprint o foco foi na refatoração e qualidade do código, logo foram apenas utilizadas histórias técnicas.
+
+A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signedofby* de cada commit.
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
 |-------------|---------------------|---------------------|
-|Arthur|1,211267606|0,1730|
+|Arthur|1,18|25,83|
 |Artur|0|0|
-|Eduardo|1,50|0,214848144|
-|Ícaro|2,245614035|0,449122807|
-|João|11,08333333|1,583333333|
-|Letícia|1,211267606|0,1730|
-|Marcelo|0,712962963|0,079218107|
-|Matheus|11,08333333|1,583333333|
+|Eduardo|1,50|90,85|
+|Ícaro|2,43|86,75|
+|João|11,08|124,28|
+|Letícia|1,21|22,42|
+|Marcelo|0,71|41,11|
+|Matheus|11,08|124,28|
 |Rafael|0|0|
-|Thiago|0,712962963|0,079218107|
+|Thiago|0,74|42,37|
 |Victor|0|0|
 |Varley|0|0|
-|Vinícius|2,245614035|0,449122807|
+|Vinícius|2,24|74|
 
-É possível perceber que a razão de contribuição e de colaboração da equipe melhorou em relação à [Release1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/medicao_e_analise). Com excessão de 2 membros, João e Mathues, pois as histórias deles exigiu a criação de um novo projeto, dessa forma a adição de linhas foi muito superior ao resto da equipe.
+É possível perceber que a razão de contribuição e de colaboração da equipe melhorou em relação à [Release 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/medicao_e_analise). Com excessão de 2 membros, João e Mathues, pois as histórias deles exigiu a criação de um novo projeto, dessa forma a adição de linhas foi superior ao resto da equipe.
 
-É notável que a contribuição dos membros se tornou mas homogênia, porém deve-se buscar melhoria contínua desse aspécto.
+É notável que a contribuição dos membros se tornou mais homogênia, pois a média de contribuição de **70,21** e com um desvio padrão de **39,42**. Porém deve-se buscar melhoria contínua desse aspécto.
 
-#### 2.2.4 - Garantia do funcionamento
+#### 2.2.4 - Cobertura total do sistema
 
-OS critérios de aceitação foram validados pelo PO e assim apenas as histórias que estavam de acordo com o esperado foram aceitas.
-
-#### 2.2.5 - Cobertura total do sistema
-
-Na imagem abaixo é possível notar que a cobertura total do foi de 71% para 86%% do total do sistema. O objetivo do projeto é ter uma cobertura mínima de 90% de código, logo na próxima Sprint esse alvo deve ser alcançado.
+Na imagem abaixo é possível notar que a cobertura total do foi de **71%** para **86%** do total do sistema. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
 ![Imagem1](imagem/sprints/sprint0/cobertura.png)
 
-#### 2.2.6 - Cobertura individual por arquivos
+#### 2.2.5 - Cobertura individual por arquivos
 
 Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
@@ -190,7 +188,9 @@ Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em
 
 ![Imagem2](imagem/sprints/sprint0/cobertura_2.png)
 
-#### 2.2.7 - Histórico de builds
+De todas as classes do projeto, 10 delas estão em estado crítico de cobertura de testes e 2 em estado médio. É necessário então melhorar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
+
+#### 2.2.6 - Histórico de builds
 
 Este indicador não faz mais sentido para o projeto, pois todas as builds na devel foram feitas com sucesso, com o auxílio da integração contínua, todos os integrantes verificam seus status antes de ser aceito o *pull request* dessa forma, as builds na **devel** sempre estão aceitas.
 
