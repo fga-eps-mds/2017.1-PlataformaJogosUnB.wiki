@@ -43,13 +43,15 @@ Seguiremos a seguinte estrutura de Épicos e Histórias de usuário para represe
 
 ### 3.1 - Epics
 
-* Busca de jogos: O usuário poderá buscar de diferentes maneiras os jogos que tem interesse
-* Informações de jogos: O usuário poderá ver todas as informações dos jogos cadastradas por um administrador ou geradas por um outro usuário na própria plataforma. Se necessário, o administrador pode remover a visualização de um jogo.
-* Bugs: A plataforma fará submissões de bugs no repositório oficial do jogo no github dos problemas reportados pelos usuários.
-* Mídias: Serão disponibilizadas mídias dos jogos, de forma que o usuário consiga ver fotos do jogo, bem como sua arte, trilha sonora e afins.
-* Comentários e avaliações: Será feito uso de sistemas externos para autenticação que possibilitem comentários e avaliações na plataforma.
+* E01 Busca de jogos: O usuário poderá buscar de diferentes maneiras os jogos que tem interesse
+* E02 Informações de jogos: O usuário poderá ver todas as informações dos jogos cadastradas por um administrador ou geradas por um outro usuário na própria plataforma. Se necessário, o administrador pode remover a visualização de um jogo.
+* E03 Bugs: A plataforma fará submissões de bugs no repositório oficial do jogo no github dos problemas reportados pelos usuários.
+* E04 Mídias: Serão disponibilizadas mídias dos jogos, de forma que o usuário consiga ver fotos do jogo, bem como sua arte, trilha sonora e afins.
+* E05 Comentários e avaliações: Será feito uso de sistemas externos para autenticação que possibilitem comentários e avaliações na plataforma.
 
 ### 3.2 - User Histories
+
+Nessa seção, só serão apresentadas as histórias de usuários. Seus respectivos critérios de aceitação e pontos, serão apresentados no planejamento da sprint em que a história for implementada.
 
 Histórias #1 #2 #3 #4 #5 #6
 
