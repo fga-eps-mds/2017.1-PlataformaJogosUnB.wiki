@@ -10,7 +10,7 @@ Os papéis utilizados neste projeto estão representados na tabela abaixo com su
 
 |Papel|Funções|
 |:---:|-------|
-|Scrum Master|<ul><li>Verifica se o pareamento está sendo realizado</li><li>Remove obstacúlos no desenvolvimento</li><li>Comanda os stand ups</li><li>Gerencia commits e branches</li><li>Coleta métricas ao final da sprint</li></ul>
+|Scrum Master|<ul><li>Verifica se o pareamento está sendo realizado</li><li>Remove obstacúlos no desenvolvimento</li><li>Comanda os stand ups</li><li>Gerencia commits e branches</li></ul>
 |Product Owner|<ul><li>Aceita ou rejeita pull request</li><li>Fecha as issues</li><li>Define critérios de aceitação para as histórias</li><li>Define planejamento da sprint</li><li>Faz o burndown e análise do mesmo</li><li>Faz resumo da sprint</li><li>Estabelece contato com a cliente</li><li>Documentar Retrospectiva</li><li>Documentar Revisão</li></ul>|
 |Developers|<ul><li>Desenvolver história com qualidade</li><li>Testar funcionalidade implementada</li></ul>|
 |Quality manager|<ul><li>Manter a qualidade do projeto</li><li>Informar membros de irregularidades que ferem os princípios de qualidade do projeto</li><li>Rodar métricas periodicamente do código</li><li>Cobra commit em que algo deveria ser refatorado mas não foi</li></ul>|
@@ -24,7 +24,7 @@ A equipe realizará diariamente reuniões rápidas de no máximo 15 minutos, par
 * O que está fazendo: relata as atividades desempenhadas no dia e quais são os impedimentos para a conclusão das atividades, relata também o que será feito no restante do dia.
 * O que fará: Um curto planejamento das atividades a serem realizadas após a reunião, indicando os principais passos para a conclusão da atividades e/ou resolver os impedimentos descritos anteriormente.
 
-Há uma dificuldade em conseguir consiliar um horário em que todos os membros estejam presentes para o Daily Meeting e portanto serão utilizados dos recursos de [comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunicação). Os membros que tiverem em tal situação e não conseguirem participar, devem se reportar ao Scrum Master e justificar o motivo da ausência.
+Há uma dificuldade em conseguir conciliar um horário em que todos os membros estejam presentes para o Daily Meeting e portanto serão utilizados dos recursos de [comunicação](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Comunicação). Os membros que tiverem em tal situação e não conseguirem participar, devem se reportar ao Scrum Master e justificar o motivo da ausência.
 
 ### Reunião semanal
 
@@ -48,7 +48,20 @@ A integração contínua é executada automaticamente sempre que uma mudança é
 
 ## Kanban
 
-Para a realização do Kanban no nosso projeto foi utilizada uma ferramenta chamada ZenHub, que se integra com o github e possibilita gerenciar as issues do projeto. O kanban fornecido pela ferramenta vem inicialmente com o _Backlog do Produto_ que a equipe tem para fazer em determinada sprint "_To Do_", o que está sendo feito "_Doing_" na sprint, o que está pronto "_Done_" e issue as "_Closed_" que foram aceitas pelo _PO_.
+Para a realização do Kanban no projeto, foi utilizado uma ferramenta chamada ZenHub, que se integra com o github e possibilita gerenciar as issues do projeto. A equipe modificou as atividades oferecidas inicialmente pelo kanban, tendo como resultado final das atividades em:
+
+|Atividade|Descrição|
+|:-------:|:-------:|
+|New issue|Novas issues que ainda não entraram no backlog da sprint|
+|To do|Issues que entraram no backlog da sprint, mas não foram inicializadas|
+|Environment configuration|Issue travada por problemas na configuração de ambiente|
+|In study|Issue sendo estudada para que seja possível resolver o problema em questão|
+|Doing|Issue sendo codada|
+|PR awaiting approval|Issue esperando que o PO aceite o pull request|
+|Closed|Issue fechada.PO aceitou o pull request|
+
+
+fornecido pela ferramenta vem inicialmente com o _Backlog do Produto_ que a equipe tem para fazer em determinada sprint "_To Do_", o que está sendo feito "_Doing_" na sprint, o que está pronto "_Done_" e issue as "_Closed_" que foram aceitas pelo _PO_.
 
 ## Requisitos
 
