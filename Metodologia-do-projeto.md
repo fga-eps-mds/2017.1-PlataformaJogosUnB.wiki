@@ -60,9 +60,6 @@ Para a realização do Kanban no projeto, foi utilizado uma ferramenta chamada Z
 |PR awaiting approval|Issue esperando que o PO aceite o pull request|
 |Closed|Issue fechada.PO aceitou o pull request|
 
-
-fornecido pela ferramenta vem inicialmente com o _Backlog do Produto_ que a equipe tem para fazer em determinada sprint "_To Do_", o que está sendo feito "_Doing_" na sprint, o que está pronto "_Done_" e issue as "_Closed_" que foram aceitas pelo _PO_.
-
 ## Requisitos
 
 Na metodologia ágil precisa-se, assim como na tradicional, representar os requisitos que foram definidos com os clientes. Para esta representação, serão utilizados épicos, histórias de usuário e issues.
