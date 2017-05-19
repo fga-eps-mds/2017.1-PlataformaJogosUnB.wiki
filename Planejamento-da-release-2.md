@@ -62,7 +62,7 @@ Nessa seção, só serão apresentadas as histórias de usuários, com seu id e 
 * E04 - US21 - Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.
 * E04 - US22 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo
 * US23 - Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.
-* US25 - Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.
+* E07 - US25 - Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.
 * E04 - US26 - Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.
 * E07 - US27 - Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.
 * E06 - US17 - Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.
