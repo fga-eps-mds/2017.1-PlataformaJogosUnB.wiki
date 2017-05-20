@@ -64,15 +64,14 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 ### 4.1 - Sprint anteriores
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 1, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 0](Resultado-Sprint-0), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 2, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 1](Resultado-Sprint-1), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|-|
 |[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|[João Robson](https://github.com/joaorobson) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|5|[Ícaro Pires](https://github.com/icaropires) e [Rafael Bragança](https://github.com/rafaelbrg)|
 |[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|1|-|
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|13|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
+
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|13|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
 
 Mesmo que as dívidas técnicas US17 e US22 não tenham sido atribuidas a uma equipe, elas são dívidas da sprint anterior e devem ser consideradas no burndown.
 
@@ -82,5 +81,7 @@ Mesmo que as dívidas técnicas US17 e US22 não tenham sido atribuidas a uma eq
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/25)|Como um usuário eu gostaria de reportar bugs dos jogos para informar erros aos desenvolvedores.|8|[Matheus Miranda](https://github.com/MatheusMiranda) e [Letícia de Souza](https://github.com/leticiadesouza)|
-|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Como um administrador eu gostaria de gerenciar os gêneros de jogos para categorizá-los e facilitar o usuário de encontrar os jogos que gostam.|3|[Thiagor Pereira](https://github.com/thiagorpereira) e [Eduardo Nunes](https://github.com/eduardonunes2525)|
+|[TS01]()|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|[Marcelo e Letícia|
+|[TS02]()|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
+|[TS03]()|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
+|[TS04]()|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
