@@ -70,9 +70,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 |:-:|:-----:|:----:|:----------:|
 |[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|João Robson e Vinicius Bernardo|
 |[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|3|Victor e Thiago|
-|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)||3|Arthur e Rafael|
-
-Mesmo que as dívidas técnicas US17 e US22 não tenham sido atribuidas a uma equipe, elas são dívidas da sprint anterior e devem ser consideradas no burndown.
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/32)|Como administrador eu gostaria de poder desativar um jogo para ele não seja mais exibido mas continuar existindo. |3|Arthur e Rafael|
 
 ### 4.2 - Novas histórias
 
