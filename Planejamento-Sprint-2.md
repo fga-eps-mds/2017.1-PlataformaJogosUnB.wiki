@@ -52,11 +52,7 @@
 
 ### 2.1 - Mudança Papéis
 
-Diferentemente da [Sprint 1](Planejamento-Sprint-1) em que 
-
-foram definidos 2 Scrum Master que também pareavam com a equipe de desenvolvimento, nesta *sprint* definiu-se apenas 1 Scrum Master dedicado a suas atribuições e adicionou-se o papel do responsável pela garantia da qualidade do produto: Quality Manager.
-
-Como nesta *sprint* foi definido apenas 1 Scrum Master, não houve a necessidade em separar a equipe de desenvolvimento em 2 times, pois todas as duplas de pareamento se comunicarão apenas com ele.
+Diferentemente do ocorrido na [Sprint 1](Planejamento-Sprint-1) o papel de Quality Manager não será dedicado a garantir a qualidade do software coletando as métricas. Entre quarta a sexta, ele irá parear com a equipe ou resolver alguma pendencia da sprint e de sábado a terça(quando as histórias costumam a ser terminadas) ele irá coletar as métricas e garantir a qualidade do software.
 
 ## 3 - Pareamento
 
