@@ -304,59 +304,59 @@
 
 ![TC 10 & 11 - UC 01](release1/imagem/tc-uc01/tc10-11.png)
 
-#### 5.11 TC12 - Campo 'Grupos' atrela o tipo de grupo que usuário seleciona
+#### 5.10 TC10 - Campo 'Grupos' atrela o tipo de grupo que usuário seleciona
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Grupos' altera o valor para o usuário dentro do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário no grupo selecionado na parte do filtro 'Por grupos' quando se clica nesse filtro.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 12 - UC 01](release1/imagem/tc-uc01/tc15.png)
+![TC 11 - UC 01](release1/imagem/tc-uc01/tc15.png)
 
-#### 5.12 TC13 - Campo 'Permissões do usuário' atrela a atribuição ao usuário
+#### 5.11 TC11 - Campo 'Permissões do usuário' atrela a atribuição ao usuário
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Permissões do usuário' altera o valor para o usuário dentro do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários' e clicar em editar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e poderá fazer as edições no sistema de acordo as opções selecionadas.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 13 - UC 01](release1/imagem/tc-uc01/tc16.png)
+![TC 12 - UC 01](release1/imagem/tc-uc01/tc16.png)
 
-#### 5.13 TC14 - Botão 'Apagar' redireciona para a página de apagar o usuário
+#### 5.12 TC12 - Botão 'Apagar' redireciona para a página de apagar o usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Apagar' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de confirmar exclusão.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 14 - UC 01](release1/imagem/tc-uc01/tc17.png)
+![TC 13 - UC 01](release1/imagem/tc-uc01/tc17.png)
 
-#### 5.14 TC15 - Botão 'Sim, tenho certeza' apaga o usuário
+#### 5.13 TC13 - Botão 'Sim, tenho certeza' apaga o usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Sim, tenho certeza' apaga o usuário do sistema.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de listar usuários e o usuário terá sido apagado.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 15 - UC 01](release1/imagem/tc-uc01/tc18.png)
+![TC 14 - UC 01](release1/imagem/tc-uc01/tc18.png)
 
-#### 5.15 TC16 - Botão 'Não, me leve de volta' volta para a página do usuário
+#### 5.14 TC14 - Botão 'Não, me leve de volta' volta para a página do usuário
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Não, me leve de volta' redireciona para a pagina de editar.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em editar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de editar usuários.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 16 - UC 01](release1/imagem/tc-uc01/tc19.png)
+![TC 15 - UC 01](release1/imagem/tc-uc01/tc19.png)
 
-#### 5.16 TC17 - Botão 'Modificar' vai para a página de editar usuários
+#### 5.15 TC15 - Botão 'Modificar' vai para a página de editar usuários
 
 - **Descrição:** Esse caso de teste verifica se o botão 'Modifica' redireciona a página para a lista de editar usuários.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários', clicar em Modificar.
 - **Pós-condições:** O sistema irá redirecionar o usuário para página de editar usuários.
 - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-![TC 17 - UC 01](release1/imagem/tc-uc01/tc20.png)
+![TC 16 - UC 01](release1/imagem/tc-uc01/tc20.png)
 
 -------------------------------------------------------------
 
