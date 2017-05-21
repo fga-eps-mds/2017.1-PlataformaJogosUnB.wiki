@@ -199,7 +199,7 @@
 
 ![TC 03 - UC 12](release1/imagem/tc03uc12.png)
 
-#### 4.4 TC04 - Campo "Nome de usuário" inválido
+#### 4.4 TC04 - Campo "Platform icon" inválido
 
 - **Descrição:** Este caso de teste verifica se o campo 'Platform icon' foi preenchido pelo usuário.
 - **Pré-condições:** O campo ‘Platform icon’ está vazio e alguma ação foi solicitada.
