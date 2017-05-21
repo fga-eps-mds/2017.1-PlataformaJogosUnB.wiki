@@ -209,19 +209,6 @@
 
 ![TC 04 - UC 12](release1/imagem/tc04uc12.png)
 
-#### 4.5 TC05 - Campo "senha" em branco
-
-- **Descrição:** Este caso de teste autoriza a inserção de outra imagem.
-- **Pré-condições:** O campo ‘Package’ está com uma quantidade de submissões insuficiente ao administrador.
-- **Pós-condições:** O sistema apresentará uma nova submissão de 'Package' seguida da anterior.
-- **Dados necessários:** Não se aplica.
-- **Resultados:** Não se aplica.
-
-![TC 05 - UC 12](release1/imagem/tc01uc12.png)
-
-#### 4.6 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 06 - UC 12](release1/imagem/tc01uc12.png)
-
 -------------------------------------------------------------
 
 ### 5. Execução do Teste: UC01 Manter Perfil do administrador
