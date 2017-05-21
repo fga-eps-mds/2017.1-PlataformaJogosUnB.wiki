@@ -178,7 +178,7 @@
 
 ![TC 01 - UC 12](release1/imagem/tc01uc12.png)
 
-#### 4.2 TC02 - Usuário informou dados válidos, mas não está cadastrado no sistema
+#### 4.2 TC02 - Usuário informou dados válidos, mas a plataforma não está cadastrada no sistema
 
 - **Descrição:** Este caso de teste verifica se o campo ‘Platforms’ foi preenchido pelo usuário.
 - **Pré-condições:** O campo ‘Platforms’ está vazio e alguma ação foi solicitada.
@@ -188,7 +188,7 @@
 
 ![TC 02 - UC 12](release1/imagem/tc02uc12.png)
 
-#### 4.3 TC03 - Campo "Nome de usuário" em branco
+#### 4.3 TC03 - Campo "Platform name" em branco
 
 - **Descrição:** Este caso de teste verifica se o campo ‘Platform name’ foi preenchido pelo usuário.
 - **Pré-condições:** O campo ‘Platform name’ está vazio e alguma ação foi solicitada.
