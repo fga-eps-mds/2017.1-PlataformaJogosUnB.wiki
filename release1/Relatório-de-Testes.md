@@ -286,25 +286,16 @@
 
 ![TC 08 - UC 01](release1/imagem/tc-uc01/tc08.png)
 
-#### 5.9 TC09 - Campo 'Primeiro Nome' do usuário
+#### 5.09 TC09 - Campo 'Ultimo nome' do usuário & TC11 - Campo 'Endereço de email atual' do usuário
 
-- **Descrição:** Esse caso de teste verifica se o campo 'Primeiro Nome' esta guardando o que foi inserido.
-- **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
-- **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Primeiro nome' inserido.
-- **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
-
-![TC 09 - UC 01](release1/imagem/tc-uc01/tc09.png)
-
-#### 5.10 TC10 - Campo 'Ultimo nome' do usuário & TC11 - Campo 'Endereço de email atual' do usuário
-
- - TC10
+ - TC09
 
  - **Descrição:** Esse caso de teste verifica se o campo 'Ultimo nome' esta guardando o que foi inserido.
  - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
  - **Pós-condições:** O sistema irá redirecionar o usuário para a página de listar 'Usuários' e aparecerá o Usuário com o 'Ultimo nome' inserido.
  - **Dados necessários:** Login, senha do usuário do administrador e usuário cadastrado.
 
-- TC11
+- TC10
 
 - **Descrição:** Esse caso de teste verifica se o campo 'Endereço de email atual' esta guardando o que foi inserido.
 - **Pré-condições:** Ter o superusuário criado, ter logado na pagina de administração, clicado no botão de adicionar e ter selecionado a opção 'Usuários'.
