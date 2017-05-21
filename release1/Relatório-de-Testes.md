@@ -164,9 +164,6 @@
 
 ![TC 04 - UC 13](release1/imagem/tc04uc13.png)
 
-#### 3.5 TC06 - Nome de usuário cadastrado no sistema, porém a senha está errada
-![TC 05 - UC 13](release1/imagem/tc01uc03.png)
-
 -------------------------------------------------------------
 
 ### 4. Execução do Teste: UC12 Manter Pacote
