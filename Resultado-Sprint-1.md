@@ -184,13 +184,3 @@ Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em
 ![Imagem2](imagem/sprints/sprint0/cobertura_2.png)
 
 De todas as classes do projeto, 10 delas estão em estado crítico de cobertura de testes e 2 em estado médio. É necessário então melhorar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
-
-#### 2.2.6 - Histórico de builds
-
-Este indicador não faz mais sentido para o projeto, pois todas as builds na devel foram feitas com sucesso, com o auxílio da integração contínua, todos os integrantes verificam seus status antes de ser aceito o *pull request* dessa forma, as builds na **devel** sempre estão aceitas.
-
-![Imagem](imagem/sprints/sprint0/maturidade.png)
-
-### 2.2.8 - Maturidade de desenvolvimento
-
-Este indicador não agrega mais informação para o projeto, pelo mesmo motivo do indicador anterior.
