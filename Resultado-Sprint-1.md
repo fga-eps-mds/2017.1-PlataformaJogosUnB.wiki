@@ -131,9 +131,9 @@ O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
 ![Imagem1](imagem/sprints/sprint1/gpa.png)
 
-Sabendo que o GPA anterior era de **2.87** e a quantidade de issues era de **22**, é possível notar a evolução da qualidade do código, pois o GPA atual é de **3.57** com apenas **8** issue.
+Sabendo que o GPA anterior era de **3.57** e a quantidade de issues era de **8**, é possível notar a evolução da qualidade do código, pois o GPA atual é de **4**. O número de issues se manteve equivalente, não por conta da não correção dessas e sim, pelo surgimento de novas na junção dos repositórios o que compreende em sua maioria bibliotecas ou módulos que não são mais necessários.
 
-Mesmo com essas melhorias ainda é necessário melhorar a qualidade do código e não adicionar novas issues para o projeto.
+Mesmo com essas melhorias ainda é necessário dar continuidade a esses avanços e fazer as correções das issues.
 
 #### 2.2.2 - Classes críticas
 
@@ -171,7 +171,7 @@ A tabela a seguir mostra a razão de contribuição e razão de colaboração do
 
 #### 2.2.4 - Cobertura total do sistema
 
-Na imagem abaixo é possível notar que a cobertura total do foi de **71%** para **86%** do total do sistema. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
+Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo minímo de **0.2%** permanecendo assim em **86%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
 ![Imagem](imagem/sprints/sprint1/cobertura.png)
 
