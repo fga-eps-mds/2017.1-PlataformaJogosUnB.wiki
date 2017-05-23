@@ -143,31 +143,29 @@ Mesmo com essas melhorias ainda é necessário dar continuidade a esses avanços
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) e [commits do github Front](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB-FrontEnd/graphs/contributors), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/sprints/sprint1/adicoes_e_delecoes.png)
+![addrm](imagem/sprints/sprint0/adicoes_e_delecoes.png)
 
-É possível notar que o índice de deleções entre os mebros foi uma atividade recorrente entre os desenvolvedores, pois nessa Sprint o foco foi na refatoração e qualidade do código, logo foram apenas utilizadas histórias técnicas.
+É possível notar que o índice de deleções entre os membros foi uma atividade recorrente entre os desenvolvedores, pois nessa Sprint o foco foi na refatoração e qualidade do código, logo foram apenas utilizadas histórias técnicas.
 
 A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signedofby* de cada commit.
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
 |-------------|---------------------|---------------------|
-|Arthur|1,18|25,83|
+|Arthur|0|17,67|
 |Artur|0|0|
-|Eduardo|1,50|90,85|
-|Ícaro|2,43|86,75|
-|João|11,08|124,28|
-|Letícia|1,21|22,42|
-|Marcelo|0,71|41,11|
-|Matheus|11,08|124,28|
-|Rafael|0|0|
-|Thiago|0,74|42,37|
-|Victor|0|0|
-|Varley|0|0|
+|Eduardo|1,50|28,45|
+|Ícaro|2,43|84,08|
+|João|11,08|1|
+|Letícia|1,21|36|
+|Marcelo|0,71|47|
+|Matheus|11,08|90,08|
+|Rafael|0|8,5|
+|Thiago|0,74|34,2|
+|Victor|0|18,25|
+|Varley|0|31,6|
 |Vinícius|2,24|74|
 
-É possível perceber que a razão de contribuição e de colaboração da equipe melhorou em relação à [Release 1](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/medicao_e_analise). Com excessão de 2 membros, João e Mathues, pois as histórias deles exigiu a criação de um novo projeto, dessa forma a adição de linhas foi superior ao resto da equipe.
-
-É notável que a contribuição dos membros se tornou mais homogênia, pois a média de contribuição de **70,21** e com um desvio padrão de **39,42**. Porém deve-se buscar melhoria contínua desse aspécto.
+É possível perceber que a razão de contribuição e de colaboração da equipe não aumentou em relação à sprint 0. Isso deve se ao fato das histórias selecionadas haviam um nível alto de complexidade o que levou maior tempo de estudo e menos tempo de colaboração.
 
 #### 2.2.4 - Cobertura total do sistema
 
