@@ -26,7 +26,7 @@
 |:-:|:----:|:----:|:----------:|
 |[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1||
 |[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Não Concluída|5|Ícaro Pires e Rafael Bragança|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
 |[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1||
 |[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
 
