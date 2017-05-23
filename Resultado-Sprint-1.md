@@ -129,7 +129,7 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/sprints/sprint0/gpa.png)
+![Imagem1](imagem/sprints/sprint1/gpa_s1.png)
 
 Sabendo que o GPA anterior era de **2.87** e a quantidade de issues era de **22**, é possível notar a evolução da qualidade do código, pois o GPA atual é de **3.57** com apenas **8** issue.
 
@@ -181,6 +181,6 @@ Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em
 
 ![Imagem1](imagem/sprints/sprint1/cobertura_1_s1.png)
 
-![Imagem2](imagem/sprints/sprint1/corbetura_1_s2.png)
+![Imagem2](imagem/sprints/sprint1/cobetura_1_s2.png)
 
 De todas as classes do projeto, 10 delas estão em estado crítico de cobertura de testes e 2 em estado médio. É necessário então melhorar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
