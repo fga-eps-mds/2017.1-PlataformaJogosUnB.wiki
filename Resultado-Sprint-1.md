@@ -177,10 +177,10 @@ Na imagem abaixo é possível notar que a cobertura total do sistema teve um acr
 
 #### 2.2.5 - Cobertura individual por arquivos
 
-Nas 2 imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
+Nas imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
 ![Imagem1](imagem/sprints/sprint1/cobertura_1.png)
 
 ![Imagem2](imagem/sprints/sprint1/cobertura_2.png)
 
-De todas as classes do projeto, 10 delas estão em estado crítico de cobertura de testes e 2 em estado médio. É necessário então melhorar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
+De todas as classes do projeto, 6 delas estão em estado crítico de cobertura de testes e 2 em estado médio. Os outros arquivos que não são ***views.py*** e ***apps.py***, que estão marcados de vermelho, são arquivos de configuração ou de comandos para ajudar a equipe de desenvolvimento. Portanto, na sprint2 terá foco em aumentar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
