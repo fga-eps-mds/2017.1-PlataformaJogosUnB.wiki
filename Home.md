@@ -18,7 +18,7 @@
 
 - [ ] Comentar jogos;
 
-- [ ] Relatar bugs;
+- [ X ] Relatar bugs;
 
 - [ ] Ranking de jogos;
 
