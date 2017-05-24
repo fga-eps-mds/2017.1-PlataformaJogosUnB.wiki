@@ -1,0 +1,79 @@
+## Sumário
+
+1. [Informações básicas](#1---informações-básicas)
+1. [Papéis](#2---papéis)
+    1. [Mudança Papéis](#21---mudança-papéis)
+1. [Pareamento](#3---pareamento)
+1. [Histórias planejadas](#4---histórias-planejadas)
+
+
+## 1 - Informações básicas
+
+| | |
+|:--:|:--:|
+|**Número da sprint**|3|
+|**Data de início**|23/05/2017|
+|**Data de término**|30/05/2017|
+|**Duração**|7 dias|
+|**Pontos planejados**|18|
+
+## 2 - Papéis
+<!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+||João Robson|[@joaorobson](https://github.com/joaorobson)|
+||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+-->
+
+|Papel|Nome|Github|
+|:---:|:--:|:--:|
+|**Product Owner**|Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
+|**Scrum Master**|Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
+|**Quality Manager**|Marcelo Herton|[@marcelohpf](https://github.com/marcelohpf)|
+|Desenvolvedor|Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
+|Desenvolvedor|Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
+|Desenvolvedor|Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
+|Desenvolvedor|João Robson|[@joaorobson](https://github.com/joaorobson)|
+|Desenvolvedor|Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
+|Desenvolvedor|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
+|Desenvolvedor|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
+|Desenvolvedor|Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
+|Desenvolvedor|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
+|Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
+
+## 3 - Pareamento
+
+O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-2#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
+
+![pareamento](imagem/sprints/sprint3/pareamento.png)
+
+## 4 - Histórias planejadas
+
+### 4.1 - Sprint anteriores
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 3, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 2](Resultado-Sprint-2), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
+
+|ID|História|Pontos|Responsáveis|
+|:-:|:-----:|:----:|:----------:|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|João Robson e Vinicius Bernardo|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|3|Victor e Thiago|
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/32)|Como administrador eu gostaria de poder desativar um jogo para ele não seja mais exibido mas continuar existindo. |3|Arthur e Rafael|
+
+### 4.2 - Novas histórias
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 1. Foram puxadas e pontuadas as histórias do Backlog de histórias, no qual foram selecionadas histórias de novas funcionalidades e histórias técnicas.
+
+|ID|História|Pontos|Responsáveis|
+|:-:|:-----:|:----:|:----------:|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|[Marcelo e Letícia|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
+|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
