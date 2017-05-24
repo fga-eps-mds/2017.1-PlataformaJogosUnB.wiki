@@ -23,6 +23,11 @@ Sprint 2
 * [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-2)
 * [Resultado](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Resultado-Sprint-2)
 ----
+Sprint 3
+* [Planejamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-Sprint-3)
+* [Resultado](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Resultado-Sprint-3)
+----
+
 ## Release 1
 
 *  [Apresentação da release 1](release1/apresentacao/apresentacao.pdf)
