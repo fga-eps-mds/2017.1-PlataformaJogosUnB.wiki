@@ -123,7 +123,7 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/sprints/sprint1/gpa.png)
+![Imagem1](imagem/sprints/sprint2/gpa.png)
 
 O GPA se manteve em **4**, mesmo resultado da sprint anterior. O número de issues se manteve equivalente, não sendo corrigidas as issues da sprint1. É necessário dar continuidade a esses avanços e fazer as correções das issues.
 
@@ -155,16 +155,16 @@ Alto número de não contribuições deve se ao fato das USs não serem entregue
 
 #### 2.2.3 - Cobertura total do sistema
 
-Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo mínimo de **0.2%** permanecendo assim em **86%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
+Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo de **3%**. Assim, passou de **86%** para **89%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
-![Imagem](imagem/sprints/sprint1/cobertura.png)
+![Imagem](imagem/sprints/sprint2/cobertura.png)
 
 #### 2.2.4 - Cobertura individual por arquivos
 
 Nas imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
-![Imagem1](imagem/sprints/sprint1/cobertura_1.png)
+![Imagem1](imagem/sprints/sprint2/cobertura_1.png)
 
-![Imagem2](imagem/sprints/sprint1/cobertura_2.png)
+![Imagem2](imagem/sprints/sprint2/cobertura_2.png)
 
-De todas as classes do projeto, 6 delas estão em estado crítico de cobertura de testes e 2 em estado médio. Os outros arquivos que não são ***views.py*** e ***apps.py***, que estão marcados de vermelho, são arquivos de configuração ou de comandos para ajudar a equipe de desenvolvimento. Portanto, na sprint2 terá foco em aumentar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
+De todas as classes do projeto, 7 delas estão em estado crítico de cobertura de testes e 2 em estado médio. Portanto, na sprint2 terá foco em aumentar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
