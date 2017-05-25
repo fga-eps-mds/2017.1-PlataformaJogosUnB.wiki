@@ -139,7 +139,7 @@ Mesmo com essas melhorias ainda é necessário dar continuidade a esses avanços
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) e [commits do github Front](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB-FrontEnd/graphs/contributors), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/sprints/sprint01/adicoes_e_delecoes.png)
+![addrm](imagem/sprints/sprint1/adicoes_e_delecoes.png)
 
 A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signedofby* de cada commit.
 
