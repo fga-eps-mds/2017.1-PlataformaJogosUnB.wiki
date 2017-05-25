@@ -151,19 +151,19 @@ A tabela a seguir mostra a razão de contribuição e razão de colaboração do
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
 |-------------|---------------------|---------------------|
-|Arthur|0|17,67|
+|Arthur|0|0|
 |Artur|0|0|
-|Eduardo|1,50|28,45|
-|Ícaro|2,43|84,08|
-|João|11,08|1|
-|Letícia|1,21|36|
-|Marcelo|0,71|47|
-|Matheus|11,08|90,08|
-|Rafael|0|8,5|
-|Thiago|0,74|34,2|
-|Victor|0|18,25|
-|Varley|0|31,6|
-|Vinícius|2,24|74|
+|Eduardo|1,37|28,44|
+|Ícaro|2,35|84,08|
+|João|0|0|
+|Letícia|2,06|36|
+|Marcelo|0|0|
+|Matheus|4,81|90,08|
+|Rafael|3,25|8,5|
+|Thiago|1,85|11,4|
+|Victor|0|0|
+|Varley|0|0|
+|Vinícius|0|0|
 
 É possível perceber que a razão de contribuição e de colaboração da equipe não aumentou em relação à sprint 0. Isso deve se ao fato das histórias selecionadas haviam um nível alto de complexidade o que levou maior tempo de estudo e menos tempo de colaboração.
 
