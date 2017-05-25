@@ -12,8 +12,8 @@
 | | |
 |:--:|:--:|
 |**Número da sprint**|2|
-|**Data de início**|15/05/2017|
-|**Data de término**|22/05/2017|
+|**Data de início**|16/05/2017|
+|**Data de término**|23/05/2017|
 |**Duração**|7 dias|
 |**Pontos planejados**|27|
 
