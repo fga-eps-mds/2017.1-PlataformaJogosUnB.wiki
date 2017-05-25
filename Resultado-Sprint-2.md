@@ -123,7 +123,7 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/sprints/sprint2/gpa.png)
+![Imagem1](imagem/sprints/sprint1/gpa.png)
 
 O GPA se manteve em **4**, mesmo resultado da sprint anterior. O número de issues se manteve equivalente, não sendo corrigidas as issues da sprint1. É necessário dar continuidade a esses avanços e fazer as correções das issues.
 
