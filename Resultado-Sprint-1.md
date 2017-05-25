@@ -135,45 +135,39 @@ Sabendo que o GPA anterior era de **3.57** e a quantidade de issues era de **8**
 
 Mesmo com essas melhorias ainda é necessário dar continuidade a esses avanços e fazer as correções das issues.
 
-#### 2.2.2 - Classes críticas
-
-![Imagem1](imagem/sprints/sprint1/classes_criticas.png)
-
-#### 2.2.3 - Colaboração dos membros
+#### 2.2.2 - Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) e [commits do github Front](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB-FrontEnd/graphs/contributors), no qual cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/sprints/sprint0/adicoes_e_delecoes.png)
-
-É possível notar que o índice de deleções entre os membros foi uma atividade recorrente entre os desenvolvedores, pois nessa Sprint o foco foi na refatoração e qualidade do código, logo foram apenas utilizadas histórias técnicas.
+![addrm](imagem/sprints/sprint01/adicoes_e_delecoes.png)
 
 A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signedofby* de cada commit.
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
 |-------------|---------------------|---------------------|
-|Arthur|0|0|
+|Arthur|1,63|21|
 |Artur|0|0|
-|Eduardo|1,37|28,44|
-|Ícaro|2,35|84,08|
+|Eduardo|1,61|31,22|
+|Ícaro|2,03|69,33|
 |João|0|0|
-|Letícia|2,06|36|
-|Marcelo|0|0|
-|Matheus|4,81|90,08|
+|Letícia|5,04|56,33|
+|Marcelo|0,46|65,8|
+|Matheus|0,83|34,11|
 |Rafael|3,25|8,5|
-|Thiago|1,85|11,4|
+|Thiago|8,08|27,23|
 |Victor|0|0|
 |Varley|0|0|
 |Vinícius|0|0|
 
-É possível perceber que a razão de contribuição e de colaboração da equipe não aumentou em relação à sprint 0. Isso deve se ao fato das histórias selecionadas haviam um nível alto de complexidade o que levou maior tempo de estudo e menos tempo de colaboração.
+É possível perceber que a razão de contribuição e de colaboração da equipe não aumentou em relação à sprint 0. Isso deve se ao fato das histórias selecionadas haviam um nível alto de complexidade o que levou maior tempo de estudo e menor tempo para colaboração.
 
-#### 2.2.4 - Cobertura total do sistema
+#### 2.2.3 - Cobertura total do sistema
 
-Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo minímo de **0.2%** permanecendo assim em **86%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
+Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo mínimo de **0.2%** permanecendo assim em **86%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
 ![Imagem](imagem/sprints/sprint1/cobertura.png)
 
-#### 2.2.5 - Cobertura individual por arquivos
+#### 2.2.4 - Cobertura individual por arquivos
 
 Nas imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
 
