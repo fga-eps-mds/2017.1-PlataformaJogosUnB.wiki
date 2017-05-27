@@ -24,15 +24,17 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:----:|:----:|:----------:|
-|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1||
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
+|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1|Eduardo Nunes e Thiago Pereira|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Concluída|8|João Robson e Vinicius Bernardo|
 |[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
-|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1||
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1| Não definido |
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Não Concluída|13|Varley Santana Silva e Victor Leite|
+|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Matheus Miranda e Letícia Souza|
+|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Não Concluída|13|Thiago Pereira e Eduarod Nunes|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
-![burndown](imagem/sprints/sprint0/burndown.png)
+![burndown](imagem/sprints/sprint1/burndown.png)
 
 #### 1.2.2 - Análise
 
@@ -44,13 +46,13 @@ O resultado do gráfico deve se a 3 principais fatores:
 
 ### 1.3 - Velocity
 
-![velocity](imagem/sprints/sprint0/velocity.png)
+![velocity](imagem/sprints/sprint1/velocity.png)
 
 #### 1.3.1 Interpretação
 
 ### 1.4 - Quadro de conhecimentos
 
-![Conhecimento](imagem/sprints/sprint0/conhecimento.png)
+![Conhecimento](imagem/sprints/sprint1/conhecimento.png)
 
 ### 1.5 - Retrospectiva
 

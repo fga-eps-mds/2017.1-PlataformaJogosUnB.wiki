@@ -22,7 +22,7 @@
 ||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 ||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
 ||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
 ||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
 ||João Robson|[@joaorobson](https://github.com/joaorobson)|
 ||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
@@ -85,4 +85,4 @@ Mesmo que as dívidas técnicas US17 e US22 não tenham sido atribuidas a uma eq
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
 |[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/25)|Como um usuário eu gostaria de reportar bugs dos jogos para informar erros aos desenvolvedores.|8|[Matheus Miranda](https://github.com/MatheusMiranda) e [Letícia de Souza](https://github.com/leticiadesouza)|
-|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Como um administrador eu gostaria de gerenciar os gêneros de jogos para categorizá-los e facilitar o usuário de encontrar os jogos que gostam.|3|[Thiagor Pereira](https://github.com/thiagorpereira) e [Eduardo Nunes](https://github.com/eduardonunes2525)|
+|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Como um administrador eu gostaria de gerenciar os gêneros de jogos para categorizá-los e facilitar o usuário de encontrar os jogos que gostam.|3|[Thiago Pereira](https://github.com/thiagorpereira) e [Eduardo Nunes](https://github.com/eduardonunes2525)|
