@@ -69,36 +69,34 @@
       <td>
         <table>
           <tr>
-            <td>Ter 2 Scrum Master</td>
-            <td>Aumento no conhecimento</td>
+            <td>Pareamento</td>
+            <td>React</td>
           </tr>
           <tr>
-            <td>Pareamento</td>
-            <td>Lavar roupa suja</td>
+            <td>Novo KanBan</td>
+            <td>Stand Ups curtos</td>
           </tr>
           <tr>
-            <td>Pareamento</td>
-            <td>Lavar roupa suja</td>
+            <td colspan=2>Contato com Cliente</td>
           </tr>
         </table>
       </td>
       <td>
         <table>
           <tr>
-            <td>Falta de conhecimento técnico</td>
-            <td>Falta de conhecimento da metodologia</td>
+            <td>Pull Request atrasado</td>
+            <td>Atividades de outras matérias</td>
           </tr>
           <tr>
-            <td>Problemas no pareamento</td>
-            <td>Falta de foco em reuniões</td>
+            <td>Pontualidade</td>
+            <td>Falta de Documentação de Django e React</td>
           </tr>
           <tr>
-            <td>Demora do pull request</td>
-            <td>Falha de comunicação entre as duplas, o Scrum master e o Product Owner</td>
+            <td>Papel do QM muito simples</td>
+            <td>Pontuar Histórias</td>
           </tr>
           <tr>
-            <td>Falta de comunicação com cliente</td>
-            <td>Demora para começar as histórias</td>
+            <td colspan=2>Falta de conhecimento das tecnologias</td>
           </tr>
         </table>
       </td>
@@ -110,12 +108,11 @@
       <td colspan="2">
         <table>
           <tr>
-            <td>Definir duplas de acordo com nível de conhecimento e disponibilidade</td>
-            <td>Melhorar a organização para o desenvolvimento da história</td>
-            <td>Treinamentos</td>
-            <td>Melhorar comunicação do planejamento</td>
-            <td>Aumentar foco durante reuniões</td>
-            <td>Ter mais contato com o cliente</td>
+            <td>Definir Histórias de Usuário Menores.</td>
+            <td>Scrum Master ser mais pró-ativo.</td>
+            <td>Cobrar dinheiro por atrasos dos membros.</td>
+            <td>Cumprir tempo limite do Pull Request.</td>
+            <td>Melhorar papel do Quality Manager para ajudar no desenvolvimento.</td>
           </tr>
         </table>
       </td>
