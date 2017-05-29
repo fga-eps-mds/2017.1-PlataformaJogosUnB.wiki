@@ -25,12 +25,12 @@
 |ID|Status|Pontos|Responsáveis|
 |:-:|:----:|:----:|:----------:|
 |[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1|Eduardo Nunes e Thiago Pereira|
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Concluída|8|João Robson e Vinicius Bernardo|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
 |[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
 |[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1| Não definido |
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Não Concluída|13|Varley Santana Silva e Victor Leite|
-|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Matheus Miranda e Letícia Souza|
-|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Não Concluída|13|Thiago Pereira e Eduarod Nunes|
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
+|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/25)|Concluída|8|Matheus Miranda e Letícia Souza|
+|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Concluída|3|Thiago Pereira e Eduarod Nunes|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
@@ -38,11 +38,9 @@
 
 #### 1.2.2 - Análise
 
-O resultado do gráfico deve se a 3 principais fatores:
+1. A equipe teve problemas com a tecnologia, então a implementação da funcionalidade demorou mais tempo do que foi previsto para sua solução.
 
-1) Sprint de experimentação. Por conta de ser a primeira sprint da equipe as histórias foram mal pontuadas o que gerou a sobrecarga de alguns pares de determinadas funcionalidades o que ocasionaram na não conclusão dessas. Ou seja, acabamos planejando mal o quanto a equipe era capaz de desenvolver.   
-2) Atraso para começar a implementação das histórias. Os membros acabaram por começar a implementar a partir de quarta feira. Isso, aumentou o risco de não finalizar as funcionalidades e por consequência na não conclusão das Histórias.
-3) A incapacitação de um membro da equipe por motivos de saúde. Isso, acabou por deixar o outro membro sobrecarregado e que por falta de organização acabou por começar tarde demais as Histórias determinadas. Portanto, ocasionando assim na não conclusão de 3 histórias, totalizando 4 pontos.
+2. GPP imaginou que como a sprint seria maior (10 dias), daria tempo de alguma dupla finalizar uma história e pegar a história extra do backlog. Porém este fato não aconteceu.
 
 ### 1.3 - Velocity
 
@@ -50,9 +48,15 @@ O resultado do gráfico deve se a 3 principais fatores:
 
 #### 1.3.1 Interpretação
 
+1. Mesmo não conseguindo finalizar todas as histórias da Sprint0, o backlog da Sprint 1 foi maior pois a Sprint teve maior duração (de 7 para 10 dias), e as histórias não foram finalizadas por poucas tasks, logo com alguns dias a mais seria possível finaliza-las.
+
+2. A entrega de valor agregado foi maior, porém não alcançou todo o planejado novamente.
+
 ### 1.4 - Quadro de conhecimentos
 
 ![Conhecimento](imagem/sprints/sprint1/conhecimento.png)
+
+1. Nesta sprint não houve grande evolução no conhecimento da equipe, porém os conhecimentos da tecnologia Django foi melhor nivelado entre os membros.
 
 ### 1.5 - Retrospectiva
 
