@@ -23,18 +23,28 @@
 ### 1.1 - Status das histórias
 
 |ID|Status|Pontos|Responsáveis|
-|:-:|:----:|:----:|:----------:|
-|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1||
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
-|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1||
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
+|:-:|:-----:|:----:|:----------:|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Concluída|8|João Robson e Vinicius Bernardo|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Concluída|3|Victor e Thiago|
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/32)|Concluída|3|Arthur e Rafael|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Não Concluída|5|Marcelo e Letícia|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Não Concluída|3|Marcelo e Letícia|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Não Concluída|3|Varley e Ícaro|
+|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Não Concluída|2|Varley e Ícaro|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
 ![burndown](imagem/sprints/sprint2/burndown.png)
 
-#### 1.2.2 - Análise
+#### 1.2.2 - Interpretação
+
+Nesta Sprint apenas metade das histórias planejadas foram executadas, pois:
+
+1. Após a finalização da integração entre as tecnologias Django e React, todas as histórias não aprovadas estão relacionadas com o front-end (React). Pois e equipe ainda não tem maturidade no desenvolvimento com esta tecnologia.
+
+2. Colocar mais duplas e histórias voltadas para o front-end do projeto foi a decisão tomada para que mais membros tivessem contato com a tecnologia e nas sprints seguintes o conhecimento se espalhar melhor pela equipe.
+
+3. Com a real implementação do front-end foi possível finalmente visualizar a real "cara" do projeto, então percebeu-se que nenhuma dessas histórias trouxe o valor agregado suficiente para serem aceitas.
 
 ### 1.3 - Velocity
 
@@ -42,9 +52,13 @@
 
 #### 1.3.1 Interpretação
 
+Foi planejado **26** pontos para esta Sprint, pois na Sprint 1 foram entregues **27**. Infelizmente, mesmo levando em conta a informação no velocity a equipe não conseguiu entregar o planejado, como já descrito acima.
+
 ### 1.4 - Quadro de conhecimentos
 
 ![Conhecimento](imagem/sprints/sprint2/conhecimento.png)
+
+Nesta sprint o conhecimento de React e teste foram as principais mudanças, pois os membros da equipe tiveram maior contato com essas áreas.
 
 ### 1.5 - Retrospectiva
 
