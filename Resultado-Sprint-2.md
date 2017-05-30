@@ -71,53 +71,49 @@ Nesta sprint o conhecimento de React e teste foram as principais mudanças, pois
       <td>
         <table>
           <tr>
-            <td>Ter 2 Scrum Master</td>
-            <td>Aumento no conhecimento</td>
+            <td>Pareamento</td>
+            <td>Aprendizado</td>
           </tr>
           <tr>
-            <td>Pareamento</td>
+            <td>Pizza</td>
             <td>Lavar roupa suja</td>
           </tr>
           <tr>
-            <td>Pareamento</td>
-            <td>Lavar roupa suja</td>
+            <td>Pontualidade</td>
+            <td>Stand Up</td>
+          </tr>
+          <tr>
+            <td colspan=2>Conto com o cliente</td>
           </tr>
         </table>
       </td>
       <td>
         <table>
           <tr>
-            <td>Falta de conhecimento técnico</td>
-            <td>Falta de conhecimento da metodologia</td>
+            <td>Centralização do conhecimento</td>
+            <td>Dispersão</td>
           </tr>
           <tr>
-            <td>Problemas no pareamento</td>
-            <td>Falta de foco em reuniões</td>
+            <td>Entregas atrasadas</td>
+            <td>Não aplicação do Paremaneto</td>
           </tr>
           <tr>
-            <td>Demora do pull request</td>
-            <td>Falha de comunicação entre as duplas, o Scrum master e o Product Owner</td>
-          </tr>
-          <tr>
-            <td>Falta de comunicação com cliente</td>
-            <td>Demora para começar as histórias</td>
+            <td>Alta carga de disciplinas</td>
+            <td>Pagar $ por atrasos</td>
           </tr>
         </table>
       </td>
     </tr>
     <tr>
-      <th>Melhorias</th>
+      <th colspan=2><center>Melhorias<center></th>
     </tr>
     <tr>
       <td colspan="2">
         <table>
           <tr>
-            <td>Definir duplas de acordo com nível de conhecimento e disponibilidade</td>
-            <td>Melhorar a organização para o desenvolvimento da história</td>
-            <td>Treinamentos</td>
-            <td>Melhorar comunicação do planejamento</td>
-            <td>Aumentar foco durante reuniões</td>
-            <td>Ter mais contato com o cliente</td>
+            <td>Planejar Treinamentos para a equipe</td>
+            <td>Membros terem mais responsabilidade com o projeto</td>
+            <td>Equipe do front-end se organizar melhor</td>
           </tr>
         </table>
       </td>

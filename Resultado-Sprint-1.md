@@ -102,7 +102,7 @@
       </td>
     </tr>
     <tr>
-      <th>Melhorias</th>
+      <th colspan=2><center>Melhorias<center></th>
     </tr>
     <tr>
       <td colspan="2">
