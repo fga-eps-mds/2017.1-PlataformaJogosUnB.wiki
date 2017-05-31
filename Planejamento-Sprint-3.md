@@ -22,7 +22,7 @@
 ||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 ||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
 ||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
 ||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
 ||João Robson|[@joaorobson](https://github.com/joaorobson)|
 ||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
@@ -63,10 +63,10 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Marcelo e Letícia|
-|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Eduardo, Letícia, Varley, Ícaro|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|João e Letícia|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
+|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Vinicius e Thiago|
 
 ### 4.2 - Novas histórias
 
@@ -74,4 +74,4 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Marcelo e Letícia|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como Usuário quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Eduardo, Letícia, Varley, Ícaro|
