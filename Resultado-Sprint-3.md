@@ -132,9 +132,21 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/sprints/sprint2/gpa.png)
+![Imagem1](imagem/sprints/sprint3/gpa.png)
 
-O GPA se manteve em **4**, mesmo resultado da sprint anterior. O número de issues se manteve equivalente, não sendo corrigidas as issues da sprint1. É necessário dar continuidade a esses avanços e fazer as correções das issues.
+Como é observável na imagem acima, o GPA teve uma queda abrupta do índice 4 para o índice 2.3. O número de Issues identificadas pelas engines da ferramenta apontam que há entorno de 1.100 novos problemas.
+
+O qualidade do código do *backend* não foi alterada, e mantém-se bom, de acordo com os indicadores utilizados pela engine de análise da ferramenta.
+
+![Imagem1_back](imagem/sprints/sprint3/gpa_back.png)
+
+Já o código novo adicionado do *frontend* foi o responsável por abaixar tanto a qualidade do código. Os principais arquivos que estão com a qualidade baixa são os exibidos na imagem abaixo, sendo o pior deles o arquivo [MenuComponent](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/blob/d7ed56ad1af279dc6e23f094e24db02cee321122/frontend/assets/js/layout/MenuComponent.js). <br>
+Os problemas apresentados por estes arquivos são causados principalmente por erros na folhas de estilo definidas pelas comunidades do React, Babel e JavaScript. No projeto não havia sido configurada uma ferramenta de análise estática de código para o *frontend*, e portanto, não havia como os desenvolvedores verificarem a todo momento a qualidade do código que estavam desenvolvendo.
+
+![Imagem1_back](imagem/sprints/sprint3/gpa_front.png)
+
+As funcionalidades foram aceitas, pois houve um grande problema no gerenciamento da qualidade por não configurar antes do início do desenvolvimento uma ferramenta para isto. Como as funcionalidades estavam prontas, o Quality Manager realizou uma análise manual do código para identificar possíveis problemas durante o pull-request, e definiu que os problemas indicados pela ferramenta não são agravantes para as funcionalidades, como exemplo: não há alto grau de complexidade cliclomática, muitas duplicações de código, auto acoplamento entre os componentes e definiu aceitar as requisições de *merge*.
+<br>Como consequência, a equipe criou uma Issue de enhancement para garantir que os problemas sejam resolvidos o quanto antes. [Issue](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/67).
 
 #### 2.2.2 - Colaboração dos membros
 
@@ -142,38 +154,30 @@ Os indicadores de colaboração dos membros pode ser visto no gráfico dos segui
 
 ![addrm](imagem/sprints/sprint2/adicoes_e_delecoes.png)
 
-A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signedofby* de cada commit.
+A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signed-of-by* de cada commit.
 
 |Membro de MDS|Razão de contribuição|Razão colaboração|
 |-------------|---------------------|---------------------|
-|Arthur|0,29|68|
+|Arthur|0|0|
 |Artur|0|0|
 |Eduardo|0|0|
 |Ícaro|0|0|
-|João|0,66|82,33|
+|João|0|0|
 |Letícia|0|0|
 |Marcelo|0|0|
 |Matheus|0|0|
-|Rafael|3,25|8,5|
-|Thiago|0,53|49|
-|Victor|0,72|30,94|
+|Rafael|0|0|
+|Thiago|0|0|
+|Victor|0|0|
 |Varley|0|0|
-|Vinícius|0,82|87,33|
-
-Alto número de não contribuições deve se ao fato das USs não serem entregues. Tal resultado foi obtido por falta de compromisso dos membros ao projeto devido à optarem por focar em outras disciplinas.
+|Vinícius|0|0|
 
 #### 2.2.3 - Cobertura total do sistema
-
-Na imagem abaixo é possível notar que a cobertura total do sistema teve um acréscimo de **3%**. Assim, passou de **86%** para **89%**. O objetivo do projeto é ter uma cobertura mínima de **90%** de código, logo na próxima Sprint esse alvo deve ser alcançado.
 
 ![Imagem](imagem/sprints/sprint2/cobertura.png)
 
 #### 2.2.4 - Cobertura individual por arquivos
 
-Nas imagens seguintes é possível checar a cobertura total de cada arquivo em específico.
-
 ![Imagem1](imagem/sprints/sprint2/cobertura_1.png)
 
 ![Imagem2](imagem/sprints/sprint2/cobertura_2.png)
-
-De todas as classes do projeto, 7 delas estão em estado crítico de cobertura de testes e 2 em estado médio. Portanto, na sprint2 terá foco em aumentar a cobertura de testes de cada uma dessas classes indicadas pelas cores laranja e vermelho na imagem.
