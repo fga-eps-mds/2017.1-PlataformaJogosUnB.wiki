@@ -24,12 +24,13 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Concluído|5|Marcelo e Letícia|
-|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Concluído|3|Marcelo e Letícia|
-|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Concluído|3|João e Letícia|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Concluído|2|Varley e Ícaro|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Concluído|5|Vinicius e Thiago|
-
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Concluída|5|Eduardo, Letícia, Varley, Ícaro|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Concluída|3|João e Letícia|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Não Concluída|3|Varley e Ícaro|
+|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Concluída|2|Vinicius e Thiago|
+|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Concluída|5|Matheus e Artur|
+|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/59)|Concluída|2|Matheus e Artur|
+|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico

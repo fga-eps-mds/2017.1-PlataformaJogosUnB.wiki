@@ -1,4 +1,4 @@
-## Sumário
+mmi## Sumário
 
 1. [Informações básicas](#1---informações-básicas)
 1. [Papéis](#2---papéis)
@@ -51,7 +51,7 @@
 
 ## 3 - Pareamento
 
-O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-2#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
+O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-3#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
 
 ![pareamento](imagem/sprints/sprint3/pareamento.png)
 
@@ -74,4 +74,6 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como Usuário quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Eduardo, Letícia, Varley, Ícaro|
+|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu como desenvolvedor gostaria de consertar a API do projeto para interagir com a plataforma via terminal.|5|Matheus e Artur|
+|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu como desenvolvedor gostaria de implementar o deploy da aplicação para que o cliente tenha acesso via browser.|2|Matheus e Artur|
+|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
