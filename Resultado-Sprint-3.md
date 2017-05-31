@@ -31,6 +31,7 @@
 |[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Concluída|5|Matheus e Artur|
 |[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/59)|Concluída|2|Matheus e Artur|
 |[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
+|[TS08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/68)|Concluída|8|Varley e Icaro|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
@@ -38,27 +39,29 @@
 
 #### 1.2.2 - Interpretação
 
-Nesta Sprint apenas metade das histórias planejadas foram executadas, pois:
+Nesta Sprint a maioria das histórias foram entregues e uma história técnica surgiu, os seguintes fatores descrevem a sprint:
 
-1. Após a finalização da integração entre as tecnologias Django e React, todas as histórias não aprovadas estão relacionadas com o front-end (React). Pois e equipe ainda não tem maturidade no desenvolvimento com esta tecnologia.
+1. A dupla *Varley e Icaro* encontraram um problema e resolveram a história técnica relacionada com a arquitetura do front-end da aplicaçõa.
 
-2. Colocar mais duplas e histórias voltadas para o front-end do projeto foi a decisão tomada para que mais membros tivessem contato com a tecnologia e nas sprints seguintes o conhecimento se espalhar melhor pela equipe.
+2. O tempo gasto na solução da história técnica impossíbilitou a dupla de alcançar a o que era esperado para a História destinada a eles, por isso a história deles não foi aceita.
 
-3. Com a real implementação do front-end foi possível finalmente visualizar a real "cara" do projeto, então percebeu-se que nenhuma dessas histórias trouxe o valor agregado suficiente para serem aceitas.
+3. A nova história técnica explica o porque do surgimento de novos pontos no burndown.
+
+4. A funcionalidade de busca também não foi finalizada durante a sprint.
+
+5. **25** dos dos **31** pontos que deveriam ter sido queimados nessa sprint foram alcançados, o que mostra que a equipe está a cada sprint mais madura para alcançar seus objetivos.
 
 ### 1.3 - Velocity
 
-![velocity](imagem/sprints/sprint2/velocity.png)
+![velocity](imagem/sprints/sprint3/velocity.png)
 
 #### 1.3.1 Interpretação
 
-Foi planejado **26** pontos para esta Sprint, pois na Sprint 1 foram entregues **27**. Infelizmente, mesmo levando em conta a informação no velocity a equipe não conseguiu entregar o planejado, como já descrito acima.
+O velocity da equipe está em constante mudança, isso se deve a inexperiência da equipe e erros nos planejamentos das Sprints também. É esperado que a partir da próxima Sprint, sejam entregues todas as Histórias planejadas devido ao grande amadurecimento da equipe nesta segunda fase da disciplina.
 
 ### 1.4 - Quadro de conhecimentos
 
-![Conhecimento](imagem/sprints/sprint2/conhecimento.png)
-
-Nesta sprint o conhecimento de React e teste foram as principais mudanças, pois os membros da equipe tiveram maior contato com essas áreas.
+![Conhecimento](imagem/sprints/sprint3/conhecimento.png)
 
 ### 1.5 - Retrospectiva
 
@@ -72,34 +75,34 @@ Nesta sprint o conhecimento de React e teste foram as principais mudanças, pois
         <table>
           <tr>
             <td>Pareamento</td>
-            <td>Aprendizado</td>
+            <td>Conhecimento distribuído entre os membros</td>
           </tr>
           <tr>
-            <td>Pizza</td>
-            <td>Lavar roupa suja</td>
+            <td>Sábado Produtivo</td>
+            <td>Super pairing surpresa</td>
           </tr>
           <tr>
-            <td>Pontualidade</td>
-            <td>Stand Up</td>
-          </tr>
-          <tr>
-            <td colspan=2>Conto com o cliente</td>
+            <td>Scrum Master</td>
+            <td>Integração dos Membros</td>
           </tr>
         </table>
       </td>
       <td>
         <table>
           <tr>
-            <td>Centralização do conhecimento</td>
+            <td>Distancia entre os membros</td>
             <td>Dispersão</td>
           </tr>
           <tr>
-            <td>Entregas atrasadas</td>
-            <td>Não aplicação do Paremaneto</td>
+            <td>Sem lanche no sábado</td>
+            <td>Má divisão das atividades</td>
           </tr>
           <tr>
-            <td>Alta carga de disciplinas</td>
-            <td>Pagar $ por atrasos</td>
+            <td>Falta de compromisso com a equipe</td>
+            <td>Divisão dos papéis</td>
+          </tr>
+          <tr>
+            <td colspan=2>Pouca Garra no Desenvolvimento</td>
           </tr>
         </table>
       </td>
@@ -111,9 +114,13 @@ Nesta sprint o conhecimento de React e teste foram as principais mudanças, pois
       <td colspan="2">
         <table>
           <tr>
-            <td>Planejar Treinamentos para a equipe</td>
+            <td>Super Pairing nas audas de GPP / MDS</td>
             <td>Membros terem mais responsabilidade com o projeto</td>
-            <td>Equipe do front-end se organizar melhor</td>
+            <td>Bom senso no Stand up</td>
+            <td>Marcelo Herton organiza o lanche das reuniões</td>
+          </tr>
+          <tr>
+            <td colspan=4><center>Mostrar durante a Revisão o valor agregado das histórias</center></td>
           </tr>
         </table>
       </td>
