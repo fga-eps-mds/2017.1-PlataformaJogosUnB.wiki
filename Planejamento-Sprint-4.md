@@ -76,7 +76,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/)|Eu como usuário eu gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|Número|Bersan e Letícia|
-|[US10](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/)|Eu como um usuário eu gostaria de fazer comentários a respeito de um jogo para explicitar a minha opinião sobre ele.|Número|Miranda e Ícaro|
-|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/)|Eu como usuário gostaria de buscar um jogo através do seu gênero para que eu possa encontrar jogos de acordo com o meu gênero favorito.|Número|João e Rafael|
-|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/)|Como administrador preciso que as imagens sejam enviadas numa faixa de tamanho específica para não comprometer o layout da plataforma.|Número|Marcelo e Vinícius|
+|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu como usuário eu gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|Número|Bersan e Letícia|
+|[US10](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/70)|Eu como um usuário eu gostaria de fazer comentários a respeito de um jogo para explicitar a minha opinião sobre ele.|Número|Miranda e Ícaro|
+|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/71)|Eu como usuário gostaria de buscar um jogo através do seu gênero para que eu possa encontrar jogos de acordo com o meu gênero favorito.|Número|João e Rafael|
+|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/13)|Como administrador preciso que as imagens sejam enviadas numa faixa de tamanho específica para não comprometer o layout da plataforma.|Número|Marcelo e Vinícius|
