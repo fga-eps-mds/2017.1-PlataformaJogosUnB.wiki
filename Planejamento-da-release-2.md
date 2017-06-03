@@ -55,21 +55,16 @@ Seguiremos a seguinte estrutura de Épicos e Histórias de usuário para represe
 
 Nessa seção, só serão apresentadas as histórias de usuários, com seu id e rastreabilidade. Seus respectivos  pontos e responsáveis, serão apresentados no planejamento da sprint em que a história for implementada.
 
-* US16 - Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la porque a antiga foi comprometida.
-* E06 - US17 - Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.
-* E04 - US19 - Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.
-* E04/E06 - US20 - Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.
-* E04 - US21 - Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.
-* E04 - US22 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo
-* US23 - Eu como desenvolvedor preciso que o código das views e das models sejam refatorados para melhorar a manutenibilidade e eficiência da plataforma.
-* E07 - US25 - Eu como desenvolvedor quero criar e configurar um repositório para o front-end para que meu projeto se torne mais organizado.
-* E04 - US26 - Eu como desenvolvedor quero serializar as mídias para que sejam providas e consumidas pelo Rest Service.
-* E07 - US27 - Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.
-* E06 - US17 - Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.
-* E04 - US19 - Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.
-* E06/E04 - US20 - Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.
-* E04 - US22 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo.
-* E07 - US27 - Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.
+* US02 - Eu como desenvolvedor preciso que o código das views e das models sejam refatorados, para melhorar a manutenibilidade e eficiência da plataforma.
+* US16 - Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la, para poder garantir que a aplicação funcione corretamente.
+* US17 - Eu como administrador preciso que o tamanho do pacote seja limitado, para manter um controle melhor dos recursos.
+* US19 - Eu como administrador gostaria de selecionar várias imagens de uma vez só, para poder facilitar o cadastro dos jogos.
+* US20 - Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas, para garantir o funcionamento correto da plataforma.
+* US21 - Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.
+* US22 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado, para evitar dados indesejados no sistema.
+* US25 - Eu como desenvolvedor desejo criar e configurar um repositório específico para o front-end do projeto, para que o projeto se torne mais organizado.
+* US26 - Eu como desenvolvedor desejo serializar as mídias, para que sejam providas e consumidas pela API da plataforma.
+* US27 - Eu como desenvolvedor quero integrar o React com minha aplicação Django, para consumir os dados desta e exibi-los.
 
 
 ### 3.3 - Issues
