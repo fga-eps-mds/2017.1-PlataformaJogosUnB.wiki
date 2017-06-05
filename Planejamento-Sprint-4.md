@@ -15,7 +15,7 @@
 |**Data de início**|30/05/2017|
 |**Data de término**|06/06/2017|
 |**Duração**|7 dias|
-|**Pontos planejados**|NÚMERO|
+|**Pontos planejados**|22|
 
 ## 2 - Papéis
 <!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
