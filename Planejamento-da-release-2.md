@@ -41,35 +41,26 @@ Uma história de usuário está aceita quando as seguintes atividades forem fina
 
 Seguiremos a seguinte estrutura de Épicos e Histórias de usuário para representar as funcionalidades. Serão usados marcos temporais para cada sprint. E as issues serão utilizadas como ferramentas para reporte de defeitos e melhorias.
 
-### 3.1 - Epics
+### 3.1 - Epicos
 
-* E01 Busca de jogos: O usuário poderá buscar de diferentes maneiras os jogos que tem interesse
-* E02 Informações de jogos: O usuário poderá ver todas as informações dos jogos cadastradas por um administrador ou geradas por um outro usuário na própria plataforma. Se necessário, o administrador pode remover a visualização de um jogo.
-* E03 Bugs: A plataforma fará submissões de bugs no repositório oficial do jogo no github dos problemas reportados pelos usuários.
-* E04 Mídias: Serão disponibilizadas mídias dos jogos, de forma que o usuário consiga ver fotos do jogo, bem como sua arte, trilha sonora e afins.
-* E05 Comentários e avaliações: Será feito uso de sistemas externos para autenticação que possibilitem comentários e avaliações na plataforma.
-* E06 Disponibilização para downloads: Será disponibilizado jogos para downloads.
-* E07 Integração React/Django: Será integrado o React com o Django.
+* E01 Estatísticas
+* E02 Visualizar Jogos
 
-### 3.2 - User Histories
+### 3.2 - Histórias de Usuário(User Stories)
 
-Nessa seção, só serão apresentadas as histórias de usuários, com seu id e rastreabilidade. Seus respectivos  pontos e responsáveis, serão apresentados no planejamento da sprint em que a história for implementada.
+* US01 - Eu como administrador preciso que o tamanho do pacote seja limitado, para manter um controle melhor dos recursos.
+* US02 - Eu como administrador gostaria de selecionar várias imagens de uma vez só, para poder facilitar o cadastro dos jogos.
+* US03 - Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas, para garantir o funcionamento correto da plataforma.
+* US04 - Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.
+* US05 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado, para evitar dados indesejados no sistema.
 
-* US02 - Eu como desenvolvedor preciso que o código das views e das models sejam refatorados, para melhorar a manutenibilidade e eficiência da plataforma.
-* US16 - Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la, para poder garantir que a aplicação funcione corretamente.
-* US17 - Eu como administrador preciso que o tamanho do pacote seja limitado, para manter um controle melhor dos recursos.
-* US19 - Eu como administrador gostaria de selecionar várias imagens de uma vez só, para poder facilitar o cadastro dos jogos.
-* US20 - Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas, para garantir o funcionamento correto da plataforma.
-* US21 - Eu como administrador preciso que uma imagem de capa seja enviada para cada jogo para o layout da plataforma não ser comprometido.
-* US22 - Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado, para evitar dados indesejados no sistema.
-* US25 - Eu como desenvolvedor desejo criar e configurar um repositório específico para o front-end do projeto, para que o projeto se torne mais organizado.
-* US26 - Eu como desenvolvedor desejo serializar as mídias, para que sejam providas e consumidas pela API da plataforma.
-* US27 - Eu como desenvolvedor quero integrar o React com minha aplicação Django, para consumir os dados desta e exibi-los.
+## 3.3 - Histórias Técnicas(Tecnical Stories)
 
-
-### 3.3 - Issues
-
-Não há no momento.
+* TS01 - Eu como desenvolvedor preciso que o código das views e das models sejam refatorados, para melhorar a manutenibilidade e eficiência da plataforma.
+* TS02 - Eu como desenvolvedor preciso gerar uma nova secret key e ocultá-la, para poder garantir que a aplicação funcione corretamente.
+* TS03 - Eu como desenvolvedor desejo criar e configurar um repositório específico para o front-end do projeto, para que o projeto se torne mais organizado.
+* TS04 - Eu como desenvolvedor desejo serializar as mídias, para que sejam providas e consumidas pela API da plataforma.
+* TS05 - Eu como desenvolvedor quero integrar o React com minha aplicação Django, para consumir os dados desta e exibi-los.
 
 ## 4 - Quadro de conhecimento inicial
 
