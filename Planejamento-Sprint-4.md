@@ -69,7 +69,6 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 |:-:|:-----:|:----:|:----------:|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
 |[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
-|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
 
 ### 4.2 - Novas histórias
 
