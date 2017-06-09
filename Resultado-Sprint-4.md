@@ -37,15 +37,7 @@
 
 #### 1.2.2 - Interpretação
 
-Nesta Sprint a maioria das histórias foram entregues e uma história técnica surgiu, os seguintes fatores descrevem a sprint:
-
-1. A dupla *Varley e Icaro* encontraram um problema e resolveram a história técnica relacionada com a arquitetura do front-end da aplicação. A história técnica foi de **8** pontos, o que justifica o aumento do burndown durante a execução da sprint.
-
-2. O tempo gasto na solução da história técnica impossíbilitou a dupla de alcançar a o que era esperado para a História destinada a eles, por isso a história deles não foi aceita.
-
-3. A funcionalidade de busca também não foi finalizada durante a sprint.
-
-4. **25** dos dos **31** pontos que deveriam ter sido queimados nessa sprint foram alcançados, o que mostra que a equipe está a cada sprint mais madura para alcançar seus objetivos.
+Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado maior maturidade da equipe pelo fato de não terem entregues as histórias determinadas porém entregaram um número de issues que estavam pendentes.
 
 ### 1.3 - Velocity
 
@@ -53,7 +45,7 @@ Nesta Sprint a maioria das histórias foram entregues e uma história técnica s
 
 #### 1.3.1 Interpretação
 
-O velocity da equipe está em constante mudança, isso se deve a inexperiência da equipe e erros nos planejamentos das Sprints também. A equipe está demonstrando maior amadorecimento o que levou a entrega de mais USs porém 2 ainda não foram entregues.
+O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints estarem sendo melhor planejadas e que a equipe esta encontrando seu ritmo e motivada para aumenta lo.
 
 ### 1.4 - Quadro de conhecimentos
 
