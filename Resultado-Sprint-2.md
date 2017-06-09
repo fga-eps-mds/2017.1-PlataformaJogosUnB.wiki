@@ -161,7 +161,7 @@ A tabela a seguir mostra a razão de contribuição e razão de colaboração do
 |Varley|0|0|
 |Vinícius|0,82|87,33|
 
-Alto número de não contribuições deve se ao fato das USs não serem entregues. Tal resultado foi obtido por falta de compromisso dos membros ao projeto devido à optarem por focar em outras disciplinas.
+Alto número de não contribuições deve se ao fato das USs não serem entregues. Tal resultado foi obtido por falta de compromisso dos membros ao projeto devido à optarem por focar em outras disciplinas o que se reflete no gráfico de adições e remoções aos quais estão apresentados somente as USs que foram entregues por isso estão listados apenas os 4 membros.
 
 #### 2.2.3 - Cobertura total do sistema
 
