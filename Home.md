@@ -16,7 +16,7 @@
 
 - [ ] Avaliar jogos;
 
-- [ ] Comentar jogos;
+- [x] Comentar jogos;
 
 - [x] Relatar bugs;
 
