@@ -55,7 +55,7 @@ Não houve mudanças nos papéis desempenhados.
 
 ## 3 - Pareamento
 
-O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-3#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história e que as equipes tivessem horários disponivéis em comum para facilitar a prática de pareamento.
+O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-3#14---quadro-de-conhecimentos) de forma que a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história e que as equipes tivessem horários disponivéis em comum para facilitar a prática de pareamento.
 
 ![pareamento](imagem/sprints/sprint4/pareamento.png)
 

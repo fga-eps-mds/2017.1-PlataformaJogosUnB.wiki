@@ -20,7 +20,7 @@
 ||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 ||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
 ||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
 ||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
 ||João Robson|[@joaorobson](https://github.com/joaorobson)|
 ||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|

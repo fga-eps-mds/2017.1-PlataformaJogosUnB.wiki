@@ -22,7 +22,7 @@
 ||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
 ||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
 ||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)| 
+||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
 ||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
 ||João Robson|[@joaorobson](https://github.com/joaorobson)|
 ||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
@@ -56,7 +56,7 @@ Diferentemente do ocorrido na [Sprint 1](Planejamento-Sprint-1) o papel de Quali
 
 ## 3 - Pareamento
 
-O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-0#14---quadro-de-conhecimentos) de forma a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
+O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-sprint-0#14---quadro-de-conhecimentos) de forma que a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história.
 
 ![pareamento](imagem/sprints/sprint2/pareamento.png)
 
