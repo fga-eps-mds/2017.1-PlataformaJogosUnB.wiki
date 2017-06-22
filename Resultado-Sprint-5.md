@@ -43,7 +43,11 @@ Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado
 
 #### 1.3.1 Interpretação
 
-O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints estarem sendo melhor planejadas e que a equipe esta encontrando seu ritmo e motivada para aumenta lo.
+Infelizmente novamente a equipe não conseguiu entregar tudo o que foi planejado, dos 13 pontos levantados apenas 5 foram entregues, deixando uma dívida de 8 pontos.
+
+Também foi removida uma história devido a uma inviabilidade de execução em relação ao facebook.
+
+Em relação a história **08** a dificuldade de execução foi maior do que o previsto, então a dupla não conseguiu finalizar a história. Sobre a história **20** a funcionalidade foi implementada, porém por falta de testes a história não foi aceita. 
 
 ### 1.4 - Quadro de conhecimentos
 
