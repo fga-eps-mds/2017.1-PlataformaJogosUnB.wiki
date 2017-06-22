@@ -31,7 +31,7 @@
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
-![burndown](imagem/sprints/sprint4/burndown.png)
+![burndown](imagem/sprints/sprint5/burndown.png)
 
 #### 1.2.2 - Interpretação
 
@@ -39,7 +39,7 @@ Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado
 
 ### 1.3 - Velocity
 
-![velocity](imagem/sprints/sprint4/velocity.png)
+![velocity](imagem/sprints/sprint5/velocity.png)
 
 #### 1.3.1 Interpretação
 
@@ -47,7 +47,7 @@ O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints
 
 ### 1.4 - Quadro de conhecimentos
 
-![Conhecimento](imagem/sprints/sprint4/conhecimento.png)
+![Conhecimento](imagem/sprints/sprint5/conhecimento.png)
 
 ### 1.5 - Retrospectiva
 
