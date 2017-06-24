@@ -48,3 +48,10 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - resources
 - routes
 
+|Pasta|Função|
+|---|------|
+|components| Responsável por armazenar os componentes que exercem busca no banco e são dinâmicos |
+|layout| Contém componentes genéricos que não exercem busca no banco |
+|pages| Armazena todas as páginas da aplicação |
+|resources| Recursos de puxar e colocar dados no banco. |
+|routes| Contém as rotas que afetar quais são as url's do site|
