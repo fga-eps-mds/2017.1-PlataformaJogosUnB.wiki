@@ -66,6 +66,7 @@ Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/8
 |:-:|:-----:|:----:|:----------:|
 |[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Eu como usuário desejo fazer o download do pacote do jogo de acordo com meu SO para poder jogar.|8|Matheus Miranda e Varley|
 |[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Eu como usuário gostaria de visualizar os jogos em páginas para identificar melhor os jogos.|5|Eduardo Nunes e Vinicius Bernardo|
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/136)|Eu como usuário gostaria de visulizar a lista de jogos de formas diferentes para identificar melhor os jogos.|3|Eduardo Nunes e Vinicius Bernardo|
 |[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/135)|Configuração do Jest|3|Arthur Temporim e Rafael Bragança|
 
 É possível notar que a carga de história para esta sprint é grande de acordo com o desempenho da equipe. Porém esta é a útlima sprint do projeto e mesmo tendo apenas 7 dias, os dias seguintes (de 21 a 24) podem ser usados para finalizar as histórias que não foram completadas.
