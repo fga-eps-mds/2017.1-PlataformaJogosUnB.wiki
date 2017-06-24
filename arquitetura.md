@@ -4,7 +4,8 @@
     
 ## Sumário
 
-[1. Introdução](#1-introdução) 
+[1. Introdução](#1-introdu%C3%A7%C3%A3o)
+[2. Representação da arquitetura](#2-representa%C3%A7%C3%A3o-da-arquitetura)
 
 ### 1. Introdução
 
@@ -18,4 +19,6 @@ O MTV do Django agora será estruturado da seguinte maneira:
 
 - Model
 - Frontend
-- View  
+- View 
+
+**Imagem com Arquitetura**
