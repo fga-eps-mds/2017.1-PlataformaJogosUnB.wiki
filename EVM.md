@@ -1,8 +1,8 @@
 ## Sumário
 
-1. [Introdução](#1-introdução)
-2. [Acompanhamento das Sprints](#2-Acompanhamento-das-sprints)
-. [Custo](#3-Custo)
+1. [Introdução](#1---Introdução)
+2. [Acompanhamento das Sprints](#2---Acompanhamento-das-sprints)
+. [Custo](#3---Custo)
 1. [Introdução](#1-introdução)
 1. [Introdução](#1-introdução)
 1. [Introdução](#1-introdução)
