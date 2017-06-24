@@ -34,7 +34,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 
 |Arquivo|Função|
 |---|------|
-|package-lock.json| Gerado automaticamente para todas as operações onde o npm modifica a árvore node_modules ou package.json. |
+|package-lock.json| Gerado automaticamente para todas as operações onde o npm modifica a árvore node_modules ou package.json. Descreve em uma única representação através de uma árvore de dependências, de modo que os companheiros de equipe, implantações e integração contínua garantam instalar exatamente as mesmas dependências.|
 |package.json| |
 |semantic-fix.js|  |
 |webpack-stats.json||
