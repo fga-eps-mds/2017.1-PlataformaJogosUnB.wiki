@@ -22,12 +22,23 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |node_modules| Diretório de armazenamento de pacotes node instalados contextualizado ao que a plataforma requer|
 |public| Responsável pelo armazenamento das mídias|
 
-## 3 Estrutura dos Arquivos de configurações
+## 3. Estrutura dos Arquivos de configurações
 
 - package-lock.json
 - package.json
 - semantic-fix.js
 - webpack-stats.json
 - webpack.config.js
+
+## 3.1. Distinções dos arquivos
+
+|Arquivo|Função|
+|---|------|
+|package-lock.json| Gerado automaticamente para todas as operações onde o npm modifica a árvore node_modules ou package.json. |
+|package.json| |
+|semantic-fix.js|  |
+|webpack-stats.json||
+|webpack.config.js||
+
 
 
