@@ -4,7 +4,13 @@
 
 Este documento é responsável pela apresentação da estrutura do frontend da plataforma de jogos unbgames com o objetivo de esclarecer a arquitetura da aplicação.
 
-## 2. Estrutura das pastas
+## 2. Tecnologias utilizadas
+
+- React (Biblioteca JavaScript)
+- Jest(Ferramenta de teste)
+- npm (Gerenciador de pacotes)
+
+## 3. Estrutura das pastas
 
 - tests
 - assets
@@ -12,7 +18,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - node_modules
 - public
 
-## 2.1. Distinções das Pastas
+## 3.1. Distinções das Pastas
 
 |Pasta|Função|
 |---|------|
@@ -22,7 +28,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |node_modules| Diretório de armazenamento de pacotes node instalados contextualizado ao que a plataforma requer|
 |public| Responsável pelo armazenamento das mídias|
 
-## 3. Estrutura dos Arquivos de configurações
+## 4. Estrutura dos Arquivos de configurações
 
 - package-lock.json
 - package.json
@@ -30,7 +36,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - webpack-stats.json
 - webpack.config.js
 
-## 3.1. Distinções dos arquivos
+## 4.1. Distinções dos arquivos
 
 |Arquivo|Função|
 |---|------|
@@ -40,7 +46,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |webpack-stats.json| Contém informações sobre cada módulo incluído na sua compilação|
 |webpack.config.js| Contém as configurações do webpack |
 
-## 4. Estrutura do Assets
+## 5. Estrutura do Assets
 
 - components
 - layout
@@ -48,7 +54,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - resources
 - routes
 
-## 4.1 Distinções do Assets
+## 5.1 Distinções do Assets
 |Pasta|Função|
 |---|------|
 |components| Responsável por armazenar os componentes que exercem busca no banco e são dinâmicos |
