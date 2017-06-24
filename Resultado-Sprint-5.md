@@ -47,7 +47,7 @@ Infelizmente novamente a equipe não conseguiu entregar tudo o que foi planejado
 
 Também foi removida uma história devido a uma inviabilidade de execução em relação ao facebook.
 
-Em relação a história **08** a dificuldade de execução foi maior do que o previsto, então a dupla não conseguiu finalizar a história. Sobre a história **20** a funcionalidade foi implementada, porém por falta de testes a história não foi aceita. 
+Em relação a história **08** a dificuldade de execução foi maior do que o previsto, então a dupla não conseguiu finalizar a história. Sobre a história **20** a funcionalidade foi implementada, porém por falta de testes a história não foi aceita.
 
 ### 1.4 - Quadro de conhecimentos
 
@@ -64,39 +64,31 @@ Em relação a história **08** a dificuldade de execução foi maior do que o p
       <td>
         <table>
           <tr>
-            <td>Quinta e sábado produtivo</td>
-            <td>Pareamento</td>
+            <td>Pareamento na casa do Eduardo</td>
+            <td>Front-End ficou bolado</td>
           </tr>
           <tr>
-            <td>Adequação do papéis aos perfis dos membros</td>
-            <td>Maior quantidade de reuniões</td>
+            <td>Amadurecimento da equipe </td>
+            <td>Scrum Master trabalhando melhor</td>
           </tr>
           <tr>
-            <td>Entregas antes do prazo</td>
-            <td>Maior quantidade de entregas</td>
+            <td>Divisão as atividades em issues</td>
+            <td>Recebimento dos pacotes dos jogos</td>
           </tr>
           <tr>
-            <td>Nivelamento do conhecimento</td>
-            <td>Reuniões diárias produtivas e maior comunicação no slack</td>
+            <td>Utilização de TDD no backend</td>
           </tr>
         </table>
       </td>
       <td>
         <table>
           <tr>
-            <td>Descuido da qualidade</td>
-            <td>Falha no planejamento</td>
+            <td>Falta de tempo durante a sprint</td>
+            <td>Dificuldade com JavaScript</td>
           </tr>
           <tr>
-            <td>Compatibilidade de tempo entre os membros da dupla</td>
-            <td>Falta de atenção nos merges</td>
-          </tr>
-          <tr>
-            <td>Bersan agoniado</td>
-            <td>Organização das pastas</td>
-          </tr>
-          <tr>
-            <td colspan=2>Galera não esta se dedicando ao máximo</td>
+            <td>Issues incompletas </td>
+            <td>Teste em geral</td>
           </tr>
         </table>
       </td>
@@ -108,15 +100,10 @@ Em relação a história **08** a dificuldade de execução foi maior do que o p
       <td colspan="2">
         <table>
           <tr>
-            <td>Super Pairing nas audas de GPP / MDS</td>
-            <td>Definir bem o que a dupla deve fazer</td>
-            <td>Dar o pull na devel antes de dar pull request</td>
-            <td>Melhorar comunicação entre os membros na hora de escolher as duplas</td>
-            <td>Começar o quanto antes as histórias</td>
-            <td>PO e QM ter mais cuidado</td>
-            <td>Notificar mudanças críticas no slack</td>
-            <td>Ajustar os nomes das pastas</td>
-            <td>Reuniões na semana com mais frequência</td>
+            <td>Fazer reuniões mais cedo</td>
+            <td>Estudar mais ainda as tecnologias</td>
+            <td>Rushar nas issues</td>
+            <td>Aumentar a cobertura de testes</td>
           </tr>
         </table>
       </td>
@@ -147,8 +134,8 @@ Não houve um crescimento acentuado, quando comparado com o resultado da sprint 
 ![gpa3](imagem/sprints/sprint5/gpa_2.png)
 
 ![gpa4](imagem/sprints/sprint5/gpa_3.png)
-
 Infelizmente, parte dessas resoluções de issues não foram causadas por melhorias no código, mas sim por deleções de arquivos, ou remoções de trechos de códigos como é possível ver no *trending* fornecido pela ferramenta Code Climate.
+
 
 ![gpa5](imagem/sprints/sprint5/gpa_3_problem.png)
 
