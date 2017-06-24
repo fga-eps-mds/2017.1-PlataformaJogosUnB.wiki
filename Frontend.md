@@ -18,7 +18,6 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |---|------|
 |tests| Responsável pelo armazenamento de arquivos de test do frontend |
 |assets| Armazena todo os componentes do React e renderiza toda a parte visual do site |
-|assets/components| Armazena os componentes React |
 |jest_0| Dependências da ferramenta de teste Jest |
 |node_modules| Diretório de armazenamento de pacotes node instalados contextualizado ao que a plataforma requer|
 |public| Responsável pelo armazenamento das mídias|
@@ -41,5 +40,11 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |webpack-stats.json| Contém informações sobre cada módulo incluído na sua compilação|
 |webpack.config.js| Contém as configurações do webpack |
 
+## 4 Estrutura do Assets
 
+- components
+- layout
+- pages
+- resources
+- routes
 
