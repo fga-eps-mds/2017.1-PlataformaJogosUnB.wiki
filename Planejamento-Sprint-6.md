@@ -64,7 +64,7 @@ Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/8
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Eu como usuário desejo fazer o download do pacote do jogo de acordo com meu SO para poder jogar.|3|Matheus Miranda e Varley|
+|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Eu como usuário desejo fazer o download do pacote do jogo de acordo com meu SO para poder jogar.|8|Matheus Miranda e Varley|
 |[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Eu como usuário gostaria de visualizar os jogos em páginas para identificar melhor os jogos.|5|Eduardo Nunes e Vinicius Bernardo|
 |[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/135)|Configuração do Jest|3|Arthur Temporim e Rafael Bragança|
 
