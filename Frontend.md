@@ -2,9 +2,9 @@
 
 ## 1. Introdução
 
-Este documento é responsável pela apresentação da estrutura do FrontEnd da plataforma de jogos unbGames com o objetivo de esclarecer como funciona a parte visual da aplicação.
+Este documento é responsável pela apresentação da estrutura do frontend da plataforma de jogos unbgames com o objetivo de esclarecer como funciona a parte visual da aplicação.
 
-## 2. Estrutura
+## 2. Estrutura das pastas
 
 - tests
 - assets
@@ -12,14 +12,22 @@ Este documento é responsável pela apresentação da estrutura do FrontEnd da p
 - node_modules
 - public
 
-## 3. Distinções
+## 2.1. Distinções das Pastas
 
 |Pasta|Função|
 |---|------|
 |tests| Responsável pelo armazenamento de arquivos de test do frontend |
-|assets| Armazena todo os componentes React e suas respectivas funcionalidades |
-|jest_0| Dependências da ferramente de teste Jest |
+|assets| Armazena todo os componentes do React e renderiza toda a parte visual do site |
+|jest_0| Dependências da ferramenta de teste Jest |
 |node_modules| Diretório de armazenamento de pacotes node instalados contextualizado ao que a plataforma requer|
 |public| Responsável pelo armazenamento das mídias|
+
+## 3 Estrutura dos Arquivos de configurações
+
+- package-lock.json
+- package.json
+- semantic-fix.js
+- webpack-stats.json
+- webpack.config.js
 
 
