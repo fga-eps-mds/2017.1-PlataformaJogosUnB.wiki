@@ -20,7 +20,7 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 
 ## Diagrama de classe
 
-<img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/classdiagramr2"</img>
+<img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/classdiagramr2.png"</img>
 
 ## 2. Estrutura das pastas
 
