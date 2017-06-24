@@ -26,6 +26,7 @@ O MTV do Django agora será estruturado da seguinte maneira:
 A seguir será apresentado umas imagem que representa a arquitetura do sistema:
 
 ![Representação da Arquitetura na R2](/imagem/tecnologia/arquitetura-2.png)
+<img src="/imagem/tecnologia/arquitetura-2.png">
 <center><strong>Imagem 1 - </strong> Representação da arquitetura que será adotada no projeto </center>
 
 #### 2.1 Visão lógica
