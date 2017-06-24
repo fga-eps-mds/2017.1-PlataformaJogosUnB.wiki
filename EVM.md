@@ -76,3 +76,7 @@ Assumindo que todos os equipamentos já foram gastos e calculados na Release 1, 
 | Custo de Trabalho dos Integrantes | R$ 497,25 / dia | 13 por 8 semanas| R$ 26.453,70 |
 | **Custo Total** | **-** | **-** | **R$ 26.453,70** |
 ----
+
+## 9 - Planilha
+
+![EVM](imagem/evm.png)
