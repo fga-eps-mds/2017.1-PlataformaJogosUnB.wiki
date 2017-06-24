@@ -10,20 +10,18 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 <a href="https://www.djangoproject.com/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/django.png" width=150 height=100></img></a>
 <a href="https://docs.pytest.org/en/latest/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/pytest.png" width=150 height=100></img></a>
 <a href="http://www.django-rest-framework.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/djangorest.png" width=150 height=100></img></a>
-
-### 3. Banco de dados  
-
-#### 3.1 Produção
 <a href="https://www.postgresql.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/postgresql.png" width=150 height=100></img></a>
-
-#### 3.2 Desenvolvimento
 <a href="https://www.sqlite.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/sqlite.png" width=150 height=100></img></a>
 
-## 4. Diagrama de Pacote
+## 3. Diagrama de Pacote
 
 <a><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/classdiagramr2.png"></img></a>
 
-## 5. Estrutura das pastas
+##### As mudanças mais significativas que mudarão desde a release 1 são:
+- A classe Credit foi criada e substituiu a classe Developer. A aplicação agora consegue dar os créditos aos contribuintes de acordo com as suas respectivas especialidades: desenvolvedor, design, musico.
+- A classe Bug deixou de existir pois foi implementada através de um form do django.
+
+## 4. Estrutura das pastas
 
 - core
 - game
@@ -32,7 +30,7 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 - public
 - templates
 
-## 5.1. Distinções das Pastas
+### 4.1. Distinções das Pastas
 
 |Pasta|Função|
 |---|------|

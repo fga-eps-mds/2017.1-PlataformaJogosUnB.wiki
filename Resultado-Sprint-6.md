@@ -97,21 +97,6 @@ Em relação a história **08** a dificuldade de execução foi maior do que o p
         </table>
       </td>
     </tr>
-    <tr>
-      <th colspan=2><center>Melhorias<center></th>
-    </tr>
-    <tr>
-      <td colspan="2">
-        <table>
-          <tr>
-            <td>Fazer reuniões mais cedo</td>
-            <td>Mais estudo do instegrantes</td>
-            <td>Rushar nas issues</td>
-            <td>Aumentar a cobertura de teste</td>            
-          </tr>
-        </table>
-      </td>
-    </tr>
 </table>
 
 ## 2 - Indicadores de qualidade do código
@@ -129,30 +114,24 @@ O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
 ![Imagem1](imagem/sprints/sprint6/gpa.png)
 
-Como é observável na imagem acima, o GPA teve uma queda abrupta do índice 4 para o índice 2.3. O número de Issues identificadas pelas engines da ferramenta apontam que há entorno de 1.100 novos problemas.
+Nosso GPA possui o valor 2.97 com 67 Issues infelizmente ocorreu novamente um decressimo do seu valor nesta sprint.
 
 O qualidade do código do *backend* não foi alterada, e mantém-se bom, de acordo com os indicadores utilizados pela engine de análise da ferramenta.
 
-![Imagem1_back](imagem/sprints/sprint6/gpa_back.png)
+![Imagem1_back](imagem/sprints/sprint6/gpa_visao_geral.png)
 
-Já o código novo adicionado do *frontend* foi o responsável por abaixar tanto a qualidade do código. Os principais arquivos que estão com a qualidade baixa são os exibidos na imagem abaixo, sendo o pior deles o arquivo [MenuComponent](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/blob/d7ed56ad1af279dc6e23f094e24db02cee321122/frontend/assets/js/layout/MenuComponent.js). <br>
+Novamente o código adicionado ao *frontend* foi o responsável por abaixar tanto a qualidade do código. Os principais arquivos que estão com a qualidade baixa são os exibidos na imagem no tópico 2.2.2.
+
 Os problemas apresentados por estes arquivos são causados principalmente por erros na folhas de estilo definidas pelas comunidades do React, Babel e JavaScript. No projeto não havia sido configurada uma ferramenta de análise estática de código para o *frontend*, e portanto, não havia como os desenvolvedores verificarem a todo momento a qualidade do código que estavam desenvolvendo.
 
-![Imagem1_back](imagem/sprints/sprint6/gpa_front.png)
-
 As funcionalidades foram aceitas, pois houve um grande problema no gerenciamento da qualidade por não configurar antes do início do desenvolvimento uma ferramenta para isto. Como as funcionalidades estavam prontas, o Quality Manager realizou uma análise manual do código para identificar possíveis problemas durante o pull-request, e definiu que os problemas indicados pela ferramenta não são agravantes para as funcionalidades, como exemplo: não há alto grau de complexidade cliclomática, muitas duplicações de código, auto acoplamento entre os componentes e definiu aceitar as requisições de *merge*.
-<br>Como consequência, a equipe criou uma Issue de enhancement para garantir que os problemas sejam resolvidos o quanto antes. [Issue](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/67).
 
 #### 2.2.2 - Cobertura total do sistema
 
-A cobertura de código do sistema não sofreu alterações desde a sprint anterior, pois as histórias definidas para resolução de problemas no *backend* e que necessitassem dee realizar mudanças não foram aceitas, e portanto não houveram alterações.
-
-**Importante**: Não foi possível coletar a % de cobertura do código do *frontend*, mas é sabido que o valor é de 0%, pois não foi implementado nenhum teste paras as funcionalidades.
+A cobertura do código possui o valor de 94,403% o que indica que o valor base de 90% imposto pela disciplina foi aceito.
 
 ![Imagem](imagem/sprints/sprint6/cobertura.png)
 
 #### 2.2.3 - Cobertura individual por arquivos
 
 ![Imagem1](imagem/sprints/sprint6/cobertura_1.png)
-
-![Imagem2](imagem/sprints/sprint6/cobertura_2.png)
