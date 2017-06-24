@@ -6,6 +6,10 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 
 ## Tecnologias utilizadas no backend
 
+<a href="https://www.python.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/python.png" width=150 height=100></img></a>
+<a href="https://www.djangoproject.com/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/django.png" width=150 height=100></img></a>
+
+- Python
 - Framework Django  
 - Pytest (Ferramenta de teste)
 
