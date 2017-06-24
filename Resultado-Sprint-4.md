@@ -132,29 +132,23 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2 - Indicadores
 
 ### 2.2.1 - GPA
-O GPA geral do projeto foi medido de acordo com a imagem a seguir:
+A ferramenta CodeClimate fornece um gráfico resumo para o histórico do GPA e nele é possível ver que no dia de encerramento desta Sprint (06/06/2017), o valor do GPA foi de 2.92.
 
-![Imagem1](imagem/sprints/sprint3/gpa.png)
+![gpa4](imagem/sprints/sprint4/gpa.png)
 
-Como é observável na imagem acima, o GPA teve uma queda abrupta do índice 4 para o índice 2.3. O número de Issues identificadas pelas engines da ferramenta apontam que há entorno de 1.100 novos problemas.
+O fato de o valor estar tão baixo se mantém o mesmo, devido a problemática relatada na Sprint 3, em que o eslint não estava devidamente configurado. Porém, após a implantação desta ferramenta, percebe-se que a equipe aumentou o cuidado com a folha de estilo e qualidade do código do React. Como é possível ver no ultimo Pull-Request feito nesta sprint, em que não foram criadas novas Issues.
 
-O qualidade do código do *backend* não foi alterada, e mantém-se bom, de acordo com os indicadores utilizados pela engine de análise da ferramenta.
+![gpa_issues](imagem/sprints/sprint4/gpa_issues.png)
 
-![Imagem1_back](imagem/sprints/sprint3/gpa_back.png)
+O GPA geral da aplicação não foi coletado pelo Quality Manager. A ferramenta impossibilita a gerar o GPA de uma branch diferente da *default*. 
 
-Já o código novo adicionado do *frontend* foi o responsável por abaixar tanto a qualidade do código. Os principais arquivos que estão com a qualidade baixa são os exibidos na imagem abaixo, sendo o pior deles o arquivo [MenuComponent](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/blob/d7ed56ad1af279dc6e23f094e24db02cee321122/frontend/assets/js/layout/MenuComponent.js). <br>
-Os problemas apresentados por estes arquivos são causados principalmente por erros na folhas de estilo definidas pelas comunidades do React, Babel e JavaScript. No projeto não havia sido configurada uma ferramenta de análise estática de código para o *frontend*, e portanto, não havia como os desenvolvedores verificarem a todo momento a qualidade do código que estavam desenvolvendo.
-
-![Imagem1_back](imagem/sprints/sprint3/gpa_front.png)
-
-As funcionalidades foram aceitas, pois houve um grande problema no gerenciamento da qualidade por não configurar antes do início do desenvolvimento uma ferramenta para isto. Como as funcionalidades estavam prontas, o Quality Manager realizou uma análise manual do código para identificar possíveis problemas durante o pull-request, e definiu que os problemas indicados pela ferramenta não são agravantes para as funcionalidades, como exemplo: não há alto grau de complexidade cliclomática, muitas duplicações de código, auto acoplamento entre os componentes e definiu aceitar as requisições de *merge*.
-<br>Como consequência, a equipe criou uma Issue de enhancement para garantir que os problemas sejam resolvidos o quanto antes. [Issue](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/67).
+Este problema foi ocasionado pelo fato de terem aceitado outros Pull-Requests, antes que o QM tenha coletado este indicador, pelo fato de só ser gerado ao final da sprint.
 
 #### 2.2.2 - Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) o repositório antigo, que armazenava o código do frontend sofreu *merge* no repositório do projeto e portanto, toda a contribuição pode ser acompanhada apenas por este repositório. Neste gráfico cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/sprints/sprint3/adicoes_e_delecoes.png)
+![addrm]()
 
 A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signed-of-by* de cada commit.
 
@@ -174,20 +168,24 @@ A tabela a seguir mostra a razão de contribuição e razão de colaboração do
 |Victor|0,00|0,00|
 |Varley|1,69|46,33|
 
-Observa-se que muitos membros ficaram sem contribuição no projeto nessa sprint, e o fato se deve a não conclusão das histórias de usuário, ou por estarem com papeis que impossibilitem a colaboração via código, que seja identificada por este indicador.
-
-Também é notável pela tabela que os commits da equipe de desenvolvimento não modificou-se tanto em relação a Razão de colaboração (quantidades de linhas modificadas), pois a média foi de 41 com desvio padrão de 28.
-
 #### 2.2.3 - Cobertura total do sistema
 
-A cobertura de código do sistema não sofreu alterações desde a sprint anterior, pois as histórias definidas para resolução de problemas no *backend* e que necessitassem dee realizar mudanças não foram aceitas, e portanto não houveram alterações.
+Da sprint 3 para esta sprint, o sistema do backend sofreu alterações na cobertura de testes. Houve um aumento de aproximadamente 3% na cobertura geral.
+
+Isso se deve aos testes implementados para `backend/game/models`, `backend/media/models` e o uso adequado das classes de Factory disponíves no arquivo `backend/information/factory`.
+
+Os testse que estão críticos e que foram deixados de lado nesta sprint foram os `backend/media/admin`, `backend/game/admin`, `backend/media/forms` e `backend/game/utils/issue_handler` devido a complexidade necessária para testa-los. As demais classes com baixa cobertura, se dão ao fato de possuirem código que futuramente serão removidos.
 
 **Importante**: Não foi possível coletar a % de cobertura do código do *frontend*, mas é sabido que o valor é de 0%, pois não foi implementado nenhum teste paras as funcionalidades.
 
-![Imagem](imagem/sprints/sprint2/cobertura.png)
+![cobertura](imagem/sprints/sprint4/cobertura.png)
 
 #### 2.2.4 - Cobertura individual por arquivos
 
-![Imagem1](imagem/sprints/sprint2/cobertura_1.png)
+A seguir são apresentados apenas os arquivos que possuem baixa cobertura, pois todos os demais estão com 100% de cobertura.
 
-![Imagem2](imagem/sprints/sprint2/cobertura_2.png)
+![cobertura1](imagem/sprints/sprint4/cobertura_1.png)
+
+![cobertura2](imagem/sprints/sprint4/cobertura_2.png)
+
+![cobertura3](imagem/sprints/sprint4/cobertura_3.png)
