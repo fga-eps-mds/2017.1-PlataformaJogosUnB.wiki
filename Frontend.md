@@ -38,7 +38,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |package.json| Gerenciador de pacotes npm instalados localmente|
 |semantic-fix.js| Serve para instalar o less do Semantic UI|
 |webpack-stats.json| Contém informações sobre cada módulo incluído na sua compilação|
-|webpack.config.js| Contém as fongiuraçõe do webpack |
+|webpack.config.js| Contém as configurações do webpack |
 
 
 
