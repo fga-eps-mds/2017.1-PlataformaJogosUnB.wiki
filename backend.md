@@ -4,6 +4,11 @@
 
 Este documento é responsável pela apresentação da estrutura do backend da plataforma de jogos UnBGames com o objetivo de esclarecer a arquitetura da aplicação.
 
+## Tecnologias utilizadas no backend
+
+- Framework Django  
+- Pytest (Ferramenta de teste)
+
 ## 2. Estrutura das pastas
 
 - core
