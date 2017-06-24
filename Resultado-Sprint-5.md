@@ -136,27 +136,29 @@ Segue abaixo a interpretação de cada indicador.
 ### 2.2.1 - GPA
 O GPA geral do projeto foi medido de acordo com a imagem a seguir:
 
-![Imagem1](imagem/sprints/sprint3/gpa.png)
+![gpa1](imagem/sprints/sprint5/gpa.png)
 
-Como é observável na imagem acima, o GPA teve uma queda abrupta do índice 4 para o índice 2.3. O número de Issues identificadas pelas engines da ferramenta apontam que há entorno de 1.100 novos problemas.
+Assim como na sprint 4, o QM, responsável pela coleta do GPA não a realizou em tempo adequado, fazendo com que não fosse possível obter o valor preciso do GPA no dia 13/06/2017. E dessa forma, pela imagem acima, observa-se que o GPA estava entre os valores de 3.05 e 3.15.
 
-O qualidade do código do *backend* não foi alterada, e mantém-se bom, de acordo com os indicadores utilizados pela engine de análise da ferramenta.
+Não houve um crescimento acentuado, quando comparado com o resultado da sprint 4, entretanto, pelos resumos do Pull request que roda a integração contínua, é possível perceber que muitas issues são resolvidas e poucas criadas!
 
-![Imagem1_back](imagem/sprints/sprint3/gpa_back.png)
+![gpa2](imagem/sprints/sprint5/gpa_1.png)
 
-Já o código novo adicionado do *frontend* foi o responsável por abaixar tanto a qualidade do código. Os principais arquivos que estão com a qualidade baixa são os exibidos na imagem abaixo, sendo o pior deles o arquivo [MenuComponent](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/blob/d7ed56ad1af279dc6e23f094e24db02cee321122/frontend/assets/js/layout/MenuComponent.js). <br>
-Os problemas apresentados por estes arquivos são causados principalmente por erros na folhas de estilo definidas pelas comunidades do React, Babel e JavaScript. No projeto não havia sido configurada uma ferramenta de análise estática de código para o *frontend*, e portanto, não havia como os desenvolvedores verificarem a todo momento a qualidade do código que estavam desenvolvendo.
+![gpa3](imagem/sprints/sprint5/gpa_2.png)
 
-![Imagem1_back](imagem/sprints/sprint3/gpa_front.png)
+![gpa4](imagem/sprints/sprint5/gpa_3.png)
 
-As funcionalidades foram aceitas, pois houve um grande problema no gerenciamento da qualidade por não configurar antes do início do desenvolvimento uma ferramenta para isto. Como as funcionalidades estavam prontas, o Quality Manager realizou uma análise manual do código para identificar possíveis problemas durante o pull-request, e definiu que os problemas indicados pela ferramenta não são agravantes para as funcionalidades, como exemplo: não há alto grau de complexidade cliclomática, muitas duplicações de código, auto acoplamento entre os componentes e definiu aceitar as requisições de *merge*.
-<br>Como consequência, a equipe criou uma Issue de enhancement para garantir que os problemas sejam resolvidos o quanto antes. [Issue](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/67).
+Infelizmente, parte dessas resoluções de issues não foram causadas por melhorias no código, mas sim por deleções de arquivos, ou remoções de trechos de códigos como é possível ver no *trending* fornecido pela ferramenta Code Climate.
+
+![gpa5](imagem/sprints/sprint5/gpa_3_problem.png)
+
+Novamente, pelo problema ocasionado pelo QM não ter coletado as métricas, não foi possível realizar um acompanhamento adequado dos arquivos do backend e do frontend.
 
 #### 2.2.2 - Colaboração dos membros
 
 Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) o repositório antigo, que armazenava o código do frontend sofreu *merge* no repositório do projeto e portanto, toda a contribuição pode ser acompanhada apenas por este repositório. Neste gráfico cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
 
-![addrm](imagem/sprints/sprint3/adicoes_e_delecoes.png)
+![addrm]()
 
 A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signed-of-by* de cada commit.
 
@@ -176,20 +178,18 @@ A tabela a seguir mostra a razão de contribuição e razão de colaboração do
 |Victor|0,00|0,00|
 |Varley|1,69|46,33|
 
-Observa-se que muitos membros ficaram sem contribuição no projeto nessa sprint, e o fato se deve a não conclusão das histórias de usuário, ou por estarem com papeis que impossibilitem a colaboração via código, que seja identificada por este indicador.
-
-Também é notável pela tabela que os commits da equipe de desenvolvimento não modificou-se tanto em relação a Razão de colaboração (quantidades de linhas modificadas), pois a média foi de 41 com desvio padrão de 28.
-
 #### 2.2.3 - Cobertura total do sistema
 
-A cobertura de código do sistema não sofreu alterações desde a sprint anterior, pois as histórias definidas para resolução de problemas no *backend* e que necessitassem dee realizar mudanças não foram aceitas, e portanto não houveram alterações.
+Nessa sprint, a cobertura de testes do backend subiu novamente em 2%. Além de que foram removidos da análise de cobertura de código os próprios arquivos dos testes, ou seja, os diretórios de `<app>/test/` foram removidos.
 
-**Importante**: Não foi possível coletar a % de cobertura do código do *frontend*, mas é sabido que o valor é de 0%, pois não foi implementado nenhum teste paras as funcionalidades.
+Diferentemente das sprints anteriores, houve um grande esforço para implementar os testes de aceitação, entretanto, como a equipe não teve sucesso nesta implementação, a porcentagem de cobertura manteve-se em 0%.
 
-![Imagem](imagem/sprints/sprint2/cobertura.png)
+![Imagem](imagem/sprints/sprint5/cobertura.png)
 
 #### 2.2.4 - Cobertura individual por arquivos
 
-![Imagem1](imagem/sprints/sprint2/cobertura_1.png)
+Os arquivos que receberam testes foram os de `backend/media/forms`, `backend/media/admin`. Foram implementados mais funcionalidades no backend, entretanto foi utilizada a prática do Test Driven Developer (TDD), para tais funcionalidades e portanto, a cobertur de teste manteve-se.
 
-![Imagem2](imagem/sprints/sprint2/cobertura_2.png)
+![Imagem1](imagem/sprints/sprint5/cobertura_1.png)
+
+![Imagem2](imagem/sprints/sprint5/cobertura_2.png)
