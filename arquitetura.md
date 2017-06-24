@@ -20,6 +20,11 @@ O MTV do Django agora será estruturado da seguinte maneira:
 
 - Model
 - Frontend
-- View 
+- View
+
+Não seguindo dessa maneira, a estrutura padrão da arquitetura MTV padrão do Django.
+
+A seguir será apresentado umas imagem que representa a arquitetura do sistema:
+
 
 **Imagem com Arquitetura**
