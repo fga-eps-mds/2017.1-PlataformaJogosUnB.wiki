@@ -17,7 +17,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - node_modules
 - public
 
-## 3.1. Distinções das Pastas
+### 3.1. Distinções das Pastas
 
 |Pasta|Função|
 |---|------|
@@ -35,7 +35,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - webpack-stats.json
 - webpack.config.js
 
-## 4.1. Distinções dos arquivos
+### 4.1. Distinções dos arquivos
 
 |Arquivo|Função|
 |---|------|
@@ -53,7 +53,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - resources
 - routes
 
-## 5.1 Distinções do Assets
+### 5.1 Distinções do Assets
 |Pasta|Função|
 |---|------|
 |components| Responsável por armazenar os componentes que exercem busca no banco e são dinâmicos |
