@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Este documento é responsável pela apresentação da estrutura do frontend da plataforma de jogos unbgames com o objetivo de esclarecer como funciona a parte visual da aplicação.
+Este documento é responsável pela apresentação da estrutura do frontend da plataforma de jogos unbgames com o objetivo de esclarecer a arquitetura da aplicação.
 
 ## 2. Estrutura das pastas
 
