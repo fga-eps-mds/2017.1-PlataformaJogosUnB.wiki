@@ -3,11 +3,6 @@
 1. [Introdução](#1---introdução)
 2. [Acompanhamento das Sprints](#2---acompanhamento-das-sprints)
 3. [Custo](#3---custo)
-4. [Valor Planejado & Custo Real](#4---valor-planejado-e-custo-real-)
-6. [Variação do Custo e Variação do Prazo](#6---variação-do-custo-(CV)-e-variação-do-prazo-(SV))
-7. [Índice de Desempenho de Custo e Índice de Desempenho de Prazo](#7---índice-de-desempenho-de-custo-e-índice-de-Desempenho-de-prazo)
-8. [Custo da Release](#1---custo-da-release)
-9. [Planilha](#1---planilha)
 
 
 Este documento descreve o cáculo dos custos do projeto em relação à segunda release.
@@ -43,11 +38,11 @@ Logo o custo diário da equipe é:
 
 Ocorreram 2 tipos de _sprints_ de 7 e de 10 dias, as _sprints_ de 7 dias tem o custo de R$ 3.580,20 e as de 10 dias com custo de R$ 4.972,50. Como foi previsto o desenvolvimento durante 7 semanas, o valor planejado para a release (BAC) foi de R$ 26.453,70.
 
-## 4 - Valor Planejado (PV) e Custo Real (AC)
+## 3.1 - Valor Planejado (PV) e Custo Real (AC)
 
 A EVM foi toda baseada no valor da _sprint_, ou seja, independentemente de quantos pontos fossem planejados para aquela _sprint_ específica, o custo dela não muda. Ou seja, o custo real não seria abaixo e nem acima do que foi planejado, ele seria igual, mesmo que a equipe não entregasse ou entregasse além do que foi planejado.
 
-## 5 - Valor Agregado (EV)
+## 3.2 - Valor Agregado (EV)
 
 Diferente do valor planejado e do custo real, o valor agregado se difere em cada _sprint_ dependendo do desempenho da equipe na mesma. O valor agregado é um indicador da produtividade da equipe refletida no custo, onde é possível perceber se a equipe está fazendo as entregas conforme o planejado. Para o cálculo do valor agregado, é necessário saber a Porcentagem Concluída na _Sprint_ (PPC) e o Valor Planejado (PV).
 
@@ -57,7 +52,7 @@ Diferente do valor planejado e do custo real, o valor agregado se difere em cada
 
 Onde, PC = Pontos Concluídos e PP = Pontos Planejados
 
-## 6 - Variação do Custo (CV) e Variação do Prazo (SV)
+## 3.3 - Variação do Custo (CV) e Variação do Prazo (SV)
 
 As variações de custo e de prazo tiveram valores iguais em todas as _sprints_ por consequência de serem calculadas de acordo com o custo real e valor planejado, respectivamente.
 
@@ -65,7 +60,7 @@ As variações de custo e de prazo tiveram valores iguais em todas as _sprints_ 
 |:------------:|
 | SV = EV - PV |
 
-## 7 - Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
+## 3.4 - Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
 
 Assim como as variações, os índices refletiram a mesma característica, onde seus valores são iguais nas _sprints_. A fórmula para o cálculo destes índices encontra-se abaixo:
 
@@ -73,7 +68,7 @@ Assim como as variações, os índices refletiram a mesma característica, onde 
 |:------------:|
 | SV = EV / PV |
 
-## 8 - Custo da Release
+## 3.5 - Custo da Release
 
 Assumindo que todos os equipamentos já foram gastos e calculados na Release 1, este é o custo da 2ª Release.
 
@@ -83,6 +78,8 @@ Assumindo que todos os equipamentos já foram gastos e calculados na Release 1, 
 | **Custo Total** | **-** | **-** | **R$ 26.453,70** |
 ----
 
-## 9 - Planilha
+## 3.6 - Planilha
+
+Abaixo tem um print mostrando os valores do projeto descritos acima.
 
 ![EVM](imagem/evm.png)
