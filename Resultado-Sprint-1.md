@@ -48,9 +48,11 @@
 
 #### 1.3.1 Interpretação
 
-1. Mesmo não conseguindo finalizar todas as histórias da Sprint0, o backlog da Sprint 1 foi maior pois a Sprint teve maior duração (de 7 para 10 dias), e as histórias não foram finalizadas por poucas tasks, logo com alguns dias a mais seria possível finaliza-las.
+1. Foram planejados apenas 11 pontos novos para a sprint 1.
 
-2. A entrega de valor agregado foi maior, porém não alcançou todo o planejado novamente.
+2. Foram entregues 30 pontos, os 19 pontos extras são referêntes as histórias técnicas e de usuário que não foram entregues na sprint passada.
+
+3. A média melhorou de 22 para 26 pontos, isso é reflete a produtividade da equipe.
 
 ### 1.4 - Quadro de conhecimentos
 

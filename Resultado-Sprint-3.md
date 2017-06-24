@@ -57,6 +57,14 @@ Nesta Sprint a maioria das histórias foram entregues e uma história técnica s
 
 O velocity da equipe está em constante mudança, isso se deve a inexperiência da equipe e erros nos planejamentos das Sprints também. É esperado que a partir da próxima Sprint, sejam entregues todas as Histórias planejadas devido ao grande amadurecimento da equipe nesta segunda fase da disciplina.
 
+1. Foram planejados 10 novos pontos para o projeto e entregues 20. Isso se deve as histórias não entregues na sprint passada.
+
+2. A média veio a decrescer novamente, a integração do React como nova tecnologia vem interferindo no desempenho da equipe.
+
+3. Como é possível ver na tabela de retrospectiva, a equipe se encontra desmotivada, melhorias de motivação foram levantadas para melhorar este ponto.
+
+4. O acréscimo de uma história técnica de 8 pontos também interferiu no velocity.
+
 ### 1.4 - Quadro de conhecimentos
 
 ![Conhecimento](imagem/sprints/sprint3/conhecimento.png)

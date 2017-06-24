@@ -40,11 +40,15 @@
 
 Nesta Sprint apenas metade das histórias planejadas foram executadas, pois:
 
-1. Após a finalização da integração entre as tecnologias Django e React, todas as histórias não aprovadas estão relacionadas com o front-end (React). Pois e equipe ainda não tem maturidade no desenvolvimento com esta tecnologia.
+1. Nesta sprint foram planejados 13 pontos e executados 14 pontos.
 
-2. Colocar mais duplas e histórias voltadas para o front-end do projeto foi a decisão tomada para que mais membros tivessem contato com a tecnologia e nas sprints seguintes o conhecimento se espalhar melhor pela equipe.
+2. O planejamento foi feito abaixo da média, pois tiveram histórias que não foram entregues na sprint passada, e elas foram feitas nesta sprint.
 
-3. Com a real implementação do front-end foi possível finalmente visualizar a real "cara" do projeto, então percebeu-se que nenhuma dessas histórias trouxe o valor agregado suficiente para serem aceitas.
+3. Após a finalização da integração entre as tecnologias Django e React, todas as histórias não aprovadas estão relacionadas com o front-end (React). Pois e equipe ainda não tem maturidade no desenvolvimento com esta tecnologia.
+
+4. Colocar mais duplas e histórias voltadas para o front-end do projeto foi a decisão tomada para que mais membros tivessem contato com a tecnologia e nas sprints seguintes o conhecimento se espalhar melhor pela equipe.
+
+5. Com a real implementação do front-end foi possível finalmente visualizar a real "cara" do projeto, então percebeu-se que nenhuma dessas histórias trouxe o valor agregado suficiente para serem aceitas.
 
 ### 1.3 - Velocity
 

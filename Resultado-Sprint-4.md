@@ -45,7 +45,13 @@ Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado
 
 #### 1.3.1 Interpretação
 
-O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints estarem sendo melhor planejadas e que a equipe esta encontrando seu ritmo e motivada para aumenta lo.
+O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints estarem sendo melhor planejadas e que a equipe esta encontrando seu ritmo e motivada para aumenta-lo.
+
+1. Foram planejados 16 pontos e aceitos apenas 9.
+
+2. A média teve um acréscimo para esta sprint porém infelizmente não conseguimos cumpri-la.
+
+3. A dificuldade com o React e imaturidade da equipe com esta tecnologia interfere no planejamento.
 
 ### 1.4 - Quadro de conhecimentos
 
@@ -140,7 +146,7 @@ O fato de o valor estar tão baixo se mantém o mesmo, devido a problemática re
 
 ![gpa_issues](imagem/sprints/sprint4/gpa_issues.png)
 
-O GPA geral da aplicação não foi coletado pelo Quality Manager. A ferramenta impossibilita a gerar o GPA de uma branch diferente da *default*. 
+O GPA geral da aplicação não foi coletado pelo Quality Manager. A ferramenta impossibilita a gerar o GPA de uma branch diferente da *default*.
 
 Este problema foi ocasionado pelo fato de terem aceitado outros Pull-Requests, antes que o QM tenha coletado este indicador, pelo fato de só ser gerado ao final da sprint.
 
