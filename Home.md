@@ -1,6 +1,6 @@
 # UnbGames
 
-[UniGames](https://fga.unb.br)
+[UnbGames](https://fga.unb.br)
 
 <p align="justify">Projeto desenvolvido por alunos da Universidade de Brasília, com propósito de planejar e desenvolver uma plataforma no qual serão disponibilizados jogos produzidos em disciplinas e projetos criados pelos próprios estudantes.
 
