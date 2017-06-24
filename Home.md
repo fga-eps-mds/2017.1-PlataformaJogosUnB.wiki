@@ -1,4 +1,4 @@
-# UniGames
+# UnbGames
 
 [UniGames](https://fga.unb.br)
 
