@@ -24,10 +24,10 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Não concluída|5|Victor e Artur Bersan|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Não concluída|5|Rafael e Vinícius|
-|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Removida do backlog|3|Letícia e Arthur Temporim|
-|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Concluída|5|Marcelo e Ícaro|
+|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Concluída|5|Matheus Miranda e Varley|
+|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Concluída|5|Artur Bersan e Victor Leite|
+|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Concluída|5|Eduardo Nunes e Vinicius Bernardo|
+|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/135)|Concluída|5|Arthur Temporim e Rafael Bragança|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
