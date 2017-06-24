@@ -20,7 +20,8 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 
 ## Diagrama de Pacote
 
-<a href="https://www.sqlite.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/classdiagramr2.png"></img></a>
+<a><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/classdiagramr2.png"></img></a>
+
 ## 2. Estrutura das pastas
 
 - core
