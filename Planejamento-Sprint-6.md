@@ -40,7 +40,7 @@ Não houve mudanças nos papéis desempenhados.
 
 ## 3 - Pareamento
 
-O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4](resultado-sprint-5#14---quadro-de-conhecimentos) de forma que a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história e que as equipes tivessem horários disponivéis em comum para facilitar a prática de pareamento.
+O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 5](resultado-sprint-5#14---quadro-de-conhecimentos) de forma que a dupla conseguisse desenvolver a US durante a *sprint* e o conhecimento fosse compartilhado e isto implica que no mínimo 1 da dupla deve ter o conhecimento necessário para desenvolver a história e que as equipes tivessem horários disponivéis em comum para facilitar a prática de pareamento.
 
 ![pareamento](imagem/sprints/sprint6/pareamento.png)
 
@@ -48,7 +48,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4
 
 ### 4.1 - Sprint anteriores
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 5, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 5](Resultado-Sprint-5), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 5, mas que são dívidas da *sprint* anterior. Na execução da [Sprint 5](Resultado-Sprint-5), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
@@ -56,10 +56,11 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4
 |[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Rafael e Vinícius|
 |[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
 
+Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85), ela foi removida do backlog da sprint devido a sua inviabilidade, porém durante a implementação da [US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69) foi descoberto como implementa-la, por isso ela voltou para o backlog como dívida técnica.
 
 ### 4.2 - Novas histórias
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 5. Foram puxadas e pontuadas as histórias do Backlog de histórias, no qual foram selecionadas histórias de novas funcionalidades e histórias técnicas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 6. Foram selecionadas e pontuadas as histórias do Backlog de histórias, no qual foram selecionadas histórias de novas funcionalidades e histórias técnicas.
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
