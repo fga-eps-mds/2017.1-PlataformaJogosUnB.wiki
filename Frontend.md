@@ -40,7 +40,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 |webpack-stats.json| Contém informações sobre cada módulo incluído na sua compilação|
 |webpack.config.js| Contém as configurações do webpack |
 
-## 4 Estrutura do Assets
+## 4. Estrutura do Assets
 
 - components
 - layout
