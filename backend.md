@@ -11,6 +11,10 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 <a href="https://docs.pytest.org/en/latest/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/pytest.png" width=150 height=100></img></a>
 <a href="http://www.django-rest-framework.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/djangorest.png" width=150 height=100></img></a>
 
+### Banco de dados (Produção)
+
+<a href="https://www.postgresql.org/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/postgresql.png" width=150 height=100></img></a>
+
 ## 2. Estrutura das pastas
 
 - core
