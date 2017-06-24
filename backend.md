@@ -6,22 +6,22 @@ Este documento é responsável pela apresentação da estrutura do backend da pl
 
 ## 2. Estrutura das pastas
 
-- tests
-- assets
-- jest_0
-- node_modules
+- core
+- game
+- information
+- media
 - public
+- templates
 
 ## 2.1. Distinções das Pastas
 
 |Pasta|Função|
 |---|------|
-|tests| Responsável pelo armazenamento de arquivos de test do frontend |
-|assets| Armazena todo os componentes do React e renderiza toda a parte visual do site |
-|assets/components| Armazena os componentes React |
-|jest_0| Dependências da ferramenta de teste Jest |
-|node_modules| Diretório de armazenamento de pacotes node instalados contextualizado ao que a plataforma requer|
-|public| Responsável pelo armazenamento das mídias|
+|core| A central responsável para munir em recursos os demais app's |
+|game| App django responsável por toda a aplicação relacionada aos jogos |
+|informations| App django responsável por toda a aplicação relacionada as informações |
+|media| App django responsável por toda a aplicação relacionada as midias|
+|templates| Contém a única pagina do jogo da aplicação Single Page responsável por importar as demais páginas|
 
 ## 3. Estrutura dos Arquivos de configurações
 
