@@ -9,6 +9,7 @@
 * [Arquitetura](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/arquitetura)
 * [Backend](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/backend)
 * [Frontend](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/frontend)
+* [EVM](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/EVM)
 
 ### Sprints
 
