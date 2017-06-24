@@ -48,6 +48,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 - resources
 - routes
 
+## 4.1 Distinções do Assets
 |Pasta|Função|
 |---|------|
 |components| Responsável por armazenar os componentes que exercem busca no banco e são dinâmicos |
