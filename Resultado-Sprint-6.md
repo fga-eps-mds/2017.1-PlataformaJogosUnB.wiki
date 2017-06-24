@@ -24,6 +24,8 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Rafael e Vinícius|
+|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Concluída|3|Letícia e Arthur Temporim|
 |[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Concluída|5|Matheus Miranda e Varley|
 |[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Concluída|5|Artur Bersan e Victor Leite|
 |[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Concluída|5|Eduardo Nunes e Vinicius Bernardo|
