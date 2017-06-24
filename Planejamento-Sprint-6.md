@@ -34,7 +34,7 @@
 |Desenvolvedor|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
 |Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
-### 2.1 - Mudança Papéis
+### 2.1 - Mudanças
 
 Não houve mudanças nos papéis desempenhados.
 

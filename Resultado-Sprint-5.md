@@ -154,31 +154,7 @@ Infelizmente, parte dessas resoluções de issues não foram causadas por melhor
 
 Novamente, pelo problema ocasionado pelo QM não ter coletado as métricas, não foi possível realizar um acompanhamento adequado dos arquivos do backend e do frontend.
 
-#### 2.2.2 - Colaboração dos membros
-
-Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) o repositório antigo, que armazenava o código do frontend sofreu *merge* no repositório do projeto e portanto, toda a contribuição pode ser acompanhada apenas por este repositório. Neste gráfico cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
-
-![addrm]()
-
-A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signed-of-by* de cada commit.
-
-|Membro de MDS|Razão de contribuição|Razão colaboração|
-|-------------|---------------------|---------------------|
-|Arthur|0|0|
-|Artur|0|0|
-|Eduardo|1,95|48,67|
-|Ícaro|1,93|97,40|
-|João|3,56|32,33|
-|Letícia|35,75|40,09|
-|Marcelo|4,38|8,60|
-|Matheus|0,00|0,00|
-|Rafael|0,00|0,00|
-|Thiago|2,51|31,00|
-|Vinícius|2,34|24,25|
-|Victor|0,00|0,00|
-|Varley|1,69|46,33|
-
-#### 2.2.3 - Cobertura total do sistema
+#### 2.2.2 - Cobertura total do sistema
 
 Nessa sprint, a cobertura de testes do backend subiu novamente em 2%. Além de que foram removidos da análise de cobertura de código os próprios arquivos dos testes, ou seja, os diretórios de `<app>/test/` foram removidos.
 
@@ -186,7 +162,7 @@ Diferentemente das sprints anteriores, houve um grande esforço para implementar
 
 ![Imagem](imagem/sprints/sprint5/cobertura.png)
 
-#### 2.2.4 - Cobertura individual por arquivos
+#### 2.2.3 - Cobertura individual por arquivos
 
 Os arquivos que receberam testes foram os de `backend/media/forms`, `backend/media/admin`. Foram implementados mais funcionalidades no backend, entretanto foi utilizada a prática do Test Driven Developer (TDD), para tais funcionalidades e portanto, a cobertur de teste manteve-se.
 

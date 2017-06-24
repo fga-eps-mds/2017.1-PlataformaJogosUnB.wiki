@@ -49,9 +49,9 @@
 |Desenvolvedor|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
 |Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
-### 2.1 - Mudança Papéis
+### 2.1 - Mudanças
 
-Não houve mudanças nos papéis desempenhados.
+Nesta quarta sprint foi decidido que não iriam mais ser calculadas razões de colaboração e contribuição. Isto é devido ao fato de que a equipe consentiu que tais métricas não estavam sendo realmente relevantes na avaliação da produção dos membros. Como alternativa ao incentivo da participação dos membros, foram marcadas reuniões em que as duplas de pareamento se ajudavam.
 
 ## 3 - Pareamento
 

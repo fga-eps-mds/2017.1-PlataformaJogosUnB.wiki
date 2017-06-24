@@ -143,35 +143,7 @@ Os problemas apresentados por estes arquivos são causados principalmente por er
 As funcionalidades foram aceitas, pois houve um grande problema no gerenciamento da qualidade por não configurar antes do início do desenvolvimento uma ferramenta para isto. Como as funcionalidades estavam prontas, o Quality Manager realizou uma análise manual do código para identificar possíveis problemas durante o pull-request, e definiu que os problemas indicados pela ferramenta não são agravantes para as funcionalidades, como exemplo: não há alto grau de complexidade cliclomática, muitas duplicações de código, auto acoplamento entre os componentes e definiu aceitar as requisições de *merge*.
 <br>Como consequência, a equipe criou uma Issue de enhancement para garantir que os problemas sejam resolvidos o quanto antes. [Issue](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/67).
 
-#### 2.2.2 - Colaboração dos membros
-
-Os indicadores de colaboração dos membros pode ser visto no gráfico dos seguintes repositórios [commits do github API](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/graphs/contributors) o repositório antigo, que armazenava o código do frontend sofreu *merge* no repositório do projeto e portanto, toda a contribuição pode ser acompanhada apenas por este repositório. Neste gráfico cada colaborador da equipe de desenvolvimento obteve uma taxa de contribuição e de colaboração no projeto.
-
-![addrm](imagem/sprints/sprint3/adicoes_e_delecoes.png)
-
-A tabela a seguir mostra a razão de contribuição e razão de colaboração dos membros. Para chegar aos valores desses indicadores foram usados os commits dos desenvolvedores avaliando também o *signed-of-by* de cada commit.
-
-|Membro de MDS|Razão de contribuição|Razão colaboração|
-|-------------|---------------------|---------------------|
-|Arthur|0|0|
-|Artur|0|0|
-|Eduardo|1,95|48,67|
-|Ícaro|1,93|97,40|
-|João|3,56|32,33|
-|Letícia|35,75|40,09|
-|Marcelo|4,38|8,60|
-|Matheus|0,00|0,00|
-|Rafael|0,00|0,00|
-|Thiago|2,51|31,00|
-|Vinícius|2,34|24,25|
-|Victor|0,00|0,00|
-|Varley|1,69|46,33|
-
-Observa-se que muitos membros ficaram sem contribuição no projeto nessa sprint, e o fato se deve a não conclusão das histórias de usuário, ou por estarem com papeis que impossibilitem a colaboração via código, que seja identificada por este indicador.
-
-Também é notável pela tabela que os commits da equipe de desenvolvimento não modificou-se tanto em relação a Razão de colaboração (quantidades de linhas modificadas), pois a média foi de 41 com desvio padrão de 28.
-
-#### 2.2.3 - Cobertura total do sistema
+#### 2.2.2 - Cobertura total do sistema
 
 A cobertura de código do sistema não sofreu alterações desde a sprint anterior, pois as histórias definidas para resolução de problemas no *backend* e que necessitassem dee realizar mudanças não foram aceitas, e portanto não houveram alterações.
 
@@ -179,7 +151,7 @@ A cobertura de código do sistema não sofreu alterações desde a sprint anteri
 
 ![Imagem](imagem/sprints/sprint6/cobertura.png)
 
-#### 2.2.4 - Cobertura individual por arquivos
+#### 2.2.3 - Cobertura individual por arquivos
 
 ![Imagem1](imagem/sprints/sprint6/cobertura_1.png)
 
