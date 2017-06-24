@@ -7,7 +7,7 @@ Este documento é responsável pela apresentação da estrutura do frontend da p
 ## 2. Tecnologias utilizadas
 
 <a href="https://facebook.github.io/react/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/react.png" width=150 height=100></img></a>
-<a href="https://facebook.github.io/react/"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/jest.png" width=150 height=100></img></a>
+<a href="https://facebook.github.io/jest/docs/tutorial-react.html"><img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/jest.png" width=150 height=100></img></a>
 
 - React (Biblioteca JavaScript)
 - Jest(Ferramenta de teste)
