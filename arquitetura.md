@@ -10,7 +10,7 @@
 
 ### 1. Introdução
 
-<p align="justify">Este documento apresenta a arquitetura do sistema, fazendo um comparativo entre as mudanças aplicadas a nível arquitetural da aplicação. Na primeira release foi planejado utilizar o padrão do Django MTV como o explicado no documento [Arquitetura Primeira Release](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura) já com o a biblioteca React.js, mas a equipe ainda não tinha a arquitetura madura sobre como a biblioteca iria ser aptada para o projeto.
+<p align="justify">Este documento apresenta a arquitetura do sistema, fazendo um comparativo entre as mudanças aplicadas a nível arquitetural da aplicação. Na primeira release foi planejado utilizar o padrão do Django MTV como o explicado no documento [ Arquitetura Primeira Release ](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Documento-de-Arquitetura) já com o a biblioteca React.js, mas a equipe ainda não tinha a arquitetura madura sobre como a biblioteca iria ser aptada para o projeto.
 
 ### 2. Representação da Arquitetura
 
