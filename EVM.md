@@ -4,9 +4,13 @@
 
 ## 1 - Introdução
 
-## 2 - Acompanhamento da EVM
+Este documento descreve o cáculo dos custos do projeto em relação à segunda release.
 
-Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento atual. Mas a EVM completa encontra-se neste [link](https://docs.google.com/spreadsheets/d/17on1KDcRnrKlE8YH9s4hGL9xNCySkgSEadI92JoBMMk/edit?usp=sharing). Para melhor entendimento, abaixo está sendo explicado como foi executada a EVM.
+Para a construção deste artefato, foi usado como base este [documento](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Earned-Value-Management-(EVM)) criado pelo grupo [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki). A execução do EVM foi feito na seguinte [planilha](https://docs.google.com/spreadsheets/d/17on1KDcRnrKlE8YH9s4hGL9xNCySkgSEadI92JoBMMk/edit?usp=sharing) também criada pelo grupo [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki).
+
+## Acompanhamento das Sprints
+
+O grupo de GPP elaborou a seguinte [planilha](https://docs.google.com/spreadsheets/d/1em0jvtqeha_Y3LAr3utSNE2W3DxzO-ikIQjkIJjvWwU/edit?usp=sharing) para organizar os dados referente à execução da sprint.
 
 ### _Sprints_
 
