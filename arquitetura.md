@@ -25,14 +25,13 @@ O MTV do Django agora será estruturado da seguinte maneira:
 
 A seguir será apresentado umas imagem que representa a arquitetura do sistema:
 
-![Representação da Arquitetura na R2](/imagem/tecnologia/arquitetura-2.png)
-<img src="/imagem/tecnologia/arquitetura-2.png">
-<center><strong>Imagem 1 - </strong> Representação da arquitetura que será adotada no projeto </center>
 <img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/arquitetura-2.png" ></img>
+<center><strong>Imagem 1 - </strong> Representação da arquitetura que será adotada no projeto </center>
+
 
 #### 2.1 Visão lógica
 
-![Diagrama da lógica de visão](/imagem/tecnologia/diagrama-requisicao.png)
+<img src="https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnb/wiki/imagem/tecnologia/diagrama-requisicao.png" ></img>
 <center><strong>Imagem 2 - </strong> Representação da arquitetura que será adotada no projeto </center>
 
 
