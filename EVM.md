@@ -3,11 +3,12 @@
 1. [Introdução](#1---introdução)
 2. [Acompanhamento das Sprints](#2---acompanhamento-das-sprints)
 3. [Custo](#3---custo)
-1. [Introdução](#1-introdução)
-1. [Introdução](#1-introdução)
-1. [Introdução](#1-introdução)
+4. [Valor Planejado & Custo Real](#4---valor-planejado-e-custo-real-)
+6. [Variação do Custo e Variação do Prazo](#6---variação-do-custo-(CV)-e-variação-do-prazo-(SV))
+7. [Índice de Desempenho de Custo e Índice de Desempenho de Prazo](#7---índice-de-desempenho-de-custo-e-índice-de-Desempenho-de-prazo)
+8. [Custo da Release](#1---custo-da-release)
+9. [Planilha](#1---planilha)
 
-## 1 - Introdução
 
 Este documento descreve o cáculo dos custos do projeto em relação à segunda release.
 
@@ -72,7 +73,7 @@ Assim como as variações, os índices refletiram a mesma característica, onde 
 |:------------:|
 | SV = EV / PV |
 
-## 8 - Custo da _Release_
+## 8 - Custo da Release
 
 Assumindo que todos os equipamentos já foram gastos e calculados na Release 1, este é o custo da 2ª Release.
 
