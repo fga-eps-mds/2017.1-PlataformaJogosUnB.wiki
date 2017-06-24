@@ -67,39 +67,32 @@ Em relação a história **08** a dificuldade de execução foi maior do que o p
       <td>
         <table>
           <tr>
-            <td>Quinta e sábado produtivo</td>
-            <td>Pareamento</td>
+            <td>Super pareamento na casa do Edu</td>
+            <td>Front-End ter ficado bolado</td>
           </tr>
           <tr>
-            <td>Adequação do papéis aos perfis dos membros</td>
-            <td>Maior quantidade de reuniões</td>
+            <td>Amadurecimento da equipe</td>
+            <td>SM trabalhando</td>
           </tr>
           <tr>
-            <td>Entregas antes do prazo</td>
-            <td>Maior quantidade de entregas</td>
+            <td>Dividir as atividades em issues</td>
+            <td>Recebimento dos pacotes dos jogos</td>
           </tr>
           <tr>
-            <td>Nivelamento do conhecimento</td>
-            <td>Reuniões diárias produtivas e maior comunicação no slack</td>
+            <td>TDD executado em HUs do back-end</td>
+            <td>Implementação de testes de aceitação no backend e front-end</td>
           </tr>
         </table>
       </td>
       <td>
         <table>
           <tr>
-            <td>Descuido da qualidade</td>
-            <td>Falha no planejamento</td>
+            <td>Falta de tempo</td>
+            <td>Dificuldade com JS</td>
           </tr>
           <tr>
-            <td>Compatibilidade de tempo entre os membros da dupla</td>
-            <td>Falta de atenção nos merges</td>
-          </tr>
-          <tr>
-            <td>Bersan agoniado</td>
-            <td>Organização das pastas</td>
-          </tr>
-          <tr>
-            <td colspan=2>Galera não esta se dedicando ao máximo</td>
+            <td>Issues incompletas</td>
+            <td>Falta de Testes</td>
           </tr>
         </table>
       </td>
@@ -111,15 +104,10 @@ Em relação a história **08** a dificuldade de execução foi maior do que o p
       <td colspan="2">
         <table>
           <tr>
-            <td>Super Pairing nas audas de GPP / MDS</td>
-            <td>Definir bem o que a dupla deve fazer</td>
-            <td>Dar o pull na devel antes de dar pull request</td>
-            <td>Melhorar comunicação entre os membros na hora de escolher as duplas</td>
-            <td>Começar o quanto antes as histórias</td>
-            <td>PO e QM ter mais cuidado</td>
-            <td>Notificar mudanças críticas no slack</td>
-            <td>Ajustar os nomes das pastas</td>
-            <td>Reuniões na semana com mais frequência</td>
+            <td>Fazer reuniões mais cedo</td>
+            <td>Mais estudo do instegrantes</td>
+            <td>Rushar nas issues</td>
+            <td>Aumentar a cobertura de teste</td>            
           </tr>
         </table>
       </td>
