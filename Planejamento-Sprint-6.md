@@ -53,7 +53,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 5
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
 |[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu como usuário, gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Victor e Artur Bersan|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Rafael e Vinícius|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Vinícius Eduardo|
 |[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
 
 Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85), ela foi removida do backlog da sprint devido a sua inviabilidade, porém durante a implementação da [US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69) foi descoberto como implementa-la, por isso ela voltou para o backlog como dívida técnica.
