@@ -3,6 +3,10 @@
     :ballot_box_with_check: todo
     -->
 ## Release 2
+
+## Apresentação
+
+*  [Apresentação da release 2](apresentacao2.pdf)
 ### Projeto
 * [Planejamento release 2](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Planejamento-da-release-2)
 * [Metodologia do projeto](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Metodologia-do-projeto)
