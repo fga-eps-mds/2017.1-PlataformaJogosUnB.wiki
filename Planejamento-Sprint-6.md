@@ -2,7 +2,6 @@
 
 1. [Informações básicas](#1---informações-básicas)
 1. [Papéis](#2---papéis)
-    1. [Mudança Papéis](#21---mudança-papéis)
 1. [Pareamento](#3---pareamento)
 1. [Histórias planejadas](#4---histórias-planejadas)
 
@@ -33,10 +32,6 @@
 |Desenvolvedor|Thiago Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
 |Desenvolvedor|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
 |Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-
-### 2.1 - Mudanças
-
-Não houve mudanças nos papéis desempenhados.
 
 ## 3 - Pareamento
 

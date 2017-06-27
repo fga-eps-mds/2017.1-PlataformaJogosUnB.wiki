@@ -18,21 +18,6 @@
 |**Pontos planejados**|27|
 
 ## 2 - Papéis
-<!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
-||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
-||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
-||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-||João Robson|[@joaorobson](https://github.com/joaorobson)|
-||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
--->
-
 
 |Papel|Nome|Github|
 |:---:|:--:|:--:|
@@ -50,7 +35,7 @@
 |Desenvolvedor|Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
 |Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
 
-### 2.1 - Mudanças
+### 2.1 - Mudança de papéis
 
 Diferentemente do ocorrido na [Sprint 1](Planejamento-Sprint-1) o papel de Quality Manager não será dedicado a garantir a qualidade do software coletando as métricas. Entre quarta a sexta, ele irá parear com a equipe ou resolver alguma pendencia da sprint e de sábado a terça(quando as histórias costumam a ser terminadas) ele irá coletar as métricas e garantir a qualidade do software.
 

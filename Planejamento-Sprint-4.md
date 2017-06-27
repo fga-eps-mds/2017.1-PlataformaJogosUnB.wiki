@@ -1,8 +1,8 @@
 ## Sumário
 
 1. [Informações básicas](#1---informações-básicas)
-1. [Papéis](#2---papéis)
-    1. [Mudança Papéis](#21---mudança-papéis)
+    1. [Mudanças](#11---mudanças)
+1. [Papéis](#2---papéis)    
 1. [Pareamento](#3---pareamento)
 1. [Histórias planejadas](#4---histórias-planejadas)
 
@@ -17,21 +17,12 @@
 |**Duração**|7 dias|
 |**Pontos planejados**|22|
 
+## 1.1 - Mudanças
+
+Nesta quarta sprint foi decidido que não iriam mais ser calculadas razões de colaboração e contribuição. Isto é devido ao fato de que a equipe consentiu que tais métricas não estavam sendo realmente relevantes na avaliação da produção dos membros. Como alternativa ao incentivo da participação dos membros, foram marcadas reuniões em que as duplas de pareamento se ajudavam.
+
+
 ## 2 - Papéis
-<!--||Arthur Temporim|[@arthurTemporim](https://github.com/arthurTemporim)|
-||Artur Bersan|[@arturbersan](https://github.com/arturbersan)|
-||Eduardo Nunes|[@eduardonunes2525](https://github.com/eduardonunes2525)|
-||Marcelo Ferreira|[@marcelohpf](https://github.com/marcelohpf)|
-||Matheus Miranda|[@MatheusMiranda](https://github.com/MatheusMiranda)|
-||Ícaro Pires de Souza Aragão|[@icaropires](https://github.com/icaropires)|
-||João Robson|[@joaorobson](https://github.com/joaorobson)|
-||Letícia de Souza|[@leticiadesouza](https://github.com/leticiadesouza)|
-||Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
-||Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
-||Varley Santana Silva|[@varleysilva](https://github.com/varleysilva)|
-||Victor Leite|[@victorsfleite](https://github.com/victorsfleite)|
-||Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
--->
 
 |Papel|Nome|Github|
 |:---:|:--:|:--:|
@@ -48,10 +39,6 @@
 |Desenvolvedor|Rafael Bragança|[@rafaelbrg](https://github.com/rafaelbrg)|
 |Desenvolvedor|Thiago Ribeiro Pereira|[@thiagorpereira](https://github.com/thiagorpereira)|
 |Desenvolvedor|Vinicius Ferreira Bernardo de Lima|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
-
-### 2.1 - Mudanças
-
-Nesta quarta sprint foi decidido que não iriam mais ser calculadas razões de colaboração e contribuição. Isto é devido ao fato de que a equipe consentiu que tais métricas não estavam sendo realmente relevantes na avaliação da produção dos membros. Como alternativa ao incentivo da participação dos membros, foram marcadas reuniões em que as duplas de pareamento se ajudavam.
 
 ## 3 - Pareamento
 

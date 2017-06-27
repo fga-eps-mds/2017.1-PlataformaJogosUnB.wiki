@@ -10,17 +10,17 @@
 
 - [x] Visualizar pagina dos jogos com informações e descrições.
 
-- [ ] Baixar jogos;
+- [x] Baixar jogos;
 
-- [ ] Buscar jogos;
+- [x] Buscar jogos;
 
-- [ ] Avaliar jogos;
+- [x] Avaliar jogos;
 
 - [x] Comentar jogos;
 
 - [x] Relatar bugs;
 
-- [ ] Ranking de jogos;
+- [x] Ranking de jogos;
 
 # Tecnologias utilizadas
 
