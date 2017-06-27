@@ -15,8 +15,6 @@
         1. [Garantia do funcionamento](#224---garantia-do-funcionamento)
         1. [Cobertura total do sistema](#225---cobertura-total-do-sistema)
         1. [Cobertura individual por arquivos](#226---Cobertura-individual-por-arquivos)
-        1. [Histórico de builds](#227---histórico-de-builds)
-        1. [Maturidade de desenvolviment0](#228---maturidade-de-desenvolvimento)
 
 ## 1 - Indicadores de qualidade do processo
 
@@ -24,12 +22,12 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Não Concluída|5|Artur e Letícia|
-|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/71)|Não Concluída|5|João e Rafael|
-|[US10](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/70)|Concluída|3|Miranda e Ícaro|
-|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/13)|Concluída|3|Vinicius e Marcelo|
-|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Concluída|3|Varley e Icaro|
+|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Não Concluída|5|Artur e Letícia|
+|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/71)|Não Concluída|5|João e Rafael|
+|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/70)|Concluída|3|Miranda e Ícaro|
+|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/13)|Concluída|3|Vinicius e Marcelo|
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
@@ -37,7 +35,7 @@
 
 #### 1.2.2 - Interpretação
 
-Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado maior maturidade da equipe pelo fato de não terem entregues as histórias determinadas porém entregaram um número de issues que estavam pendentes.
+Infelizmente não foram entregues todos as histórias nesta sprint, porém houve evolução no projeto por meio de implementação de issues que não são mapeadas para o burndown e nem para o velocity.
 
 ### 1.3 - Velocity
 
@@ -45,17 +43,18 @@ Apesar de nesta Sprint a maioria das histórias não serem entregues, foi notado
 
 #### 1.3.1 Interpretação
 
-O velocity da equipe começa a ficar estável isso deve se ao fato de as sprints estarem sendo melhor planejadas e que a equipe esta encontrando seu ritmo e motivada para aumenta-lo.
 
 1. Foram planejados 16 pontos e aceitos apenas 9.
 
-2. A média teve um acréscimo para esta sprint porém infelizmente não conseguimos cumpri-la.
+2. A média teve um acréscimo para esta sprint devido ao bom resultado da sprint passada, porém infelizmente não conseguimos cumpri-la.
 
 3. A dificuldade com o React e imaturidade da equipe com esta tecnologia interfere no planejamento.
 
 ### 1.4 - Quadro de conhecimentos
 
 ![Conhecimento](imagem/sprints/sprint4/conhecimento.png)
+
+A evolução dos membros tem sido simples nas últimas sprints. Porém um tópico que a equipe ja está madura de forma geral é em relação ao python.
 
 ### 1.5 - Retrospectiva
 
@@ -150,7 +149,11 @@ O GPA geral da aplicação não foi coletado pelo Quality Manager. A ferramenta 
 
 Este problema foi ocasionado pelo fato de terem aceitado outros Pull-Requests, antes que o QM tenha coletado este indicador, pelo fato de só ser gerado ao final da sprint.
 
-#### 2.2.2 - Cobertura total do sistema
+#### 2.2.2 - Colaboração dos membros
+
+Este indicador vinha sendo coletado porém não estava agregando valor para o planejamento do time. A equipe decidiu remover este indicador.
+
+#### 2.2.3 - Cobertura total do sistema
 
 Da sprint 3 para esta sprint, o sistema do backend sofreu alterações na cobertura de testes. Houve um aumento de aproximadamente 3% na cobertura geral.
 

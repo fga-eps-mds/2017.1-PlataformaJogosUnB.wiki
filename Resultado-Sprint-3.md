@@ -15,8 +15,6 @@
         1. [Garantia do funcionamento](#224---garantia-do-funcionamento)
         1. [Cobertura total do sistema](#225---cobertura-total-do-sistema)
         1. [Cobertura individual por arquivos](#226---Cobertura-individual-por-arquivos)
-        1. [Histórico de builds](#227---histórico-de-builds)
-        1. [Maturidade de desenvolviment0](#228---maturidade-de-desenvolvimento)
 
 ## 1 - Indicadores de qualidade do processo
 
@@ -24,13 +22,13 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Concluída|5|Eduardo, Letícia, Varley, Ícaro|
-|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Concluída|3|João e Letícia|
+|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Concluída|5|Eduardo, Letícia, Varley, Ícaro|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Concluída|3|João e Letícia|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Não Concluída|3|Varley e Ícaro|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Concluída|2|Vinicius e Thiago|
+|[US24](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Concluída|2|Vinicius e Thiago|
 |[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Concluída|5|Matheus e Artur|
 |[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/59)|Concluída|2|Matheus e Artur|
-|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
+|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Não Concluída|3|Victor e Rafael|
 |[TS08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/68)|Concluída|8|Varley e Icaro|
 
 ### 1.2 - Burndown
@@ -39,7 +37,7 @@
 
 #### 1.2.2 - Interpretação
 
-Nesta Sprint a maioria das histórias foram entregues e uma história técnica surgiu, os seguintes fatores descrevem a sprint:
+Nesta Sprint a maioria das histórias foram entregues e uma história técnica surgiu ([TS08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/68)), os seguintes fatores descrevem a sprint:
 
 1. A dupla *Varley e Icaro* encontraram um problema e resolveram a história técnica relacionada com a arquitetura do front-end da aplicação. A história técnica foi de **8** pontos, o que justifica o aumento do burndown durante a execução da sprint.
 

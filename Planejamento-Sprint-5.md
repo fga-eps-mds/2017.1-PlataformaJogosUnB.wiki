@@ -43,7 +43,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4
 
 ### 4.1 - Sprint anteriores
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 5, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 4](Resultado-Sprint-4), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
+Na execução da [Sprint 4](Resultado-Sprint-4), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
