@@ -49,12 +49,13 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 ### 4.1 - Sprint anteriores
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela estão listadas as histórias que foram planejadas para a *sprint* 2, mas que são dívidas de *sprints* anteriores. Na execução da [Sprint 1](Resultado-Sprint-1), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
+Na execução da [Sprint 1](Resultado-Sprint-1), nem todas as histórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta *sprint*.
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
 |[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu, como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|João Robson e Vinicius Bernardo|
 |[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu, como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|3|Victor e Thiago|
+
 
 ### 4.2 - Novas histórias
 
@@ -66,3 +67,4 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 |[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu, como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu, como desenvolvedor quero ter construir a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
 |[US24](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu, como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
+|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/32)|Eu, como administrador eu gostaria de poder desativar um jogo para ele não seja mais exibido mas continuar existindo. |3|Arthur e Rafael|

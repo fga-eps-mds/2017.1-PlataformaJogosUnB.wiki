@@ -10,13 +10,8 @@
     1. [Introdução](#21---introdução)
     1. [Indicadores](#22---indicadores)
         1. [GPA](#221---gpa)
-        1. [Classes críticas](#222---classes-críticas)
-        1. [Colaboração dos membros](#223---colaboração-dos-membros)
-        1. [Garantia do funcionamento](#224---garantia-do-funcionamento)
-        1. [Cobertura total do sistema](#225---cobertura-total-do-sistema)
-        1. [Cobertura individual por arquivos](#226---Cobertura-individual-por-arquivos)
-        1. [Histórico de builds](#227---histórico-de-builds)
-        1. [Maturidade de desenvolviment0](#228---maturidade-de-desenvolvimento)
+        1. [Cobertura total do sistema](#222---cobertura-total-do-sistema)
+        1. [Cobertura individual por arquivos](#223---Cobertura-individual-por-arquivos)
 
 ## 1 - Indicadores de qualidade do processo
 
