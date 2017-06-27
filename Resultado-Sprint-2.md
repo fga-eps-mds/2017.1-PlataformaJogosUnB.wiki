@@ -30,7 +30,7 @@
 |[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Não Concluída|5|Marcelo e Letícia|
 |[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Não Concluída|3|Marcelo e Letícia|
 |[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Não Concluída|3|Varley e Ícaro|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Não Concluída|2|Varley e Ícaro|
+|[US24](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Não Concluída|2|Varley e Ícaro|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico

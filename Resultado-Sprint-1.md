@@ -24,13 +24,13 @@
 
 |ID|Status|Pontos|Responsáveis|
 |:-:|:----:|:----:|:----------:|
-|[US17](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1|Eduardo Nunes e Thiago Pereira|
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
-|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1| Não definido |
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
-|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/25)|Concluída|8|Matheus Miranda e Letícia Souza|
-|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Concluída|3|Thiago Pereira e Eduarod Nunes|
+|[US01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Concluída|1|Eduardo Nunes e Thiago Pereira|
+|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Não Concluída|8|João Robson e Vinicius Bernardo|
+|[US03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Concluída|5|Ícaro Pires e Rafael Bragança|
+|[US05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Não Concluída|1| Não atribuído |
+|[TS05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Concluída|13|Varley Santana Silva e Victor Leite|
+|[US07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/25)|Concluída|8|Matheus Miranda e Letícia Souza|
+|[US14](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/26)|Concluída|3|Thiago Pereira e Eduarod Nunes|
 
 ### 1.2 - Burndown
 #### 1.2.1 - Gráfico
@@ -40,7 +40,9 @@
 
 1. A equipe teve problemas com a tecnologia, então a implementação da funcionalidade demorou mais tempo do que foi previsto para sua solução.
 
-2. GPP imaginou que como a sprint seria maior (10 dias), daria tempo de alguma dupla finalizar uma história e pegar a história extra do backlog. Porém este fato não aconteceu.
+2. A equipe imaginou que uma sprint maior (10 dias), daria tempo de alguma dupla finalizar sua história e pegar a história extra do backlog da *sprint*. Porém este fato não aconteceu. Ipactando no resultado da *sprint*.
+
+3. Apenas 2 histórias não foram entregues nesta *sprint* o que demonstra a evolução da maturidade time em relação as tecnologias.
 
 ### 1.3 - Velocity
 
@@ -50,7 +52,7 @@
 
 1. Foram planejados apenas 11 pontos novos para a sprint 1.
 
-2. Foram entregues 30 pontos, os 19 pontos extras são referêntes as histórias técnicas e de usuário que não foram entregues na sprint passada.
+2. Foram entregues 30 pontos, os 28 pontos extras são referêntes as histórias técnicas e de usuário que não foram entregues na sprint passada.
 
 3. A média melhorou de 22 para 26 pontos, isso é reflete a produtividade da equipe.
 

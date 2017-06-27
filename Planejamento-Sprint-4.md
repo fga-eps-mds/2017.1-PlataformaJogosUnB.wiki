@@ -54,8 +54,8 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
-|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu, como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
+|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu, como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
 
 ### 4.2 - Novas histórias
 
@@ -63,7 +63,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu como usuário eu gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Bersan e Letícia|
-|[US10](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/70)|Eu como um usuário eu gostaria de fazer comentários a respeito de um jogo para explicitar a minha opinião sobre ele.|3|Miranda e Ícaro|
-|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/71)|Eu como usuário gostaria de buscar um jogo através do seu gênero para que eu possa encontrar jogos de acordo com o meu gênero favorito.|5|João e Rafael|
-|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/13)|Como administrador preciso que as imagens sejam enviadas numa faixa de tamanho específica para não comprometer o layout da plataforma.|3|Marcelo e Vinícius|
+|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu, como usuário eu gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Bersan e Letícia|
+|[US10](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/70)|Eu, como um usuário eu gostaria de fazer comentários a respeito de um jogo para explicitar a minha opinião sobre ele.|3|Miranda e Ícaro|
+|[US15](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/71)|Eu, como usuário gostaria de buscar um jogo através do seu gênero para que eu possa encontrar jogos de acordo com o meu gênero favorito.|5|João e Rafael|
+|[US18](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/13)|Eu, como administrador preciso que as imagens sejam enviadas numa faixa de tamanho específica para não comprometer o layout da plataforma.|3|Marcelo e Vinícius|

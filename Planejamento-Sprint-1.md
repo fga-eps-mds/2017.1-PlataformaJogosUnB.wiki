@@ -60,11 +60,11 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|-|
-|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|[João Robson](https://github.com/joaorobson) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
-|[US03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|5|[Ícaro Pires](https://github.com/icaropires) e [Rafael Bragança](https://github.com/rafaelbrg)|
-|[US05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|1|-|
-|[TS05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|13|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
+|[US01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/14)|Eu, como administrador preciso que o tamanho do pacote seja limitado para manter um controle melhor dos recursos.|1|-|
+|[US02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu, como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|[João Robson](https://github.com/joaorobson) e [Vinicius Bernardo](https://github.com/ViniciusBernardo)|
+|[US03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/10)|Eu, como administrador preciso que as extensões dos arquivos enviados sejam validadas para garantir o funcionamento correto da plataforma.|5|[Ícaro Pires](https://github.com/icaropires) e [Rafael Bragança](https://github.com/rafaelbrg)|
+|[US05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu, como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|1|-|
+|[TS05](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/11)|Eu, como desenvolvedor quero integrar o React com minha aplicação Django para consumir os dados desta e exibi-los.|13|[Varley Santana Silva](https://github.com/varleysilva) e [Victor Leite](https://github.com/victorsfleite)|
 
 Mesmo que as dívidas técnicas US02 e US05 não tenham sido atribuidas a uma dupla, elas são dívidas da sprint anterior e devem ser consideradas no burndown. É esperado que elas sejam finalizadas pois esta sprint será mais longa que a anterior, será de 10 dias.
 

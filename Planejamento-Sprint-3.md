@@ -48,10 +48,10 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Eduardo, Letícia, Varley, Ícaro|
-|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|João e Letícia|
-|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Vinicius e Thiago|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu, como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Eduardo, Letícia, Varley, Ícaro|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu, como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|João e Letícia|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu, como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
+|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu, como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Vinicius e Thiago|
 
 ### 4.2 - Novas histórias
 
@@ -59,6 +59,6 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu como desenvolvedor gostaria de consertar a API do projeto para interagir com a plataforma via terminal.|5|Matheus e Artur|
-|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu como desenvolvedor gostaria de implementar o deploy da aplicação para que o cliente tenha acesso via browser.|2|Matheus e Artur|
-|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|
+|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu, como desenvolvedor gostaria de consertar a API do projeto para interagir com a plataforma via terminal.|5|Matheus e Artur|
+|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu, como desenvolvedor gostaria de implementar o deploy da aplicação para que o cliente tenha acesso via browser.|2|Matheus e Artur|
+|[US28](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/56)|Eu, como usuário gostaria de buscar um jogo pelo nome para verificar se tenho interesse no jogo.|3|Victor e Rafael|

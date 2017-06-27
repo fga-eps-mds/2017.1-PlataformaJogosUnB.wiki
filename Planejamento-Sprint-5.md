@@ -47,7 +47,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu como usuário, gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Victor e Artur Bersan|
+|[US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu, como usuário, gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Victor e Artur Bersan|
 
 ### 4.2 - Novas histórias
 
@@ -55,6 +55,6 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 4
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Rafael e Vinícius|
-|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
-|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu como desenvolvedor, desejo melhorar o funcionamento da API, para que esta seja mais confiável e eficiente ao tratar das informações da plataforma.|5|Marcelo e Ícaro|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu, como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Rafael e Vinícius|
+|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu, como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
+|[TS06](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/57)|Eu, como desenvolvedor, desejo melhorar o funcionamento da API, para que esta seja mais confiável e eficiente ao tratar das informações da plataforma.|5|Marcelo e Ícaro|

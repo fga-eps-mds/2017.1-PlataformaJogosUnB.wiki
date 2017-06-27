@@ -47,9 +47,9 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos da Sprint 5
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu como usuário, gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Victor e Artur Bersan|
-|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Vinícius Eduardo|
-|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
+|[US08](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69)|Eu, como usuário, gostaria de avaliar um jogo para informar o meu grau de satisfação com relação ao conteúdo disponibilizado.|5|Victor e Artur Bersan|
+|[US20](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/82)|Eu, como jogador, desejo ordenar os jogos, para encontrar mais facilmente os jogos que desejo.|5|Vinícius Eduardo|
+|[US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85)|Eu, como jogador, desejo compartilhar os jogos no facebook, para que mais pessoas possam conhecê-los.|3|Letícia e Arthur Temporim|
 
 Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/85), ela foi removida do backlog da sprint devido a sua inviabilidade, porém durante a implementação da [US09](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/69) foi descoberto como implementa-la, por isso ela voltou para o backlog como dívida técnica.
 
@@ -59,10 +59,10 @@ Sobre a [US21](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/8
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Eu como usuário desejo fazer o download do pacote do jogo de acordo com meu SO para poder jogar.|8|Matheus Miranda e Varley|
-|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Eu como usuário gostaria de visualizar os jogos em páginas para identificar melhor os jogos.|5|Eduardo Nunes e Vinicius Bernardo|
-|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/136)|Eu como usuário gostaria de visulizar a lista de jogos de formas diferentes para identificar melhor os jogos.|3|Eduardo Nunes e Vinicius Bernardo|
-|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/135)|Configuração do Jest|3|Arthur Temporim e Rafael Bragança|
+|[US25](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/107)|Eu, como usuário desejo fazer o download do pacote do jogo de acordo com meu SO para poder jogar.|8|Matheus Miranda e Varley|
+|[US26](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/122)|Eu, como usuário gostaria de visualizar os jogos em páginas para identificar melhor os jogos.|5|Eduardo Nunes e Vinicius Bernardo|
+|[US27](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/136)|Eu, como usuário gostaria de visulizar a lista de jogos de formas diferentes para identificar melhor os jogos.|3|Eduardo Nunes e Vinicius Bernardo|
+|[TS07](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/135)|Eu, como desenvolvedor gostaria de configurar o Jest para ter cobertura de testes de aceitação do frontend.|3|Arthur Temporim e Rafael Bragança|
 
 É possível notar que a carga de história para esta sprint é grande de acordo com o desempenho da equipe. Porém esta é a útlima sprint do projeto e mesmo tendo apenas 7 dias, os dias seguintes (de 21 a 24) podem ser usados para finalizar as histórias que não foram completadas.
 

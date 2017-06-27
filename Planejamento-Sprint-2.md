@@ -37,7 +37,7 @@
 
 ### 2.1 - Mudança de papéis
 
-Diferentemente do ocorrido na [Sprint 1](Planejamento-Sprint-1) o papel de Quality Manager não será dedicado a garantir a qualidade do software coletando as métricas. Entre quarta a sexta, ele irá parear com a equipe ou resolver alguma pendencia da sprint e de sábado a terça(quando as histórias costumam a ser terminadas) ele irá coletar as métricas e garantir a qualidade do software.
+Diferentemente do ocorrido na [Sprint 1](Planejamento-Sprint-1) o papel de Quality Manager não será apenas dedicado a garantir a qualidade do software coletando as métricas. Entre quarta a sexta, ele irá parear com a equipe ou resolver alguma pendencia da sprint e de sábado a terça(quando as histórias costumam ser terminadas) ele irá coletar as métricas e garantir a qualidade do software.
 
 ## 3 - Pareamento
 
@@ -53,9 +53,8 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|João Robson e Vinicius Bernardo|
-|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|3|Victor e Thiago|
-|[US12](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/32)|Como administrador eu gostaria de poder desativar um jogo para ele não seja mais exibido mas continuar existindo. |3|Arthur e Rafael|
+|[US19](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/12)|Eu, como administrador gostaria poder selecionar várias imagens numa seleção só para poder agilizar o cadastro de jogos.|8|João Robson e Vinicius Bernardo|
+|[US22](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/6)|Eu, como administrador preciso que a mídia seja apagada do banco quando seu objeto for apagado para manter o servidor limpo|3|Victor e Thiago|
 
 ### 4.2 - Novas histórias
 
@@ -63,7 +62,7 @@ O pareamento abaixo foi definido baseado no [quadro de conhecimentos](resultado-
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Marcelo e Letícia|
-|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
-|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu como usuário quero ter acesso a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
-|[TS04](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
+|[TS01](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/41)|Eu, como desenvolvedor quero montar Layout básico para que todos os templates do react possam ter esse layout.|5|Marcelo e Letícia|
+|[TS02](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/42)|Eu, como usuário quero ter acesso a Index para ter conhecimento geral de todos os jogos disponível.|3|Marcelo e Letícia|
+|[TS03](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/43)|Eu, como desenvolvedor quero ter construir a Show do jogo para ter acesso a todas informações do jogo disponíveis.|3|Varley e Ícaro|
+|[US24](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/issues/44)|Eu, como usuário quero ter acesso a About da plataforma para conhecer sua história.|2|Varley e Ícaro|
