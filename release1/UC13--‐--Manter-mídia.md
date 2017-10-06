@@ -18,7 +18,9 @@ O administrador deve estar logado no sistema.
 A mídia é devidamente adicionada, visualizada, atualizada ou deletada.
 </p>
 ### 4 - Fluxo de Eventos
+
 #### 4.1 - Fluxo Principal
+
 <p align="justify">
 O fluxo principal inicia quando o administrador acessa a opção para manter a mídia.
 </p>
