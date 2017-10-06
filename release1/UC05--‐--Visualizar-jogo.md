@@ -27,8 +27,11 @@ A página é atualizada e os dados detalhados de um jogo são exibidos ao usuár
 O fluxo principal inicia quando o jogador acessa o site.
 </p>
 1. O jogador é apresentado à alguns jogos disponíveis na plataforma.
+
 2. O jogador clica em um jogo.
+
 3. A página é atualizada e o jogador visualiza as informações e detalhes do jogo.
+
 4. O caso de uso é encerrado.
 
 #### 4.2 - Fluxos Alternativos
